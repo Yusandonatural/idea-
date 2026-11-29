@@ -1,0 +1,28 @@
+{
+  "tea_spec": {
+    "title": "お茶の詳細",
+    "origin": "産地",
+    "producer": "生産者",
+    "cultivar": "品種",
+    "harvest": "摘採",
+    "cultivation": "栽培方法",
+    "shading": "被覆",
+    "processing": "製法",
+    "matcha_use": "おすすめの点て方・用途",
+    "caffeine": "カフェイン",
+    "taste": "味わい",
+    "taste_umami": "旨味",
+    "taste_astringency": "渋味",
+    "taste_roast": "焙煎感",
+    "brew": "淹れ方",
+    "leaf": "茶葉",
+    "water": "湯量",
+    "time": "浸出時間",
+    "infusions": "淹れられる回数",
+    "brew_guide_link": "淹れ方ガイドを見る",
+    "net_weight": "内容量",
+    "ingredients": "原材料",
+    "best_before": "賞味期限",
+    "storage": "保存方法"
+  }
+}

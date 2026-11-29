@@ -1,0 +1,28 @@
+{
+  "tea_spec": {
+    "title": "Détails du thé",
+    "origin": "Origine",
+    "producer": "Producteur",
+    "cultivar": "Cultivar",
+    "harvest": "Récolte",
+    "cultivation": "Culture",
+    "shading": "Ombrage",
+    "processing": "Transformation",
+    "matcha_use": "Idéal pour",
+    "caffeine": "Caféine",
+    "taste": "Profil gustatif",
+    "taste_umami": "Umami",
+    "taste_astringency": "Astringence",
+    "taste_roast": "Torréfaction",
+    "brew": "Préparation",
+    "leaf": "Feuilles",
+    "water": "Eau",
+    "time": "Infusion",
+    "infusions": "Infusions",
+    "brew_guide_link": "Voir le guide de préparation",
+    "net_weight": "Poids net",
+    "ingredients": "Ingrédients",
+    "best_before": "À consommer de préférence avant",
+    "storage": "Conservation"
+  }
+}

@@ -1,0 +1,125 @@
+{%- comment -%}
+  悠三堂 商品ページ用「お茶の仕様表」スニペット
+  置き場所：テーマの snippets/tea-spec.liquid
+  呼び出し：商品テンプレート（main-product など）の説明文の下に {% render 'tea-spec', product: product %}
+  データ：商品メタフィールド namespace "tea"（定義は metafields.md）
+  文言：locales/*.json の "tea_spec" をテーマの各言語ファイルに追加
+  値が空の項目は表示しない。°F・oz・fl oz は自動で計算する。
+{%- endcomment -%}
+{%- assign t = product.metafields.tea -%}
+{%- if t.origin != blank or t.brew_temp_c != blank -%}
+<section class="ysd-spec" aria-label="{{ 'tea_spec.title' | t }}">
+  <h2 class="ysd-spec__title">{{ 'tea_spec.title' | t }}</h2>
+
+  <dl class="ysd-spec__grid">
+    {%- if t.origin != blank -%}
+      <dt>{{ 'tea_spec.origin' | t }}</dt>
+      <dd>{{ t.origin.value }}{% if t.elevation_m != blank %} · {{ t.elevation_m.value }} m{% endif %}</dd>
+    {%- endif -%}
+    {%- if t.producer != blank -%}
+      <dt>{{ 'tea_spec.producer' | t }}</dt><dd>{{ t.producer.value }}</dd>
+    {%- endif -%}
+    {%- if t.cultivar != blank -%}
+      <dt>{{ 'tea_spec.cultivar' | t }}</dt><dd>{{ t.cultivar.value | join: ', ' }}</dd>
+    {%- endif -%}
+    {%- if t.harvest != blank -%}
+      <dt>{{ 'tea_spec.harvest' | t }}</dt><dd>{{ t.harvest.value }}</dd>
+    {%- endif -%}
+    {%- if t.cultivation != blank -%}
+      <dt>{{ 'tea_spec.cultivation' | t }}</dt><dd>{{ t.cultivation.value }}</dd>
+    {%- endif -%}
+    {%- if t.shading != blank -%}
+      <dt>{{ 'tea_spec.shading' | t }}</dt><dd>{{ t.shading.value }}</dd>
+    {%- endif -%}
+    {%- if t.processing != blank -%}
+      <dt>{{ 'tea_spec.processing' | t }}</dt><dd>{{ t.processing.value }}</dd>
+    {%- endif -%}
+    {%- if t.matcha_use != blank -%}
+      <dt>{{ 'tea_spec.matcha_use' | t }}</dt><dd>{{ t.matcha_use.value }}</dd>
+    {%- endif -%}
+    {%- if t.caffeine != blank -%}
+      <dt>{{ 'tea_spec.caffeine' | t }}</dt><dd>{{ t.caffeine.value }}</dd>
+    {%- endif -%}
+  </dl>
+
+  {%- if t.taste_umami != blank or t.taste_astringency != blank or t.taste_roast != blank -%}
+  <h3 class="ysd-spec__sub">{{ 'tea_spec.taste' | t }}</h3>
+  <ul class="ysd-spec__taste">
+    {%- for key in 'umami,astringency,roast' | split: ',' -%}
+      {%- assign field = 'taste_' | append: key -%}
+      {%- assign v = t[field].value | default: 0 -%}
+      {%- if v > 0 -%}
+      <li>
+        <span class="ysd-spec__taste-label">{{ 'tea_spec.taste_' | append: key | t }}</span>
+        <span class="ysd-spec__dots" role="img" aria-label="{{ v }} / 5">
+          {%- for i in (1..5) -%}<i{% if i <= v %} class="on"{% endif %}></i>{%- endfor -%}
+        </span>
+      </li>
+      {%- endif -%}
+    {%- endfor -%}
+  </ul>
+  {%- endif -%}
+
+  {%- if t.brew_temp_c != blank -%}
+  {%- assign c = t.brew_temp_c.value -%}
+  {%- assign f = c | times: 9 | divided_by: 5 | plus: 32 -%}
+  <h3 class="ysd-spec__sub">{{ 'tea_spec.brew' | t }}</h3>
+  <ul class="ysd-spec__brew">
+    {%- if t.brew_leaf_g != blank -%}
+      <li><b>{{ t.brew_leaf_g.value }} g</b><small>{{ 'tea_spec.leaf' | t }} (≈ {{ t.brew_leaf_g.value | divided_by: 2.5 | round: 1 }} tsp)</small></li>
+    {%- endif -%}
+    {%- if t.brew_water_ml != blank -%}
+      <li><b>{{ t.brew_water_ml.value }} ml</b><small>{{ 'tea_spec.water' | t }} ({{ t.brew_water_ml.value | divided_by: 29.57 | round: 1 }} fl oz)</small></li>
+    {%- endif -%}
+    <li><b>{{ c }} °C</b><small>{{ f }} °F</small></li>
+    {%- if t.brew_time_s != blank -%}
+      <li><b>{{ t.brew_time_s.value }} s</b><small>{{ 'tea_spec.time' | t }}</small></li>
+    {%- endif -%}
+    {%- if t.brew_infusions != blank -%}
+      <li><b>× {{ t.brew_infusions.value }}</b><small>{{ 'tea_spec.infusions' | t }}</small></li>
+    {%- endif -%}
+  </ul>
+  {%- if t.brew_note != blank -%}<p class="ysd-spec__note">{{ t.brew_note.value }}</p>{%- endif -%}
+  <p class="ysd-spec__note"><a href="{{ routes.root_url | append: '/pages/brewing-guide' | replace: '//', '/' }}">{{ 'tea_spec.brew_guide_link' | t }}</a></p>
+  {%- endif -%}
+
+  <dl class="ysd-spec__grid ysd-spec__grid--small">
+    {%- if t.net_weight_g != blank -%}
+      <dt>{{ 'tea_spec.net_weight' | t }}</dt>
+      <dd>{{ t.net_weight_g.value }} g ({{ t.net_weight_g.value | divided_by: 28.35 | round: 2 }} oz)</dd>
+    {%- endif -%}
+    {%- if t.ingredients != blank -%}
+      <dt>{{ 'tea_spec.ingredients' | t }}</dt><dd>{{ t.ingredients.value }}</dd>
+    {%- endif -%}
+    {%- if t.best_before != blank -%}
+      <dt>{{ 'tea_spec.best_before' | t }}</dt><dd>{{ t.best_before.value }}</dd>
+    {%- endif -%}
+    {%- if t.storage != blank -%}
+      <dt>{{ 'tea_spec.storage' | t }}</dt><dd>{{ t.storage.value }}</dd>
+    {%- endif -%}
+  </dl>
+</section>
+
+<style>
+  .ysd-spec{--ysd-ink:#2b2a26;--ysd-green:#4f5f3a;--ysd-line:#e3dccb;--ysd-bg:#faf7f0;
+    background:var(--ysd-bg);color:var(--ysd-ink);border:1px solid var(--ysd-line);border-radius:6px;
+    padding:20px 18px;margin:24px 0;font-size:15px;line-height:1.6}
+  .ysd-spec__title{font-size:18px;margin:0 0 12px;color:var(--ysd-green);letter-spacing:.04em}
+  .ysd-spec__sub{font-size:15px;margin:18px 0 8px;color:var(--ysd-green)}
+  .ysd-spec__grid{display:grid;grid-template-columns:minmax(110px,34%) 1fr;gap:6px 14px;margin:0}
+  .ysd-spec__grid dt{font-weight:600;opacity:.8}
+  .ysd-spec__grid dd{margin:0}
+  .ysd-spec__grid--small{margin-top:18px;padding-top:14px;border-top:1px solid var(--ysd-line);font-size:14px}
+  .ysd-spec__taste{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .ysd-spec__taste li{display:flex;justify-content:space-between;align-items:center;max-width:320px}
+  .ysd-spec__dots i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-left:4px;
+    border:1px solid var(--ysd-green)}
+  .ysd-spec__dots i.on{background:var(--ysd-green)}
+  .ysd-spec__brew{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px}
+  .ysd-spec__brew li{background:#fff;border:1px solid var(--ysd-line);border-radius:6px;padding:10px 8px;text-align:center}
+  .ysd-spec__brew b{display:block;font-size:17px}
+  .ysd-spec__brew small{display:block;font-size:12px;opacity:.75}
+  .ysd-spec__note{font-size:13px;opacity:.85;margin:8px 0 0}
+  .ysd-spec__note a{color:var(--ysd-green)}
+</style>
+{%- endif -%}
