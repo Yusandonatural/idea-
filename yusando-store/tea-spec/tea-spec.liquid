@@ -28,6 +28,9 @@
     {%- if t.cultivation != blank -%}
       <dt>{{ 'tea_spec.cultivation' | t }}</dt><dd>{{ t.cultivation.value }}</dd>
     {%- endif -%}
+    {%- if t.certification != blank -%}
+      <dt>{{ 'tea_spec.certification' | t }}</dt><dd>{{ t.certification.value }}</dd>
+    {%- endif -%}
     {%- if t.shading != blank -%}
       <dt>{{ 'tea_spec.shading' | t }}</dt><dd>{{ t.shading.value }}</dd>
     {%- endif -%}
@@ -37,8 +40,10 @@
     {%- if t.matcha_use != blank -%}
       <dt>{{ 'tea_spec.matcha_use' | t }}</dt><dd>{{ t.matcha_use.value }}</dd>
     {%- endif -%}
-    {%- if t.caffeine != blank -%}
-      <dt>{{ 'tea_spec.caffeine' | t }}</dt><dd>{{ t.caffeine.value }}</dd>
+    {%- if t.caffeine_level != blank -%}
+      {%- assign cl = t.caffeine_level.value -%}
+      <dt>{{ 'tea_spec.caffeine' | t }}</dt>
+      <dd>{% render 'tea-caffeine', level: cl, mg: t.caffeine_mg.value %}</dd>
     {%- endif -%}
   </dl>
 

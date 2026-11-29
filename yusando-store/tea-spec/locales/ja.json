@@ -6,6 +6,7 @@
     "cultivar": "品種",
     "harvest": "摘採",
     "cultivation": "栽培方法",
+    "certification": "認証",
     "shading": "被覆",
     "processing": "製法",
     "matcha_use": "おすすめの点て方・用途",
@@ -23,6 +24,15 @@
     "net_weight": "内容量",
     "ingredients": "原材料",
     "best_before": "賞味期限",
-    "storage": "保存方法"
+    "storage": "保存方法",
+    "caffeine_0": "カフェインなし",
+    "caffeine_1": "とても少ない",
+    "caffeine_2": "少なめ",
+    "caffeine_3": "ふつう",
+    "caffeine_4": "多め",
+    "caffeine_mg": "1杯あたり約 {{ mg }} mg",
+    "caffeine_note": "茶の木の葉を使ったお茶には、すべてカフェインが含まれます。",
+    "summary_origin": "産地",
+    "summary_harvest": "摘採"
   }
 }

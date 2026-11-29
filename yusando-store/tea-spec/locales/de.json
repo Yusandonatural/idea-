@@ -6,6 +6,7 @@
     "cultivar": "Sorte (Kultivar)",
     "harvest": "Ernte",
     "cultivation": "Anbau",
+    "certification": "Zertifizierung",
     "shading": "Beschattung",
     "processing": "Verarbeitung",
     "matcha_use": "Ideal für",
@@ -23,6 +24,15 @@
     "net_weight": "Nettogewicht",
     "ingredients": "Zutaten",
     "best_before": "Mindestens haltbar bis",
-    "storage": "Aufbewahrung"
+    "storage": "Aufbewahrung",
+    "caffeine_0": "Koffeinfrei",
+    "caffeine_1": "Sehr wenig",
+    "caffeine_2": "Wenig",
+    "caffeine_3": "Mittel",
+    "caffeine_4": "Viel",
+    "caffeine_mg": "ca. {{ mg }} mg pro Tasse",
+    "caffeine_note": "Alle Tees aus der Teepflanze enthalten von Natur aus Koffein.",
+    "summary_origin": "Herkunft",
+    "summary_harvest": "Ernte"
   }
 }

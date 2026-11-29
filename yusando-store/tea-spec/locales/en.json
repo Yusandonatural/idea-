@@ -6,6 +6,7 @@
     "cultivar": "Cultivar",
     "harvest": "Harvest",
     "cultivation": "Cultivation",
+    "certification": "Certification",
     "shading": "Shading",
     "processing": "Processing",
     "matcha_use": "Best for",
@@ -23,6 +24,15 @@
     "net_weight": "Net weight",
     "ingredients": "Ingredients",
     "best_before": "Best before",
-    "storage": "Storage"
+    "storage": "Storage",
+    "caffeine_0": "Caffeine-free",
+    "caffeine_1": "Very low",
+    "caffeine_2": "Low",
+    "caffeine_3": "Medium",
+    "caffeine_4": "High",
+    "caffeine_mg": "approx. {{ mg }} mg per cup",
+    "caffeine_note": "All teas made from the tea plant naturally contain caffeine.",
+    "summary_origin": "Origin",
+    "summary_harvest": "Harvest"
   }
 }

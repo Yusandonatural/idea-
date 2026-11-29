@@ -11,10 +11,12 @@ Shopify管理画面 →「設定」→「カスタムデータ」→「商品」
 | `cultivar` | 1行テキストのリスト | Yabukita / Zairai (native seedling) | ★★★ |
 | `harvest` | 1行テキスト | First flush (Ichibancha), May 2026 | ★★★ |
 | `cultivation` | 1行テキスト | Natural farming: grown without pesticides or fertilizers since 2015 | ★★★ |
+| `certification` | 1行テキスト | JAS Organic certified (Certifier: ○○) ※有機JASマーク付きの商品だけ | ★★★ |
 | `shading` | 1行テキスト | Unshaded (full sun) / Shaded approx. 20 days | ★★ |
 | `processing` | 1行テキスト | Steamed (Sencha) / Pan-fired (Kamairicha) / Stone-milled | ★★ |
 | `matcha_use` | 1行テキスト | Usucha (thin tea), lattes | 抹茶のみ★★★ |
-| `caffeine` | 1行テキスト | Low (relative to sencha) | ★★ |
+| `caffeine_level` | 整数 0–4 | 3（0=なし 1=とても少ない 2=少なめ 3=ふつう 4=多め。付け方は caffeine.md） | ★★★ |
+| `caffeine_mg` | 整数 | 30（**検査した値がある商品だけ**。1杯あたりのmg） | ★ |
 | `taste_umami` | 整数 1–5 | 3 | ★★★ |
 | `taste_astringency` | 整数 1–5 | 2 | ★★★ |
 | `taste_roast` | 整数 1–5 | 0（使わないときは空） | ★ |

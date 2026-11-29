@@ -6,6 +6,7 @@
     "cultivar": "品種",
     "harvest": "採摘",
     "cultivation": "栽培方式",
+    "certification": "認證",
     "shading": "遮蔭",
     "processing": "製法",
     "matcha_use": "適合用途",
@@ -23,6 +24,15 @@
     "net_weight": "淨重",
     "ingredients": "原材料",
     "best_before": "賞味期限",
-    "storage": "保存方式"
+    "storage": "保存方式",
+    "caffeine_0": "不含咖啡因",
+    "caffeine_1": "極低",
+    "caffeine_2": "偏低",
+    "caffeine_3": "中等",
+    "caffeine_4": "偏高",
+    "caffeine_mg": "每杯約 {{ mg }} mg",
+    "caffeine_note": "以茶樹葉製成的茶，天然都含有咖啡因。",
+    "summary_origin": "產地",
+    "summary_harvest": "採摘"
   }
 }
