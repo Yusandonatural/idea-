@@ -1,0 +1,20 @@
+date,item,value,unit,source
+2021,DAP US Gulf FOB annual avg,601,USD/t nominal,unverified (memory value; see 2026-11-06-overview)
+2022-03,DAP monthly,938,USD/t nominal,Statista/FAO snippet (unverified)
+2022,DAP US Gulf FOB annual avg,772.2,USD/t nominal,World Bank Pink Sheet
+2023,DAP US Gulf FOB annual avg,550.0,USD/t nominal,World Bank Pink Sheet
+2024,DAP US Gulf FOB annual avg,563.7,USD/t nominal,World Bank Pink Sheet
+2025,DAP US Gulf FOB annual avg,685.2,USD/t nominal,World Bank Pink Sheet
+2026-01,DAP US Gulf FOB monthly,619,USD/t nominal,agromer.org tracker citing World Bank (unverified)
+2026-02,Phosphate rock Morocco monthly,152.5,USD/t nominal,World Bank via YCharts (unverified)
+2026-05,DAP India CFR IPL tender,932.5,USD/t nominal (midpoint of 930-935),Fertilizer Daily 2026-05-18 (unverified)
+2026-08,DAP US Gulf FOB monthly,793.5,USD/t nominal,World Bank Pink Sheet Sep-2026 snippet (column mapping inferred; unverified)
+2026-09,DAP US Gulf FOB monthly,800.6,USD/t nominal,World Bank Pink Sheet Oct-2026 snippet (column mapping inferred; unverified)
+2026-10,DAP US Gulf FOB monthly,803,USD/t nominal,agromer.org tracker citing World Bank (unverified)
+2026-11-wk3,MAP US retail,1004,USD/short ton nominal,DTN 2026-11-25 (unverified)
+2026-11-wk3,DAP US retail,948,USD/short ton nominal,DTN 2026-11-25 (unverified)
+2026-11,DAP Saudi origin India CFR,893,USD/t nominal (midpoint of 892-894),IFDC Bulletin #39 2026-11-24 (unverified)
+2026-09,Sulfur international,1000,USD/t nominal (lower bound; above 1000),Fertilizer Daily 2026-09-06 (unverified)
+2025,China phosphate fertilizer exports,5.3,million t,Argus via Fertilizer Daily 2026-10-15 (estimate)
+2026,China phosphate fertilizer exports,0,million t (near zero; estimate),Argus via Fertilizer Daily 2026-10-15 (estimate)
+2027,China phosphate fertilizer exports forecast,2.0,million t (forecast by Argus),Argus via Fertilizer Daily 2026-10-15 (forecast)
