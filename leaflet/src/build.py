@@ -277,6 +277,13 @@ TRI = {
     tag="地球と人間、<br>心と体に優しい<br>お茶つくり", tagLine="地球と人間、心と体に優しいお茶つくり",
     tagSub="Tea making that is kind to the earth and to people, to mind and body",
     aboutLast="地球と人間、心と体に優しいお茶つくりを心がけています。",
+    tlLead="奈良・都祁（大和高原）で、農薬も肥料も使わない自然栽培のお茶を作っています。",
+    tl=[("2015", "", "ゼロから茶畑を始める", "奈良・都祁で、自然栽培のお茶づくりを始めました。"),
+        ("2015", "〜", "茶畑を引き継ぐ", "まわりで慣行農法をやめた茶畑を引き継ぎ、少しずつ自然栽培へ。"),
+        ("", "", "有機JAS認証を取得", "そのうえで、有機肥料も使わない自然栽培で育てています。"),
+        ("", "", "世界から仲間が集まる", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。"),
+        ("いま", "", "茶畑3.5ha、お茶は12種類以上", "11年あまりで、3.5ヘクタールの茶畑が自然栽培に変わりました。"),
+        ("これから", "", "心と体に優しいお茶を", "地球と人間、心と体に優しいお茶つくりを続けていきます。")],
     extra=[("有機JAS", "有機JAS認証を取得。そのうえで、有機肥料も使わない自然栽培で育てています。"),
            ("世界から集まる仲間", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。")],
     cups=[("cup_sencha","煎茶"),("cup_kamairi","釜炒り茶"),("cup_hojicha","ほうじ茶"),("cup_koucha","和紅茶")],
@@ -295,6 +302,13 @@ TRI = {
     tag="Tea making<br>kind to the earth<br>and to people,<br>to mind and body.", tagLine="Tea making that is kind to the earth and to people, to mind and body.",
     tagSub="地球と人間、心と体に優しいお茶つくり",
     aboutLast="We make tea that is kind to the earth and to people, to mind and body.",
+    tlLead="We make tea on the Yamato Plateau in Nara by Natural Agriculture: pesticide-free and fertilizer-free.",
+    tl=[("2015", "", "Starting from zero", "We began growing tea by Natural Agriculture in Tsuge, Nara."),
+        ("2015", "–", "Taking over tea fields", "As neighbours gave up conventional tea farming, we took over their fields and converted them one by one."),
+        ("", "", "Organic JAS certified", "Beyond that, we use no fertilizer at all, not even organic."),
+        ("", "", "An international team", "People from Japan and abroad make our tea together, across countries and languages."),
+        ("Today", "", "3.5 hectares, 12+ kinds of tea", "In more than 11 years, 3.5 hectares have been converted to Natural Agriculture."),
+        ("Ahead", "", "Tea kind to mind and body", "We will keep making tea that is kind to the earth and to people."),],
     extra=[("Organic JAS", "Certified under Japan’s Organic JAS standard. Beyond that, we use no fertilizer at all, not even organic."),
            ("An international team", "People from Japan and abroad make our tea together, across countries and languages.")],
     cups=[("cup_sencha","Sencha"),("cup_kamairi","Kamairicha"),("cup_hojicha","Hojicha"),("cup_koucha","Wakocha")],
@@ -379,6 +393,13 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .z{{zoom:1.16}}
 .ia .z{{zoom:1.1}} .en .ia .z{{zoom:1.04}}
 .ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.3}} .en .ib .z{{zoom:1.2}} .ic .z{{zoom:1.0}}
+.tl{{margin-top:6mm;position:relative}} .tl:before{{content:"";position:absolute;left:17mm;top:2mm;bottom:2mm;width:.3mm;background:var(--gold);opacity:.7}}
+.tl>div{{display:flex;position:relative;padding-bottom:5.2mm}} .tl>div:last-child{{padding-bottom:0}}
+.tl>div:after{{content:"";position:absolute;left:16.15mm;top:1.5mm;width:2mm;height:2mm;border-radius:50%;background:var(--paper,#fdfdfb);border:.3mm solid var(--gold);box-sizing:border-box}}
+.tl>div.yr:after{{background:var(--gold)}} .tl>div.no:after{{width:1.2mm;height:1.2mm;left:16.55mm;top:1.9mm;background:var(--gold);border:0}}
+.tl i{{flex:0 0 14mm;font-style:normal;text-align:right;font:500 9pt/1.3 var(--hf);color:var(--green);letter-spacing:.04em;white-space:nowrap}} .tl .yr i{{font:500 13pt/1 'Cormorant Garamond',serif;letter-spacing:.02em}} .tl i small{{font-size:8pt}}
+.tl>div>div{{margin-left:8mm}} .tl b{{display:block;font:600 8.8pt/1.35 var(--hf);color:var(--green);letter-spacing:.05em}} .tl span{{display:block;font-size:7.4pt;line-height:1.6;color:var(--soft);margin-top:.6mm}}
+.en .tl i{{font-size:10.4pt;letter-spacing:0}} .en .tl .yr i{{font-size:13pt}} .en .tl b{{font-size:10.6pt;letter-spacing:0}} .en .tl span{{font-size:8.8pt;line-height:1.3}}
 .ia .stats{{margin-top:5mm}} .ia .ins{{margin-top:6mm;border-top:.3mm solid var(--gold);padding-top:1.6mm}} .ia .ins>div{{margin-top:3.4mm}}
 .ic .grp{{margin-top:3.6mm}} .ic .grp h3{{margin-bottom:.8mm}} .ic .grp li{{padding:1.3mm 0;font-size:9pt}} .en .ic .grp li{{font-size:10pt}} .en .ic .grp li small{{display:inline;margin-left:1.2mm;font-size:6.6pt}}
 .ic h4{{font:600 10.5pt/1.3 var(--hf);letter-spacing:.1em;color:var(--green);margin-top:5mm;padding-top:4.2mm;border-top:.3mm solid var(--gold)}} .en .ic h4{{font-size:13pt;letter-spacing:.02em}}
@@ -423,8 +444,8 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
     cover = f"""<img class="ph" src="img/chabatake.jpg"><div class="fade"></div>
 <div class="tx"><h1 style="margin-top:0">{t['tag']}</h1>
 <div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div></div><div class="lg"><span><img class="logo" src="img/logo_white.png"></span></div>"""
-    ab = (head(d, "aboutH", "aboutE") + "".join(f"<p>{p}</p>" for p in d["aboutP"][:2]) + f"<p>{t['aboutLast']}</p>" + statsrow(d)
-          + '<div class="ins">' + "".join(f'<div>{sprig("#4f5f3a", 2.2, "")}<div><b>{h}</b><span>{p}</span></div></div>' for h, p in t["extra"]) + '</div>')
+    ab = (head(d, "aboutH", "aboutE") + f"<p>{t['tlLead']}</p>" + '<div class="tl">'
+          + "".join(f'<div class="{"yr" if y[:1].isdigit() else ("" if y else "no")}"><i>{y}<small>{u}</small></i><div><b>{h}</b><span>{p}</span></div></div>' for y, u, h, p in t["tl"]) + '</div>')
     def shots(items, cls):
         return f'<div class="shots {cls}">' + "".join(f'<figure><img src="img/{f}.jpg"><figcaption>{c}</figcaption></figure>' for f, c in items) + '</div>'
     grp = teas(d, lead=False, foot=False).split('<div class="rule"></div>', 1)[1]
