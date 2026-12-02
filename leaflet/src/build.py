@@ -409,7 +409,7 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 <div style="margin-top:9mm">{japan_map(d, t)}</div>
 <div class="addr" style="position:absolute;left:0;right:0;bottom:{B+13}mm"><b>{d['company']}</b>{d['addr']}<br><span class="lat" style="letter-spacing:.1em;font-size:8.6pt">yusando.com</span></div>"""
     cover = f"""<img class="ph" src="img/chabatake.jpg"><div class="fade"></div>
-<div class="tx"><div class="k">{d['kicker']}</div><h1>{t['tag']}</h1><div class="sub">{t['tagSub']}</div>
+<div class="tx"><h1 style="margin-top:0">{t['tag']}</h1>
 <div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div></div><div class="lg"><span><img class="logo" src="img/logo_white.png"></span></div>"""
     ab = (head(d, "aboutH", "aboutE") + "".join(f"<p>{p}</p>" for p in d["aboutP"][:2]) + f"<p>{t['aboutLast']}</p>" + statsrow(d)
           + '<div class="ins">' + "".join(f'<div>{sprig("#4f5f3a", 2.2, "")}<div><b>{h}</b><span>{p}</span></div></div>' for h, p in t["extra"]) + '</div>')
