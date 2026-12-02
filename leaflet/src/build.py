@@ -263,6 +263,7 @@ TRI = {
            ("古民家", "古民家を自分たちの手で改修し、カフェとして開く準備を進めています。"),
            ("世界から集まる仲間", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。")],
     mapNara="奈良県", mapDot="都祁", mapCap="奈良・都祁（大和高原）",
+    lineH="お茶のラインナップ", lineE="OUR TEAS",
     cycH="一年が、巡る。", cycE="THE YEAR COMES ROUND", cycC=["自然の動きに", "合わせて"],
     months=["はるばんちゃ", "白茶", "森のお茶", "碾茶", "ほうじ茶", "お休み", "発酵番茶", "花茶・はなばんちゃ", "三年番茶", "三年番茶", "お休み", "寒茶"],
     monSub={2: "紅茶・烏龍茶・釜炒り茶"}, mu="月",
@@ -277,6 +278,7 @@ TRI = {
            ("Old farmhouse", "We are renovating an old farmhouse by hand, and preparing to open it as a café."),
            ("An international team", "People from Japan and abroad make our tea together, across countries and languages.")],
     mapNara="Nara", mapDot="Tsuge", mapCap="Tsuge, Yamato Plateau, Nara",
+    lineH="Our range", lineE="ラインナップ",
     cycH="The year comes round", cycE="一年が、巡る。", cycC=["in tune", "with nature"],
     months=["Haru bancha", "White tea", "Forest teas", "Tencha", "Hojicha", "Rest", "Fermented bancha", "Flower tea, Hana bancha", "Sannen bancha", "Sannen bancha", "Rest", "Kancha"],
     monSub={2: "black, oolong, kamairicha"}, mu="",
@@ -355,7 +357,7 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .ia .stats{{margin-top:5mm}} .ia .ins{{margin-top:6mm;border-top:.3mm solid var(--gold);padding-top:1.6mm}} .ia .ins>div{{margin-top:3.4mm}}
 .ic .grp{{margin-top:2.6mm}} .ic .grp li{{padding:1.2mm 0;font-size:9pt}} .en .ic .grp li{{font-size:10pt}} .en .ic .grp li small{{display:inline;margin-left:1.2mm;font-size:6.6pt}}
 .ic h4{{font:600 10.5pt/1.3 var(--hf);letter-spacing:.1em;color:var(--green);margin-top:5mm;padding-top:3.4mm;border-top:.3mm solid var(--gold)}} .en .ic h4{{font-size:13pt;letter-spacing:.02em}}
-.ic h4 small{{font:600 5.8pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);margin-left:2.4mm}}
+.ic h4.first{{border-top:0;margin-top:0;padding-top:0}} .ic h4 small{{font:600 5.8pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);margin-left:2.4mm}}
 .leg{{display:flex;justify-content:center;gap:4mm;font-size:6.2pt;color:var(--soft);margin-top:.6mm}} .en .leg{{font-size:7.4pt}}
 .leg i{{display:inline-block;width:2.2mm;height:2.2mm;border-radius:50%;margin-right:1mm;vertical-align:-.2mm}}
 .ib .ins{{margin-top:7mm}} .ib .ins>div{{margin-top:4.4mm}}
@@ -385,7 +387,9 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 <img class="logo" src="img/logo_ink.png">"""
     ab = (head(d, "aboutH", "aboutE") + "".join(f"<p>{p}</p>" for p in d["aboutP"][:2]) + f"<p>{t['aboutLast']}</p>" + statsrow(d)
           + '<div class="ins">' + "".join(f'<div>{sprig("#4f5f3a", 2.2, "")}<div><b>{h}</b><span>{p}</span></div></div>' for h, p in t["extra"]) + '</div>')
-    tea = teas(d, lead=False, foot=False) + f'<h4>{t["cycH"]}<small>{t["cycE"]}</small></h4>' + cycle(d, t)
+    grp = teas(d, lead=False, foot=False).split('<div class="rule"></div>', 1)[1]
+    tea = (head(d, "teaH", "teaE") + f'<h4 class="first">{t["cycH"]}<small>{t["cycE"]}</small></h4>' + cycle(d, t)
+           + f'<h4>{t["lineH"]}<small>{t["lineE"]}</small></h4>' + grp)
     out = f'<section class="sheet"><div class="pn oa"><div class="z">{brew(d)}</div></div><div class="pn ob">{back}</div><div class="pn oc cv">{cover}</div></section>'
     ins = f'<section class="sheet"><div class="pn ia"><div class="z">{ab}</div></div><div class="pn ib"><div class="z">{natural(d)}</div></div><div class="pn ic"><div class="z">{tea}</div></div>{field("#eeece0", "#e6e3d5", "15mm")}</section>'
     return doc(d, f"Yusando trifold {d['lang']}", (297+2*B, 210+2*B), out + ins, css)
