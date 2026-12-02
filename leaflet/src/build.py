@@ -33,9 +33,9 @@ T = {
              ("農薬を使わないことで", "茶の木そのものが強くなり、まわりの環境と調和して育ちます。")],
     teaH="悠三堂のお茶", teaE="OUR TEAS",
     teaLead="2015年は、抹茶・煎茶・ほうじ茶の3種類から。いまは12種類以上のお茶を作っています。",
-    groups=[("定番のお茶", [("抹茶", "石臼挽き"), ("煎茶", ""), ("ほうじ茶", ""), ("玄米茶", "")]),
-            ("新しいお茶", [("和紅茶", ""), ("白茶", ""), ("釜炒り茶", ""), ("烏龍茶", "")]),
-            ("番茶", [("しろばんちゃ", ""), ("あかばんちゃ", ""), ("くろばんちゃ", ""), ("三年番茶", "")])],
+    groups=[("自然栽培の日本茶", [("抹茶", "石臼挽き"), ("煎茶", ""), ("ほうじ茶", ""), ("玄米茶", "")]),
+            ("森で作る自然茶", [("和紅茶", ""), ("白茶", ""), ("釜炒り茶", ""), ("烏龍茶", "")]),
+            ("自然発酵番茶", [("しろばんちゃ", ""), ("あかばんちゃ", ""), ("くろばんちゃ", ""), ("三年番茶", "")])],
     teaNote="和紅茶・白茶・釜炒り茶は、自然栽培だからこそおいしいと言われるお茶です。",
     teaFoot="季節限定のお茶もあります。種類と価格は、オンラインショップをご覧ください。",
     brewH="おいしい淹れ方", brewE="HOW TO BREW", brewSub="1〜2人分のめやす",
@@ -78,9 +78,9 @@ T = {
              ("By using no pesticides", "The plant itself grows stronger, and lives in harmony with its environment.")],
     teaH="Our teas", teaE="悠三堂のお茶",
     teaLead="In 2015 we began with three teas: matcha, sencha and hojicha. Today we make more than twelve.",
-    groups=[("The classics", [("Matcha", "stone-milled"), ("Sencha", ""), ("Hojicha", "roasted"), ("Genmaicha", "")]),
-            ("New kinds of tea", [("Wakocha", "Japanese black tea"), ("White tea", ""), ("Kamairicha", "pan-fired"), ("Oolong", "")]),
-            ("Bancha", [("Shiro bancha", ""), ("Aka bancha", ""), ("Kuro bancha", ""), ("Sannen bancha", "")])],
+    groups=[("Natural Agriculture Japanese teas", [("Matcha", "stone-milled"), ("Sencha", ""), ("Hojicha", "roasted"), ("Genmaicha", "")]),
+            ("Natural teas made in the forest", [("Wakocha", "Japanese black tea"), ("White tea", ""), ("Kamairicha", "pan-fired"), ("Oolong", "")]),
+            ("Naturally fermented bancha", [("Shiro bancha", ""), ("Aka bancha", ""), ("Kuro bancha", ""), ("Sannen bancha", "")])],
     teaNote="Wakocha, white tea and kamairicha are said to taste even better when grown by Natural Agriculture.",
     teaFoot="Seasonal teas are also available. See the full range and prices in our online store.",
     brewH="How to brew", brewE="おいしい淹れ方", brewSub="A guide for 1–2 cups",
@@ -170,7 +170,8 @@ td small{display:block;font-size:5.6pt;color:#85826f;margin-top:.3mm}
 .tip span{font-size:7.2pt;line-height:1.6;color:var(--soft);display:block}
 .en .tip span{font-size:8.6pt;line-height:1.25}
 .more{display:flex;align-items:center;gap:3mm;margin-top:5mm}
-.more img{width:14mm;height:14mm;padding:1.2mm;background:#fff;border:.25mm solid var(--line);border-radius:1.2mm;box-sizing:border-box;flex:none}
+.pn>.more{position:absolute;bottom:15mm;margin:0}
+.more img{width:18mm;height:18mm;padding:1.2mm;background:#fff;border:.25mm solid var(--line);border-radius:1.2mm;box-sizing:border-box;flex:none}
 .more .l{font:600 5.6pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
 .more .t{font:600 8pt/1.3 var(--hf);color:var(--green);letter-spacing:.06em;margin-top:1.2mm}
 .en .more .t{font-size:9.6pt;letter-spacing:0}
@@ -281,7 +282,7 @@ TRI = {
            ("古民家", "古民家を自分たちの手で改修し、カフェとして開く準備を進めています。"),
            ("世界から集まる仲間", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。")],
     cups=[("cup_sencha","煎茶"),("cup_kamairi","釜炒り茶"),("cup_hojicha","ほうじ茶"),("cup_koucha","和紅茶")],
-    packs=[("pack_shiro","しろばんちゃ"),("pack_aka","あかばんちゃ"),("pack_kuro","くろばんちゃ")],
+    packs=[("pack_shiro","しろばんちゃ"),("pack_aka","あかばんちゃ"),("pack_kuro","くろばんちゃ"),("pack_hakucha","白茶")],
     mapNara="奈良県", mapDot="都祁", mapCap="奈良・都祁（大和高原）",
     lineH="お茶のラインナップ", lineE="OUR TEAS",
     cycH="一年が、巡る。", cycE="THE YEAR COMES ROUND", cycC=["自然の動きに", "合わせて"],
@@ -298,7 +299,7 @@ TRI = {
            ("Old farmhouse", "We are renovating an old farmhouse by hand, and preparing to open it as a café."),
            ("An international team", "People from Japan and abroad make our tea together, across countries and languages.")],
     cups=[("cup_sencha","Sencha"),("cup_kamairi","Kamairicha"),("cup_hojicha","Hojicha"),("cup_koucha","Wakocha")],
-    packs=[("pack_shiro","Shiro bancha"),("pack_aka","Aka bancha"),("pack_kuro","Kuro bancha")],
+    packs=[("pack_shiro","Shiro bancha"),("pack_aka","Aka bancha"),("pack_kuro","Kuro bancha"),("pack_hakucha","White tea")],
     mapNara="Nara", mapDot="Tsuge", mapCap="Tsuge, Yamato Plateau, Nara",
     lineH="Our range", lineE="ラインナップ",
     cycH="The year comes round", cycE="一年が、巡る。", cycC=["in tune", "with nature"],
@@ -377,12 +378,12 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .ia .z{{zoom:1.1}} .en .ia .z{{zoom:1.04}}
 .ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.16}} .en .ib .z{{zoom:1.08}} .ic .z{{zoom:1.0}}
 .ia .stats{{margin-top:5mm}} .ia .ins{{margin-top:6mm;border-top:.3mm solid var(--gold);padding-top:1.6mm}} .ia .ins>div{{margin-top:3.4mm}}
-.ic .grp{{margin-top:2.6mm}} .ic .grp li{{padding:1.2mm 0;font-size:9pt}} .en .ic .grp li{{font-size:10pt}} .en .ic .grp li small{{display:inline;margin-left:1.2mm;font-size:6.6pt}}
-.ic h4{{font:600 10.5pt/1.3 var(--hf);letter-spacing:.1em;color:var(--green);margin-top:5mm;padding-top:3.4mm;border-top:.3mm solid var(--gold)}} .en .ic h4{{font-size:13pt;letter-spacing:.02em}}
+.ic .grp{{margin-top:2.2mm}} .ic .grp li{{padding:.9mm 0;font-size:9pt}} .en .ic .grp li{{font-size:10pt}} .en .ic .grp li small{{display:inline;margin-left:1.2mm;font-size:6.6pt}}
+.ic h4{{font:600 10.5pt/1.3 var(--hf);letter-spacing:.1em;color:var(--green);margin-top:3.6mm;padding-top:3mm;border-top:.3mm solid var(--gold)}} .en .ic h4{{font-size:13pt;letter-spacing:.02em}}
 .shots{{display:grid;gap:2mm;margin-top:4.5mm}} .shots.c4{{grid-template-columns:repeat(4,1fr)}} .shots.p3{{grid-template-columns:repeat(4,1fr);gap:2.4mm;margin-top:3.6mm}}
-.shots figure{{margin:0}} .shots img{{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:1mm}} .shots.p3 img{{aspect-ratio:4/5}} .shots .q img{{aspect-ratio:1;object-fit:contain;background:#fff;border:.25mm solid var(--line);padding:1.2mm;box-sizing:border-box;margin-top:2.6mm}} .shots .q figcaption{{color:var(--green);font-weight:600}} .ic svg{{width:90%!important;margin-left:auto;margin-right:auto}} .ic .shots svg{{width:auto!important}}
+.shots figure{{margin:0}} .shots img{{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:1mm}} .shots.p3 img{{aspect-ratio:1}} .en .shots.p3 img{{aspect-ratio:4/3}} .shots .q img{{aspect-ratio:1;object-fit:contain;background:#fff;border:.25mm solid var(--line);padding:1.2mm;box-sizing:border-box;margin-top:2.6mm}} .shots .q figcaption{{color:var(--green);font-weight:600}} .ic svg{{width:76%!important;margin-left:auto;margin-right:auto}} .ic .shots svg{{width:auto!important}}
 .shots figcaption{{font:500 6.4pt/1.2 var(--hf);letter-spacing:.06em;color:var(--soft);text-align:center;margin-top:1.2mm}} .en .shots figcaption{{font-size:7.6pt;letter-spacing:0}}
-.ib .fieldph{{z-index:2;position:absolute;left:0;right:0;bottom:0;width:100%;height:{B+44}mm;object-fit:cover}}
+.ob .qr .box{{padding:1.2mm;box-sizing:border-box;border-radius:1.2mm}} .ib .fieldph{{position:absolute;left:9mm;width:82mm;bottom:39mm;height:36mm;object-fit:cover;object-position:50% 35%;border-radius:1mm}}
 .ic h4.first{{border-top:0;margin-top:0;padding-top:0}} .ic h4 small{{font:600 5.8pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);margin-left:2.4mm}}
 .leg{{display:flex;justify-content:center;gap:4mm;font-size:6.2pt;color:var(--soft);margin-top:.6mm}} .en .leg{{font-size:7.4pt}}
 .leg i{{display:inline-block;width:2.2mm;height:2.2mm;border-radius:50%;margin-right:1mm;vertical-align:-.2mm}}
@@ -403,7 +404,7 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 <img src="img/logo_ink.png" style="width:46mm;display:block;margin:0 auto 5mm">
 <div style="font:500 9pt/1.7 var(--hf);letter-spacing:{'.1em' if d['lang']=='ja' else '.02em'};color:var(--green)">{t['tagLine']}</div>
 <div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm auto 7mm"></div>
-<div style="display:flex;justify-content:center;gap:7mm">{qr(d,'shop','27mm')}{qr(d,'yt','27mm')}</div>
+<div style="display:flex;justify-content:center;gap:7mm">{qr(d,'shop','18mm')}{qr(d,'yt','18mm')}</div>
 </div>
 <div style="margin-top:9mm">{japan_map(d, t)}</div>
 <div class="addr" style="position:absolute;left:0;right:0;bottom:{B+13}mm"><b>{d['company']}</b>{d['addr']}<br><span class="lat" style="letter-spacing:.1em;font-size:8.6pt">yusando.com</span></div>"""
@@ -416,9 +417,9 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
         return f'<div class="shots {cls}">' + "".join(f'<figure><img src="img/{f}.jpg"><figcaption>{c}</figcaption></figure>' for f, c in items) + '</div>'
     grp = teas(d, lead=False, foot=False).split('<div class="rule"></div>', 1)[1]
     tea = (head(d, "teaH", "teaE") + f'<h4 class="first">{t["cycH"]}<small>{t["cycE"]}</small></h4>' + cycle(d, t)
-           + f'<h4>{t["lineH"]}<small>{t["lineE"]}</small></h4>' + grp.split('<div class="note">')[0] + shots(t["packs"], "p3").replace('</div>', f'<figure class="q"><img src="img/qr_teas_{d["lang"]}.svg"><figcaption>{MORE[d["lang"]]["teasS"]}</figcaption></figure></div>'))
-    out = f'<section class="sheet"><div class="pn oa"><div class="z">{brew(d)}{shots(t["cups"], "c4")}{more(d, "brew")}</div></div><div class="pn ob">{back}</div><div class="pn oc cv">{cover}</div></section>'
-    ins = f'<section class="sheet"><div class="pn ia"><div class="z">{ab}{more(d, "about")}</div></div><div class="pn ib"><div class="z">{natural(d)}{more(d, "natural")}</div><img class="fieldph" src="img/field.jpg"></div><div class="pn ic"><div class="z">{tea}</div></div>{field("#eeece0", "#e6e3d5", "15mm")}</section>'
+           + f'<h4>{t["lineH"]}<small>{t["lineE"]}</small></h4>' + grp.split('<div class="note">')[0] + shots(t["packs"], "p3"))
+    out = f'<section class="sheet"><div class="pn oa"><div class="z">{brew(d)}{shots(t["cups"], "c4")}</div>{more(d, "brew")}</div><div class="pn ob">{back}</div><div class="pn oc cv">{cover}</div></section>'
+    ins = f'<section class="sheet"><div class="pn ia"><div class="z">{ab}</div>{more(d, "about")}</div><div class="pn ib"><div class="z">{natural(d)}</div><img class="fieldph" src="img/field.jpg">{more(d, "natural")}</div><div class="pn ic"><div class="z">{tea}</div>{more(d, "teas")}</div>{field("#eeece0", "#e6e3d5", "15mm")}</section>'
     return doc(d, f"Yusando trifold {d['lang']}", (297+2*B, 210+2*B), out + ins, css)
 
 # ---------- 2. A4 チラシ（片面） ----------
