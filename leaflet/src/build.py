@@ -280,8 +280,9 @@ TRI = {
     tlLead="奈良・都祁（大和高原）で、農薬も肥料も使わない自然栽培のお茶を作っています。",
     tl=[("2015", "", "ゼロから茶畑を始める", "奈良・都祁で、自然栽培のお茶づくりを始めました。"),
         ("2015", "〜", "茶畑を引き継ぐ", "まわりで慣行農法をやめた茶畑を引き継ぎ、少しずつ自然栽培へ。"),
-        ("", "", "有機JAS認証を取得", "そのうえで、有機肥料も使わない自然栽培で育てています。"),
-        ("", "", "世界から仲間が集まる", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。"),
+        ("2018", "", "有機JAS認証を取得", "そのうえで、有機肥料も使わない自然栽培で育てています。"),
+        ("2020", "", "古民家の改修を始める", "自分たちの手で、少しずつ直しています。"),
+        ("2023", "", "世界から仲間が集まる", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。"),
         ("いま", "", "茶畑3.5ha、お茶は12種類以上", "11年あまりで、3.5ヘクタールの茶畑が自然栽培に変わりました。"),
         ("これから", "", "心と体に優しいお茶を", "地球と人間、心と体に優しいお茶つくりを続けていきます。")],
     extra=[("有機JAS", "有機JAS認証を取得。そのうえで、有機肥料も使わない自然栽培で育てています。"),
@@ -290,7 +291,7 @@ TRI = {
     packs=[("pack_shiro","しろばんちゃ"),("pack_aka","あかばんちゃ"),("pack_kuro","くろばんちゃ"),("pack_hakucha","白茶")],
     backP="奈良市の東部、標高約500mの大和高原。悠三堂の茶畑は、この都祁の里にあります。",
     backInfo=[("茶畑ツアー", "茶畑を歩きながら、お茶づくりの現場をご案内します。"),
-              ("古民家", "古民家を自分たちの手で改修し、カフェとして開く準備を進めています。")],
+              ("古民家", "改修を進めている古民家。カフェとして開く準備をしています。")],
     mapNara="奈良県", mapDot="都祁", mapCap="奈良・都祁（大和高原）",
     lineH="お茶のラインナップ", lineE="OUR TEAS",
     cycH="季節に合わせたお茶作り", cycE="WITH THE SEASONS", cycC=["自然の動きに", "合わせて"],
@@ -305,8 +306,9 @@ TRI = {
     tlLead="We make tea on the Yamato Plateau in Nara by Natural Agriculture: pesticide-free and fertilizer-free.",
     tl=[("2015", "", "Starting from zero", "We began growing tea by Natural Agriculture in Tsuge, Nara."),
         ("2015", "–", "Taking over tea fields", "As neighbours gave up conventional tea farming, we took over their fields and converted them one by one."),
-        ("", "", "Organic JAS certified", "Beyond that, we use no fertilizer at all, not even organic."),
-        ("", "", "An international team", "People from Japan and abroad make our tea together, across countries and languages."),
+        ("2018", "", "Organic JAS certified", "Beyond that, we use no fertilizer at all, not even organic."),
+        ("2020", "", "Renovating an old farmhouse", "We are restoring it little by little, by hand."),
+        ("2023", "", "An international team", "People from Japan and abroad make our tea together, across countries and languages."),
         ("Today", "", "3.5 hectares, 12+ kinds of tea", "In more than 11 years, 3.5 hectares have been converted to Natural Agriculture."),
         ("Ahead", "", "Tea kind to mind and body", "We will keep making tea that is kind to the earth and to people."),],
     extra=[("Organic JAS", "Certified under Japan’s Organic JAS standard. Beyond that, we use no fertilizer at all, not even organic."),
@@ -315,7 +317,7 @@ TRI = {
     packs=[("pack_shiro","Shiro bancha"),("pack_aka","Aka bancha"),("pack_kuro","Kuro bancha"),("pack_hakucha","White tea")],
     backP="The Yamato Plateau, about 500 m above sea level in the east of Nara City. Our tea fields are here, in the village of Tsuge.",
     backInfo=[("Tea field tours", "Walk the tea fields with us and see how the tea is made."),
-              ("Old farmhouse", "We are renovating an old farmhouse by hand, and preparing to open it as a café.")],
+              ("Old farmhouse", "Our old farmhouse, under renovation. We are preparing to open it as a café.")],
     mapNara="Nara", mapDot="Tsuge", mapCap="Tsuge, Yamato Plateau, Nara",
     lineH="Our range", lineE="ラインナップ",
     cycH="Tea making with the seasons", cycE="", cycC=["in tune", "with nature"],
@@ -394,7 +396,7 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .ia .z{{zoom:1.1}} .en .ia .z{{zoom:1.04}}
 .ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.3}} .en .ib .z{{zoom:1.2}} .ic .z{{zoom:1.0}}
 .tl{{margin-top:6mm;position:relative}} .tl:before{{content:"";position:absolute;left:17mm;top:2mm;bottom:2mm;width:.3mm;background:var(--gold);opacity:.7}}
-.tl>div{{display:flex;position:relative;padding-bottom:5.2mm}} .tl>div:last-child{{padding-bottom:0}}
+.tl>div{{display:flex;position:relative;padding-bottom:4.2mm}} .tl>div:last-child{{padding-bottom:0}}
 .tl>div:after{{content:"";position:absolute;left:16.15mm;top:1.5mm;width:2mm;height:2mm;border-radius:50%;background:var(--paper,#fdfdfb);border:.3mm solid var(--gold);box-sizing:border-box}}
 .tl>div.yr:after{{background:var(--gold)}} .tl>div.no:after{{width:1.2mm;height:1.2mm;left:16.55mm;top:1.9mm;background:var(--gold);border:0}}
 .tl i{{flex:0 0 14mm;font-style:normal;text-align:right;font:500 9pt/1.3 var(--hf);color:var(--green);letter-spacing:.04em;white-space:nowrap}} .tl .yr i{{font:500 13pt/1 'Cormorant Garamond',serif;letter-spacing:.02em}} .tl i small{{font-size:8pt}}
@@ -407,8 +409,8 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .shots figure{{margin:0}} .shots img{{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:1mm}} .shots.p3 img{{aspect-ratio:1}} .en .shots.p3 img{{aspect-ratio:4/3}} .shots .q img{{aspect-ratio:1;object-fit:contain;background:#fff;border:.25mm solid var(--line);padding:1.2mm;box-sizing:border-box;margin-top:2.6mm}} .shots .q figcaption{{color:var(--green);font-weight:600}} .en .ic svg{{width:78%!important}} .ic svg{{margin-top:3mm!important;width:84%;margin-left:auto;margin-right:auto}} .ic .shots svg{{width:auto!important}}
 .shots figcaption{{font:500 6.4pt/1.2 var(--hf);letter-spacing:.06em;color:var(--soft);text-align:center;margin-top:1.2mm}} .en .shots figcaption{{font-size:7.6pt;letter-spacing:0}}
 .ob .bp{{font:400 7.6pt/1.8 var(--hf);color:var(--ink);text-align:center;margin:3mm 2mm 0}} .en .ob .bp{{font-size:9pt;line-height:1.4}}
-.ob .kom{{display:block;width:100%;height:24mm;object-fit:cover;border-radius:1mm;margin-top:4mm}}
-.ob .binfo{{margin-top:4mm;border-top:.25mm solid var(--line)}} .ob .binfo>div{{display:flex;gap:3mm;padding:1.9mm 0;border-bottom:.25mm solid var(--line);align-items:baseline}}
+.ob .kom{{display:block;width:100%;height:31mm;object-fit:cover;border-radius:1mm;margin-top:3.4mm}} .ob .mapw{{margin:0}}
+.ob .binfo{{margin-top:3mm;border-top:.25mm solid var(--line)}} .ob .binfo>div{{display:flex;gap:3mm;padding:1.5mm 0;border-bottom:.25mm solid var(--line);align-items:baseline}}
 .ob .binfo b{{flex:none;width:19mm;font:600 7.6pt/1.5 var(--hf);color:var(--green);letter-spacing:.06em}} .ob .binfo span{{font:400 7.2pt/1.6 var(--hf);color:var(--ink)}}
 .en .ob .binfo b{{font-size:9pt;letter-spacing:0;width:22mm}} .en .ob .binfo span{{font-size:8.4pt;line-height:1.35}}
 .ob .bbot{{position:absolute;left:0;right:0;bottom:38mm;text-align:center}} .ob .more2{{position:absolute;left:7mm;right:5mm;bottom:15mm;display:flex;gap:3mm}} .ob .more2 .more{{margin:0;gap:2.4mm;flex:1}} .ob .more2 .t{{font-size:6.8pt;letter-spacing:0;margin-top:0;white-space:nowrap}} .en .ob .more2 .t{{font-size:9pt}} .ob .bbot .addr{{position:static}}
@@ -433,10 +435,9 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
     info = "".join(f"<div><b>{h}</b><span>{p}</span></div>" for h, p in t["backInfo"])
     back = f"""<div style="text-align:center">
 <img src="img/logo_ink.png" style="width:46mm;display:block;margin:0 auto 4mm">
-<div style="font:500 9pt/1.7 var(--hf);letter-spacing:{'.1em' if d['lang']=='ja' else '.02em'};color:var(--green)">{t['tagLine']}</div>
-<div style="width:9mm;height:.3mm;background:var(--gold);margin:4.5mm auto 4mm"></div>
+<div style="width:9mm;height:.3mm;background:var(--gold);margin:1mm auto 4mm"></div>
 </div>
-{japan_map(d, t)}
+<div class="mapw">{japan_map(d, t)}</div>
 <p class="bp">{t['backP']}</p>
 {kom}<div class="binfo">{info}</div>
 <div class="bbot"><div class="addr"><b>{d['company']}</b>{d['addr']}</div></div>
