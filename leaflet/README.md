@@ -32,3 +32,10 @@ python3 fetch_fonts.py   # 初回だけ。フォントを src/fonts に取得
 python3 build.py         # 文章は build.py の T を直す
 node render.js           # out/ にPDFと画像を書き出す
 ```
+
+## 三つ折りのQRと写真（追記）
+
+- 各面の「くわしくはこちら」のリンク先は `src/build.py` の `LINKS`。自然栽培・淹れ方は専用ページのURLが未定で、いまはトップページ
+- 写真は Drive の `Photos/product_image_vincent`（商品）と `Photos from nini`（茶畑）から切り出したもの（`src/img/cup_*.jpg`, `pack_*.jpg`, `field.jpg`）
+- 住所は 奈良市都祁吐山町920。郵便番号 632-0221 は要確認
+

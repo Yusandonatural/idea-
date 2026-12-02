@@ -29,8 +29,8 @@ T = {
     rows=[("農薬", ["使用", "原則不使用<small>一部認可資材あり</small>", "不使用"]),
           ("化学肥料", ["使用", "不使用", "不使用"]),
           ("有機肥料", ["使用", "使用", "不使用"])],
-    instead=[("肥料のかわりに", "茶の木が、自然の中から自分で栄養をつくります。"),
-             ("農薬のかわりに", "茶の木そのものが強くなり、まわりの環境と調和して育ちます。")],
+    instead=[("肥料を使わないことで", "茶の木が、自然の中から自分で栄養をつくります。"),
+             ("農薬を使わないことで", "茶の木そのものが強くなり、まわりの環境と調和して育ちます。")],
     teaH="悠三堂のお茶", teaE="OUR TEAS",
     teaLead="2015年は、抹茶・煎茶・ほうじ茶の3種類から。いまは12種類以上のお茶を作っています。",
     groups=[("定番のお茶", [("抹茶", "石臼挽き"), ("煎茶", ""), ("ほうじ茶", ""), ("玄米茶", "")]),
@@ -42,14 +42,14 @@ T = {
     brewCols=["お茶", "茶葉", "お湯", "時間"],
     brew=[("煎茶・釜炒り茶", "4g", "70〜80℃<small>120ml</small>", "1分"),
           ("ほうじ茶・玄米茶・番茶", "4g", "熱湯<small>200ml</small>", "30秒"),
-          ("和紅茶・烏龍茶", "3g", "熱湯<small>200ml</small>", "2〜3分"),
+          ("和紅茶・烏龍茶", "3g", "70〜80℃<small>200ml</small>", "2〜3分<small>3〜4煎楽しめます</small>"),
           ("抹茶", "2g", "80℃<small>70ml</small>", "茶筅で点てる")],
     brewTip=("水出しもおすすめ", "茶葉10gに水1リットル。冷蔵庫で3〜6時間おくと、まろやかな味になります。"),
     brewNote="濃さはお好みで。茶葉の量と時間で調整してください。",
     shopH="オンラインショップ", shopU="yusando.com", shopQR="qr_shop_ja",
     ytH="YouTube", ytU="YUSANDO CHANNEL　@yusando",
     tour="茶畑を訪ねるツアーも行っています。",
-    company="株式会社 悠三堂", addr="〒632-0102　奈良県奈良市上深川町227番地",
+    company="株式会社 悠三堂", addr="〒632-0221　奈良県奈良市都祁吐山町920",
     foot="株式会社 悠三堂　｜　奈良・都祁（大和高原）", footR="yusando.com",
     thanksH="お茶をお迎えいただき、<br>ありがとうございます。",
     thanksP="奈良・都祁（大和高原）で、<br>農薬も肥料も使わずに育てたお茶です。<br>ゆっくり、お楽しみください。",
@@ -74,8 +74,8 @@ T = {
     rows=[("Pesticides", ["Used", "Mostly not<small>some approved inputs</small>", "None"]),
           ("Chemical fertilizer", ["Used", "None", "None"]),
           ("Organic fertilizer", ["Used", "Used", "None"])],
-    instead=[("Instead of fertilizer", "The plant makes its own nourishment from nature."),
-             ("Instead of pesticides", "The plant itself grows stronger, and lives in harmony with its environment.")],
+    instead=[("By using no fertilizer", "The plant makes its own nourishment from nature."),
+             ("By using no pesticides", "The plant itself grows stronger, and lives in harmony with its environment.")],
     teaH="Our teas", teaE="悠三堂のお茶",
     teaLead="In 2015 we began with three teas: matcha, sencha and hojicha. Today we make more than twelve.",
     groups=[("The classics", [("Matcha", "stone-milled"), ("Sencha", ""), ("Hojicha", "roasted"), ("Genmaicha", "")]),
@@ -87,14 +87,14 @@ T = {
     brewCols=["Tea", "Leaf", "Water", "Time"],
     brew=[("Sencha, Kamairicha", "4 g", "70–80°C<small>120 ml</small>", "1 min"),
           ("Hojicha, Genmaicha, Bancha", "4 g", "Boiling<small>200 ml</small>", "30 sec"),
-          ("Wakocha, Oolong", "3 g", "Boiling<small>200 ml</small>", "2–3 min"),
+          ("Wakocha, Oolong", "3 g", "70–80°C<small>200 ml</small>", "2–3 min<small>good for 3–4 infusions</small>"),
           ("Matcha", "2 g", "80°C<small>70 ml</small>", "Whisk")],
     brewTip=("Try it cold-brewed", "10 g of leaf in 1 litre of cold water. Leave in the fridge for 3–6 hours for a soft, mellow tea."),
     brewNote="Adjust the amount of leaf and the time to your taste.",
     shopH="Online store", shopU="yusando.com/en", shopQR="qr_shop_en",
     ytH="YouTube", ytU="YUSANDO CHANNEL  @yusando",
     tour="We also welcome visitors on tea field tours.",
-    company="Yusando Inc.", addr="227 Kamifukawa-cho, Nara-shi, Nara 632-0102, Japan",
+    company="Yusando Inc.", addr="920 Tsugehayama-cho, Nara-shi, Nara 632-0221, Japan",
     foot="Yusando Inc.  |  Yamato Plateau, Nara, Japan", footR="yusando.com",
     thanksH="Thank you for<br>choosing our tea.",
     thanksP="Grown on the Yamato Plateau in Nara,<br>pesticide-free and fertilizer-free.<br>Please take your time and enjoy.",
@@ -106,8 +106,8 @@ T = {
 
 # 各面の「くわしくはこちら」のリンク先。ページができたら path を差し替える（"" はトップページ）。
 LINKS = {"about": "/pages/about", "natural": "", "teas": "/collections/all", "brew": ""}
-MORE = {"ja": dict(about="悠三堂について", natural="自然栽培について", teas="お茶の一覧・ご購入", brew="淹れ方をくわしく", lead="くわしくはこちら"),
-        "en": dict(about="More about Yusando", natural="More on Natural Agriculture", teas="See and buy our teas", brew="More on brewing", lead="Read more")}
+MORE = {"ja": dict(about="悠三堂について", natural="自然栽培について", teas="お茶の一覧・ご購入", teasS="お茶の一覧", brew="淹れ方をくわしく", lead="くわしくはこちら"),
+        "en": dict(about="More about Yusando", natural="More on Natural Agriculture", teas="See and buy our teas", teasS="Our teas", brew="More on brewing", lead="Read more")}
 def link(lang, key):
     return "yusando.com" + ("/en" if lang == "en" else "") + LINKS[key]
 
@@ -280,6 +280,8 @@ TRI = {
            ("有機JAS", "有機JAS認証を取得。そのうえで、有機肥料も使わない自然栽培で育てています。"),
            ("古民家", "古民家を自分たちの手で改修し、カフェとして開く準備を進めています。"),
            ("世界から集まる仲間", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。")],
+    cups=[("cup_sencha","煎茶"),("cup_kamairi","釜炒り茶"),("cup_hojicha","ほうじ茶"),("cup_koucha","和紅茶")],
+    packs=[("pack_shiro","しろばんちゃ"),("pack_aka","あかばんちゃ"),("pack_kuro","くろばんちゃ")],
     mapNara="奈良県", mapDot="都祁", mapCap="奈良・都祁（大和高原）",
     lineH="お茶のラインナップ", lineE="OUR TEAS",
     cycH="一年が、巡る。", cycE="THE YEAR COMES ROUND", cycC=["自然の動きに", "合わせて"],
@@ -295,6 +297,8 @@ TRI = {
            ("Organic JAS", "Certified under Japan’s Organic JAS standard. Beyond that, we use no fertilizer at all, not even organic."),
            ("Old farmhouse", "We are renovating an old farmhouse by hand, and preparing to open it as a café."),
            ("An international team", "People from Japan and abroad make our tea together, across countries and languages.")],
+    cups=[("cup_sencha","Sencha"),("cup_kamairi","Kamairicha"),("cup_hojicha","Hojicha"),("cup_koucha","Wakocha")],
+    packs=[("pack_shiro","Shiro bancha"),("pack_aka","Aka bancha"),("pack_kuro","Kuro bancha")],
     mapNara="Nara", mapDot="Tsuge", mapCap="Tsuge, Yamato Plateau, Nara",
     lineH="Our range", lineE="ラインナップ",
     cycH="The year comes round", cycE="一年が、巡る。", cycC=["in tune", "with nature"],
@@ -371,10 +375,14 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .ic{{left:{B+200}mm;width:{97+B}mm;padding-left:9mm;padding-right:{B+10}mm}}
 .z{{zoom:1.16}}
 .ia .z{{zoom:1.1}} .en .ia .z{{zoom:1.04}}
-.ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.3}} .en .ib .z{{zoom:1.2}} .ic .z{{zoom:1.0}}
+.ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.16}} .en .ib .z{{zoom:1.08}} .ic .z{{zoom:1.0}}
 .ia .stats{{margin-top:5mm}} .ia .ins{{margin-top:6mm;border-top:.3mm solid var(--gold);padding-top:1.6mm}} .ia .ins>div{{margin-top:3.4mm}}
 .ic .grp{{margin-top:2.6mm}} .ic .grp li{{padding:1.2mm 0;font-size:9pt}} .en .ic .grp li{{font-size:10pt}} .en .ic .grp li small{{display:inline;margin-left:1.2mm;font-size:6.6pt}}
 .ic h4{{font:600 10.5pt/1.3 var(--hf);letter-spacing:.1em;color:var(--green);margin-top:5mm;padding-top:3.4mm;border-top:.3mm solid var(--gold)}} .en .ic h4{{font-size:13pt;letter-spacing:.02em}}
+.shots{{display:grid;gap:2mm;margin-top:4.5mm}} .shots.c4{{grid-template-columns:repeat(4,1fr)}} .shots.p3{{grid-template-columns:repeat(4,1fr);gap:2.4mm;margin-top:3.6mm}}
+.shots figure{{margin:0}} .shots img{{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:1mm}} .shots.p3 img{{aspect-ratio:4/5}} .shots .q img{{aspect-ratio:1;object-fit:contain;background:#fff;border:.25mm solid var(--line);padding:1.2mm;box-sizing:border-box;margin-top:2.6mm}} .shots .q figcaption{{color:var(--green);font-weight:600}} .ic svg{{width:90%!important;margin-left:auto;margin-right:auto}} .ic .shots svg{{width:auto!important}}
+.shots figcaption{{font:500 6.4pt/1.2 var(--hf);letter-spacing:.06em;color:var(--soft);text-align:center;margin-top:1.2mm}} .en .shots figcaption{{font-size:7.6pt;letter-spacing:0}}
+.ib .fieldph{{z-index:2;position:absolute;left:0;right:0;bottom:0;width:100%;height:{B+44}mm;object-fit:cover}}
 .ic h4.first{{border-top:0;margin-top:0;padding-top:0}} .ic h4 small{{font:600 5.8pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);margin-left:2.4mm}}
 .leg{{display:flex;justify-content:center;gap:4mm;font-size:6.2pt;color:var(--soft);margin-top:.6mm}} .en .leg{{font-size:7.4pt}}
 .leg i{{display:inline-block;width:2.2mm;height:2.2mm;border-radius:50%;margin-right:1mm;vertical-align:-.2mm}}
@@ -404,11 +412,13 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 <div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div></div><div class="lg"><span><img class="logo" src="img/logo_ink.png"></span></div>"""
     ab = (head(d, "aboutH", "aboutE") + "".join(f"<p>{p}</p>" for p in d["aboutP"][:2]) + f"<p>{t['aboutLast']}</p>" + statsrow(d)
           + '<div class="ins">' + "".join(f'<div>{sprig("#4f5f3a", 2.2, "")}<div><b>{h}</b><span>{p}</span></div></div>' for h, p in t["extra"]) + '</div>')
+    def shots(items, cls):
+        return f'<div class="shots {cls}">' + "".join(f'<figure><img src="img/{f}.jpg"><figcaption>{c}</figcaption></figure>' for f, c in items) + '</div>'
     grp = teas(d, lead=False, foot=False).split('<div class="rule"></div>', 1)[1]
     tea = (head(d, "teaH", "teaE") + f'<h4 class="first">{t["cycH"]}<small>{t["cycE"]}</small></h4>' + cycle(d, t)
-           + f'<h4>{t["lineH"]}<small>{t["lineE"]}</small></h4>' + grp)
-    out = f'<section class="sheet"><div class="pn oa"><div class="z">{brew(d)}{more(d, "brew")}</div></div><div class="pn ob">{back}</div><div class="pn oc cv">{cover}</div></section>'
-    ins = f'<section class="sheet"><div class="pn ia"><div class="z">{ab}{more(d, "about")}</div></div><div class="pn ib"><div class="z">{natural(d)}{more(d, "natural")}</div></div><div class="pn ic"><div class="z">{tea}{more(d, "teas")}</div></div>{field("#eeece0", "#e6e3d5", "15mm")}</section>'
+           + f'<h4>{t["lineH"]}<small>{t["lineE"]}</small></h4>' + grp.split('<div class="note">')[0] + shots(t["packs"], "p3").replace('</div>', f'<figure class="q"><img src="img/qr_teas_{d["lang"]}.svg"><figcaption>{MORE[d["lang"]]["teasS"]}</figcaption></figure></div>'))
+    out = f'<section class="sheet"><div class="pn oa"><div class="z">{brew(d)}{shots(t["cups"], "c4")}{more(d, "brew")}</div></div><div class="pn ob">{back}</div><div class="pn oc cv">{cover}</div></section>'
+    ins = f'<section class="sheet"><div class="pn ia"><div class="z">{ab}{more(d, "about")}</div></div><div class="pn ib"><div class="z">{natural(d)}{more(d, "natural")}</div><img class="fieldph" src="img/field.jpg"></div><div class="pn ic"><div class="z">{tea}</div></div>{field("#eeece0", "#e6e3d5", "15mm")}</section>'
     return doc(d, f"Yusando trifold {d['lang']}", (297+2*B, 210+2*B), out + ins, css)
 
 # ---------- 2. A4 チラシ（片面） ----------
