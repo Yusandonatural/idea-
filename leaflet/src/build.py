@@ -439,7 +439,7 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 </div>
 <div class="mapw">{japan_map(d, t)}</div>
 <p class="bp">{t['backP']}</p>
-{kom}<div class="binfo">{info}</div>
+<div class="binfo">{info}</div>{kom}
 <div class="bbot"><div class="addr"><b>{d['company']}</b>{d['addr']}</div></div>
 <div class="more2">{"".join(f'<div class="more"><img src="img/{im}.svg"><div><div class="t">{a}</div><div class="s">{b}</div></div></div>' for im, a, b in ((d["shopQR"], d["shopH"], d["shopU"]), ("qr_yt", "YouTube", "@yusando")))}</div>"""
     cover = f"""<img class="ph" src="img/chabatake.jpg"><div class="fade"></div>
