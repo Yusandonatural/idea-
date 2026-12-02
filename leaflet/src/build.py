@@ -376,14 +376,14 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .ic{{left:{B+200}mm;width:{97+B}mm;padding-left:9mm;padding-right:{B+10}mm}}
 .z{{zoom:1.16}}
 .ia .z{{zoom:1.1}} .en .ia .z{{zoom:1.04}}
-.ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.16}} .en .ib .z{{zoom:1.08}} .ic .z{{zoom:1.0}}
+.ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.3}} .en .ib .z{{zoom:1.2}} .ic .z{{zoom:1.0}}
 .ia .stats{{margin-top:5mm}} .ia .ins{{margin-top:6mm;border-top:.3mm solid var(--gold);padding-top:1.6mm}} .ia .ins>div{{margin-top:3.4mm}}
 .ic .grp{{margin-top:2.2mm}} .ic .grp li{{padding:.9mm 0;font-size:9pt}} .en .ic .grp li{{font-size:10pt}} .en .ic .grp li small{{display:inline;margin-left:1.2mm;font-size:6.6pt}}
 .ic h4{{font:600 10.5pt/1.3 var(--hf);letter-spacing:.1em;color:var(--green);margin-top:3.6mm;padding-top:3mm;border-top:.3mm solid var(--gold)}} .en .ic h4{{font-size:13pt;letter-spacing:.02em}}
 .shots{{display:grid;gap:2mm;margin-top:4.5mm}} .shots.c4{{grid-template-columns:repeat(4,1fr)}} .shots.p3{{grid-template-columns:repeat(4,1fr);gap:2.4mm;margin-top:3.6mm}}
-.shots figure{{margin:0}} .shots img{{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:1mm}} .shots.p3 img{{aspect-ratio:1}} .en .shots.p3 img{{aspect-ratio:4/3}} .shots .q img{{aspect-ratio:1;object-fit:contain;background:#fff;border:.25mm solid var(--line);padding:1.2mm;box-sizing:border-box;margin-top:2.6mm}} .shots .q figcaption{{color:var(--green);font-weight:600}} .ic svg{{width:76%!important;margin-left:auto;margin-right:auto}} .ic .shots svg{{width:auto!important}}
+.shots figure{{margin:0}} .shots img{{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:1mm}} .shots.p3 img{{aspect-ratio:1}} .en .shots.p3 img{{aspect-ratio:4/3}} .shots .q img{{aspect-ratio:1;object-fit:contain;background:#fff;border:.25mm solid var(--line);padding:1.2mm;box-sizing:border-box;margin-top:2.6mm}} .shots .q figcaption{{color:var(--green);font-weight:600}} .ic svg{{width:92%!important;margin-left:auto;margin-right:auto}} .ic .shots svg{{width:auto!important}}
 .shots figcaption{{font:500 6.4pt/1.2 var(--hf);letter-spacing:.06em;color:var(--soft);text-align:center;margin-top:1.2mm}} .en .shots figcaption{{font-size:7.6pt;letter-spacing:0}}
-.ob .qr .box{{padding:1.2mm;box-sizing:border-box;border-radius:1.2mm}} .ib .fieldph{{position:absolute;left:9mm;width:82mm;bottom:39mm;height:36mm;object-fit:cover;object-position:50% 35%;border-radius:1mm}}
+.ob .qr .box{{padding:1.2mm;box-sizing:border-box;border-radius:1.2mm}} .ib p,.ib .ins span,.ib .more .s{{color:var(--ink)}} .ib .fieldbg{{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;opacity:.3}} .ib .z,.ib>.more{{position:relative}} .ib>.more{{position:absolute}} .ib .cmp{{background:rgba(255,254,252,.72)}}
 .ic h4.first{{border-top:0;margin-top:0;padding-top:0}} .ic h4 small{{font:600 5.8pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);margin-left:2.4mm}}
 .leg{{display:flex;justify-content:center;gap:4mm;font-size:6.2pt;color:var(--soft);margin-top:.6mm}} .en .leg{{font-size:7.4pt}}
 .leg i{{display:inline-block;width:2.2mm;height:2.2mm;border-radius:50%;margin-right:1mm;vertical-align:-.2mm}}
@@ -398,7 +398,7 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .cv h1{{font:500 18pt/1.62 var(--hf);letter-spacing:.12em;color:var(--green);margin-top:5mm}} .en .cv h1{{font-size:20pt;line-height:1.16;letter-spacing:.01em}}
 .cv .sub{{font:italic 500 8.2pt/1.35 'Cormorant Garamond',serif;color:var(--gold);margin-top:4mm}} .en .cv .sub{{font:400 7.2pt/1.3 'Shippori Mincho',serif;letter-spacing:.12em}}
 .cv .place{{font:400 7pt/1 var(--hf);letter-spacing:.2em;color:var(--soft)}} .en .cv .place{{font-size:8.4pt;letter-spacing:.12em}}
-.cv .lg{{position:absolute;left:0;right:0;bottom:{B+11}mm;text-align:center}} .cv .lg span{{display:inline-block;background:rgba(255,254,252,.94);padding:4.2mm 7mm 3.6mm;border-radius:1mm}} .cv .logo{{display:block;width:40mm}}
+.cv .lg{{position:absolute;left:0;right:0;bottom:{B+11}mm;text-align:center}} .cv .lg span{{display:inline-block}} .cv .logo{{display:block;width:46mm;filter:drop-shadow(0 0 2mm rgba(35,55,20,.75)) drop-shadow(0 0 .6mm rgba(35,55,20,.7))}}
 """
     back = f"""<div style="text-align:center">
 <img src="img/logo_ink.png" style="width:46mm;display:block;margin:0 auto 5mm">
@@ -410,16 +410,16 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 <div class="addr" style="position:absolute;left:0;right:0;bottom:{B+13}mm"><b>{d['company']}</b>{d['addr']}<br><span class="lat" style="letter-spacing:.1em;font-size:8.6pt">yusando.com</span></div>"""
     cover = f"""<img class="ph" src="img/chabatake.jpg"><div class="fade"></div>
 <div class="tx"><div class="k">{d['kicker']}</div><h1>{t['tag']}</h1><div class="sub">{t['tagSub']}</div>
-<div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div></div><div class="lg"><span><img class="logo" src="img/logo_ink.png"></span></div>"""
+<div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div></div><div class="lg"><span><img class="logo" src="img/logo_white.png"></span></div>"""
     ab = (head(d, "aboutH", "aboutE") + "".join(f"<p>{p}</p>" for p in d["aboutP"][:2]) + f"<p>{t['aboutLast']}</p>" + statsrow(d)
           + '<div class="ins">' + "".join(f'<div>{sprig("#4f5f3a", 2.2, "")}<div><b>{h}</b><span>{p}</span></div></div>' for h, p in t["extra"]) + '</div>')
     def shots(items, cls):
         return f'<div class="shots {cls}">' + "".join(f'<figure><img src="img/{f}.jpg"><figcaption>{c}</figcaption></figure>' for f, c in items) + '</div>'
     grp = teas(d, lead=False, foot=False).split('<div class="rule"></div>', 1)[1]
     tea = (head(d, "teaH", "teaE") + f'<h4 class="first">{t["cycH"]}<small>{t["cycE"]}</small></h4>' + cycle(d, t)
-           + f'<h4>{t["lineH"]}<small>{t["lineE"]}</small></h4>' + grp.split('<div class="note">')[0] + shots(t["packs"], "p3"))
+           + f'<h4>{t["lineH"]}<small>{t["lineE"]}</small></h4>' + grp.split('<div class="note">')[0] )
     out = f'<section class="sheet"><div class="pn oa"><div class="z">{brew(d)}{shots(t["cups"], "c4")}</div>{more(d, "brew")}</div><div class="pn ob">{back}</div><div class="pn oc cv">{cover}</div></section>'
-    ins = f'<section class="sheet"><div class="pn ia"><div class="z">{ab}</div>{more(d, "about")}</div><div class="pn ib"><div class="z">{natural(d)}</div><img class="fieldph" src="img/field.jpg">{more(d, "natural")}</div><div class="pn ic"><div class="z">{tea}</div>{more(d, "teas")}</div>{field("#eeece0", "#e6e3d5", "15mm")}</section>'
+    ins = f'<section class="sheet"><div class="pn ia"><div class="z">{ab}</div>{more(d, "about")}</div><div class="pn ib"><img class="fieldbg" src="img/chabatake_photo.jpg"><div class="z">{natural(d)}</div>{more(d, "natural")}</div><div class="pn ic"><div class="z">{tea}</div>{more(d, "teas")}</div>{field("#eeece0", "#e6e3d5", "15mm")}</section>'
     return doc(d, f"Yusando trifold {d['lang']}", (297+2*B, 210+2*B), out + ins, css)
 
 # ---------- 2. A4 チラシ（片面） ----------
