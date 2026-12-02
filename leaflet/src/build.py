@@ -368,7 +368,7 @@ def japan_map(d, t):
     ox, oy = 268, 78
     dx, dy = m["dot"]; bx, by = m["dotBig"][0] + ox, m["dotBig"][1] + oy
     ff = "'Shippori Mincho',serif" if d["lang"] == "ja" else "'Cormorant Garamond','Shippori Mincho',serif"
-    return (f'<svg viewBox="0 0 368 240" style="width:56mm;display:block;margin:0 auto" font-family="{ff}">'
+    return (f'<svg viewBox="0 0 368 240" style="width:76mm;display:block;margin:0 auto" font-family="{ff}">'
             f'<path d="{m["japan"]}" fill="#d3cfbe"/><path d="{m["okinawa"]}" fill="#d3cfbe"/>'
             '<path d="M1 46H32L44 34" fill="none" stroke="#c9c5b4" stroke-width=".8"/>'
             f'<path d="{m["nara"]}" fill="#4f5f3a"/>'
@@ -409,11 +409,11 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .shots figure{{margin:0}} .shots img{{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:1mm}} .shots.p3 img{{aspect-ratio:1}} .en .shots.p3 img{{aspect-ratio:4/3}} .shots .q img{{aspect-ratio:1;object-fit:contain;background:#fff;border:.25mm solid var(--line);padding:1.2mm;box-sizing:border-box;margin-top:2.6mm}} .shots .q figcaption{{color:var(--green);font-weight:600}} .en .ic svg{{width:78%!important}} .ic svg{{margin-top:3mm!important;width:84%;margin-left:auto;margin-right:auto}} .ic .shots svg{{width:auto!important}}
 .shots figcaption{{font:500 6.4pt/1.2 var(--hf);letter-spacing:.06em;color:var(--soft);text-align:center;margin-top:1.2mm}} .en .shots figcaption{{font-size:7.6pt;letter-spacing:0}}
 .ob .bp{{font:400 7.6pt/1.8 var(--hf);color:var(--ink);text-align:center;margin:3mm 2mm 0}} .en .ob .bp{{font-size:9pt;line-height:1.4}}
-.ob .kom{{display:block;width:85%;margin-left:auto;margin-right:auto;height:auto;border-radius:1mm;margin-top:3mm}} .ob .mapw{{margin:-1mm 0 0}}
-.ob .binfo{{margin-top:3mm;border-top:.25mm solid var(--line)}} .ob .binfo>div{{display:flex;gap:3mm;padding:1.5mm 0;border-bottom:.25mm solid var(--line);align-items:baseline}}
+.ob .kom{{display:block;width:85%;margin-left:auto;margin-right:auto;height:auto;border-radius:1mm;margin-top:3mm}} .ob .mapw{{margin:4mm 0 0}}
+.ob .binfo{{margin-top:6mm;border-top:.25mm solid var(--line)}} .ob .binfo>div{{display:flex;gap:3mm;padding:2.4mm 0;border-bottom:.25mm solid var(--line);align-items:baseline}}
 .ob .binfo b{{flex:none;width:19mm;font:600 7.6pt/1.5 var(--hf);color:var(--green);letter-spacing:.06em}} .ob .binfo span{{font:400 7.2pt/1.6 var(--hf);color:var(--ink)}}
 .en .ob .binfo b{{font-size:9pt;letter-spacing:0;width:22mm}} .en .ob .binfo span{{font-size:8.4pt;line-height:1.35}}
-.ob .bbot{{position:absolute;left:0;right:0;bottom:36.5mm;text-align:center}} .ob .more2{{position:absolute;left:7mm;right:5mm;bottom:15mm;display:flex;gap:3mm}} .ob .more2 .more{{margin:0;gap:2.4mm;flex:1}} .ob .more2 .t{{font-size:6.8pt;letter-spacing:0;margin-top:0;white-space:nowrap}} .en .ob .more2 .t{{font-size:9pt}} .ob .bbot .addr{{position:static}}
+.ob .bbot{{position:absolute;left:0;right:0;bottom:38mm;text-align:center}} .ob .more2{{position:absolute;left:7mm;right:5mm;bottom:15mm;display:flex;gap:3mm}} .ob .more2 .more{{margin:0;gap:2.4mm;flex:1}} .ob .more2 .t{{font-size:6.8pt;letter-spacing:0;margin-top:0;white-space:nowrap}} .en .ob .more2 .t{{font-size:9pt}} .ob .bbot .addr{{position:static}}
 .ob .qr .box{{padding:1.2mm;box-sizing:border-box;border-radius:1.2mm}} .ib p,.ib .ins span,.ib .more .s{{color:var(--ink)}} .ib .fieldbg{{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;opacity:.3}} .ib .z,.ib>.more{{position:relative}} .ib>.more{{position:absolute}} .ib .cmp{{background:rgba(255,254,252,.72)}}
 .ic h4.first{{border-top:0;margin-top:0;padding-top:0}} .ic h4 small{{font:600 5.8pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);margin-left:2.4mm}}
 .leg{{display:flex;justify-content:center;gap:4mm;font-size:6.2pt;color:var(--soft);margin-top:.6mm}} .en .leg{{font-size:7.4pt}}
@@ -435,7 +435,8 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
     info = "".join(f"<div><b>{h}</b><span>{p}</span></div>" for h, p in t["backInfo"])
     back = f"""<div style="text-align:center">
 <img src="img/logo_ink.png" style="width:46mm;display:block;margin:0 auto 4mm">
-<div style="width:9mm;height:.3mm;background:var(--gold);margin:1mm auto 4mm"></div>
+<div style="font:500 9pt/1.7 var(--hf);letter-spacing:{'.1em' if d['lang']=='ja' else '.02em'};color:var(--green)">{t['tagLine']}</div>
+<div style="width:9mm;height:.3mm;background:var(--gold);margin:4.5mm auto 4mm"></div>
 </div>
 <div class="mapw">{japan_map(d, t)}</div>
 <p class="bp">{t['backP']}</p>
