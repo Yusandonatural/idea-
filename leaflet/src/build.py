@@ -285,7 +285,7 @@ TRI = {
     packs=[("pack_shiro","しろばんちゃ"),("pack_aka","あかばんちゃ"),("pack_kuro","くろばんちゃ"),("pack_hakucha","白茶")],
     mapNara="奈良県", mapDot="都祁", mapCap="奈良・都祁（大和高原）",
     lineH="お茶のラインナップ", lineE="OUR TEAS",
-    cycH="一年が、巡る。", cycE="THE YEAR COMES ROUND", cycC=["自然の動きに", "合わせて"],
+    cycH="季節に合わせたお茶作り", cycE="WITH THE SEASONS", cycC=["自然の動きに", "合わせて"],
     months=["はるばんちゃ", "白茶", "森のお茶", "碾茶", "ほうじ茶", "お休み", "発酵番茶", "花茶・はなばんちゃ", "三年番茶", "三年番茶", "お休み", "寒茶"],
     monSub={2: "紅茶・烏龍茶・釜炒り茶"}, mu="月",
     seasons=["春", "夏", "秋", "冬"],
@@ -302,7 +302,7 @@ TRI = {
     packs=[("pack_shiro","Shiro bancha"),("pack_aka","Aka bancha"),("pack_kuro","Kuro bancha"),("pack_hakucha","White tea")],
     mapNara="Nara", mapDot="Tsuge", mapCap="Tsuge, Yamato Plateau, Nara",
     lineH="Our range", lineE="ラインナップ",
-    cycH="The year comes round", cycE="一年が、巡る。", cycC=["in tune", "with nature"],
+    cycH="Tea making with the seasons", cycE="", cycC=["in tune", "with nature"],
     months=["Haru bancha", "White tea", "Forest teas", "Tencha", "Hojicha", "Rest", "Fermented bancha", "Flower tea, Hana bancha", "Sannen bancha", "Sannen bancha", "Rest", "Kancha"],
     monSub={2: "black, oolong, kamairicha"}, mu="",
     seasons=["Spring", "Summer", "Autumn", "Winter"],
@@ -398,7 +398,7 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .cv h1{{font:500 18pt/1.62 var(--hf);letter-spacing:.12em;color:var(--green);margin-top:5mm}} .en .cv h1{{font-size:20pt;line-height:1.16;letter-spacing:.01em}}
 .cv .sub{{font:italic 500 8.2pt/1.35 'Cormorant Garamond',serif;color:var(--gold);margin-top:4mm}} .en .cv .sub{{font:400 7.2pt/1.3 'Shippori Mincho',serif;letter-spacing:.12em}}
 .cv .place{{font:400 7pt/1 var(--hf);letter-spacing:.2em;color:var(--soft)}} .en .cv .place{{font-size:8.4pt;letter-spacing:.12em}}
-.cv .lg{{position:absolute;left:0;right:0;bottom:{B+11}mm;text-align:center}} .cv .lg span{{display:inline-block}} .cv .logo{{display:block;width:46mm}}
+.cv .lg{{position:absolute;left:0;right:0;bottom:{B+11}mm;text-align:center}} .cv .lg span{{display:inline-block}} .cv .logo{{display:block;width:60mm}}
 """
     back = f"""<div style="text-align:center">
 <img src="img/logo_ink.png" style="width:46mm;display:block;margin:0 auto 5mm">
