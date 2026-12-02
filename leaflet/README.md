@@ -21,6 +21,9 @@
 - 英語の住所の読み（Kamifukawa-cho）
 - QRコード3つ（yusando.com、yusando.com/en、YouTube @yusando）をスマホで読む
 - ロゴは幅444pxの画像を使っている。大きく刷るなら元データ（ai）に差し替える
+- 三つ折りの表紙の絵は 1024×768px。きれいに刷るなら大きい元画像に差し替える（`src/img/chabatake.jpg`）
+- 三つ折りの「有機JAS」「古民家」「世界から集まる仲間」「茶畑ツアー」の文章と、一年の輪の月ごとのお茶
+- 日本地図は `src/gen_map.py` で作った `src/map.json`（元データ: dataofjapan/land の japan.geojson）
 
 ## 作り直す
 ```bash

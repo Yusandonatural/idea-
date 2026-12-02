@@ -252,42 +252,142 @@ def doc(d, title, size, body, extra=""):
 # ---------- 1. A4 三つ折り（巻き三つ折り・両面） ----------
 # 外面：左＝中に折り込む面(97mm)／中央＝裏表紙(100mm)／右＝表紙(100mm)
 # 中面：左(100mm)／中央(100mm)／右＝折り込む面の裏(97mm)
+# 三つ折りだけの文章（合言葉・ツアー・有機JAS・一年のお茶）
+TRI = {
+"ja": dict(
+    tag="地球と人間、<br>心と体に優しい<br>お茶つくり", tagLine="地球と人間、心と体に優しいお茶つくり",
+    tagSub="Tea making that is kind to the earth and to people, to mind and body",
+    aboutLast="地球と人間、心と体に優しいお茶つくりを心がけています。",
+    extra=[("茶畑ツアー", "茶畑を歩きながら、お茶づくりの現場をご案内します。"),
+           ("有機JAS", "有機JAS認証を取得。そのうえで、有機肥料も使わない自然栽培で育てています。"),
+           ("古民家", "古民家を自分たちの手で改修し、カフェとして開く準備を進めています。"),
+           ("世界から集まる仲間", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。")],
+    mapNara="奈良県", mapDot="都祁", mapCap="奈良・都祁（大和高原）",
+    cycH="一年が、巡る。", cycE="THE YEAR COMES ROUND", cycC=["自然の動きに", "合わせて"],
+    months=["はるばんちゃ", "白茶", "森のお茶", "碾茶", "ほうじ茶", "お休み", "発酵番茶", "花茶・はなばんちゃ", "三年番茶", "三年番茶", "お休み", "寒茶"],
+    monSub={2: "紅茶・烏龍茶・釜炒り茶"}, mu="月",
+    seasons=["春", "夏", "秋", "冬"],
+),
+"en": dict(
+    tag="Tea making<br>kind to the earth<br>and to people,<br>to mind and body.", tagLine="Tea making that is kind to the earth and to people, to mind and body.",
+    tagSub="地球と人間、心と体に優しいお茶つくり",
+    aboutLast="We make tea that is kind to the earth and to people, to mind and body.",
+    extra=[("Tea field tours", "Walk the tea fields with us and see how the tea is made."),
+           ("Organic JAS", "Certified under Japan’s Organic JAS standard. Beyond that, we use no fertilizer at all, not even organic."),
+           ("Old farmhouse", "We are renovating an old farmhouse by hand, and preparing to open it as a café."),
+           ("An international team", "People from Japan and abroad make our tea together, across countries and languages.")],
+    mapNara="Nara", mapDot="Tsuge", mapCap="Tsuge, Yamato Plateau, Nara",
+    cycH="The year comes round", cycE="一年が、巡る。", cycC=["in tune", "with nature"],
+    months=["Haru bancha", "White tea", "Forest teas", "Tencha", "Hojicha", "Rest", "Fermented bancha", "Flower tea, Hana bancha", "Sannen bancha", "Sannen bancha", "Rest", "Kancha"],
+    monSub={2: "black, oolong, kamairicha"}, mu="",
+    seasons=["Spring", "Summer", "Autumn", "Winter"],
+),
+}
+
+def cycle(d, t):
+    """3月を真上に、時計回りの一年の輪。"""
+    import math
+    SP, SU, AU, WI, RE = "#8fae72", "#4f5f3a", "#b08f5c", "#6b7890", "#dcd9cd"
+    cols = [SP, SP, SP, SU, SU, RE, AU, AU, AU, WI, RE, WI]   # 3月〜2月
+    nums = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2]
+    W, H, cx, cy, r1, r2 = 340, 250, 165, 125, 52, 78
+    ff = "'Shippori Mincho',serif" if d["lang"] == "ja" else "'Cormorant Garamond','Shippori Mincho',serif"
+    fs = 11.5 if d["lang"] == "ja" else 12.5
+    P = lambda r, a: (cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a)))
+    s = f'<svg viewBox="0 0 {W} {H}" style="width:100%;display:block;margin-top:2mm" font-family="{ff}">'
+    for i in range(12):
+        a0, a1, am = -105 + i * 30 + 1.2, -75 + i * 30 - 1.2, -90 + i * 30
+        (x0, y0), (x1, y1), (x2, y2), (x3, y3) = P(r2, a0), P(r2, a1), P(r1, a1), P(r1, a0)
+        s += f'<path d="M{x0:.1f} {y0:.1f}A{r2} {r2} 0 0 1 {x1:.1f} {y1:.1f}L{x2:.1f} {y2:.1f}A{r1} {r1} 0 0 0 {x3:.1f} {y3:.1f}Z" fill="{cols[i]}"/>'
+        nx, ny = P((r1 + r2) / 2, am)
+        nc = "#7a776a" if cols[i] == RE else "#fff"
+        s += f'<text x="{nx:.1f}" y="{ny+4:.1f}" text-anchor="middle" font-size="11" font-family="\'Cormorant Garamond\',serif" font-weight="600" fill="{nc}">{nums[i]}</text>'
+        lx, ly = P(r2 + 9, am)
+        c = math.cos(math.radians(am))
+        anc = "middle" if abs(c) < 0.2 else ("start" if c > 0 else "end")
+        if anc == "middle":
+            ly += -3 if math.sin(math.radians(am)) < 0 else 11
+        else:
+            ly += 3.5
+        fill = "#9a9788" if cols[i] == RE else "#2b2a26"
+        s += f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="{anc}" font-size="{fs}" font-weight="600" fill="{fill}">{t["months"][i]}</text>'
+        if i in t["monSub"]:
+            s += f'<text x="{lx:.1f}" y="{ly+10:.1f}" text-anchor="{anc}" font-size="{fs-3.2}" fill="#85826f">{t["monSub"][i]}</text>'
+    for k, line in enumerate(t["cycC"]):
+        s += f'<text x="{cx}" y="{cy-3+k*13}" text-anchor="middle" font-size="{fs-1}" fill="#4f5f3a" font-weight="600">{line}</text>'
+    s += '</svg>'
+    leg = "".join(f'<span><i style="background:{c}"></i>{n}</span>' for c, n in zip([SP, SU, AU, WI], t["seasons"]))
+    return s + f'<div class="leg">{leg}</div>'
+
+def japan_map(d, t):
+    import json
+    m = json.load(open(HERE / "map.json", encoding="utf-8"))
+    ox, oy = 268, 78
+    dx, dy = m["dot"]; bx, by = m["dotBig"][0] + ox, m["dotBig"][1] + oy
+    ff = "'Shippori Mincho',serif" if d["lang"] == "ja" else "'Cormorant Garamond','Shippori Mincho',serif"
+    return (f'<svg viewBox="0 0 368 240" style="width:76mm;display:block;margin:0 auto" font-family="{ff}">'
+            f'<path d="{m["japan"]}" fill="#d3cfbe"/><path d="{m["okinawa"]}" fill="#d3cfbe"/>'
+            '<path d="M1 46H32L44 34" fill="none" stroke="#c9c5b4" stroke-width=".8"/>'
+            f'<path d="{m["nara"]}" fill="#4f5f3a"/>'
+            f'<path d="M{dx:.1f} {dy:.1f}L{ox+6} {oy+70}" stroke="#b89a5a" stroke-width=".8" fill="none"/>'
+            f'<g transform="translate({ox} {oy})"><path d="{m["naraBig"]}" fill="#e7ebdc" stroke="#4f5f3a" stroke-width="1"/></g>'
+            f'<circle cx="{dx:.1f}" cy="{dy:.1f}" r="2.6" fill="#b5523b"/>'
+            f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="8" fill="#b5523b" opacity=".2"/><circle cx="{bx:.1f}" cy="{by:.1f}" r="3.6" fill="#b5523b"/>'
+            f'<text x="{bx+13:.1f}" y="{by+4.5:.1f}" font-size="13" font-weight="600" fill="#b5523b">{t["mapDot"]}</text>'
+            f'<text x="{ox+44}" y="{oy+92}" text-anchor="middle" font-size="11" fill="#4f5f3a">{t["mapNara"]}</text>'
+            '</svg>'
+            f'<div style="text-align:center;font:600 7.6pt/1 var(--hf);letter-spacing:.14em;color:var(--green);margin-top:1mm">{t["mapCap"]}</div>')
+
 def trifold(d):
+    t = TRI[d["lang"]]
     css = f"""
+body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .pn{{position:absolute;top:0;height:{210+2*B}mm;padding-top:{B+13}mm;padding-bottom:{B+12}mm}}
 .oa{{left:0;width:{B+97}mm;padding-left:{B+10}mm;padding-right:9mm}}
 .ob{{left:{B+97}mm;width:100mm;padding-left:10mm;padding-right:10mm;background:var(--kinari2)}}
-.oc{{left:{B+197}mm;width:{100+B}mm;padding-left:11mm;padding-right:{B+11}mm}}
+.oc{{left:{B+197}mm;width:{100+B}mm;padding:0}}
 .ia{{left:0;width:{B+100}mm;padding-left:{B+11}mm;padding-right:9mm}}
 .ib{{left:{B+100}mm;width:100mm;padding-left:9mm;padding-right:9mm;background:var(--kinari2)}}
 .ic{{left:{B+200}mm;width:{97+B}mm;padding-left:9mm;padding-right:{B+10}mm}}
-.ib th,.ib td{{border-color:#d9d1bc}}
 .z{{zoom:1.16}}
-.ia .stats{{flex-direction:column;gap:0;margin-top:7mm}}
-.ia .stat{{display:flex;align-items:center;text-align:left;padding:3.2mm 0}}
-.ia .stat b{{font-size:24pt}} .ia .stat i{{align-self:flex-end;margin:0 0 1.2mm 1mm}} .ia .stat span{{margin:0 0 0 auto;width:50%;font-size:7pt}} .en .ia .stat span{{font-size:8.4pt}}
-.ia .z,.ib .z{{zoom:1.3}} .en .ib .z{{zoom:1.2}} .en .ic .z{{zoom:1.04}}
-.ic .grp ul{{grid-template-columns:1fr}} .ic .grp li{{padding:1.75mm 0}} .en .ic .grp li small{{display:inline;margin-left:1.6mm}}
+.ia .z{{zoom:1.1}} .en .ia .z{{zoom:1.04}}
+.ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.3}} .en .ib .z{{zoom:1.2}} .ic .z{{zoom:1.0}}
+.ia .stats{{margin-top:5mm}} .ia .ins{{margin-top:6mm;border-top:.3mm solid var(--gold);padding-top:1.6mm}} .ia .ins>div{{margin-top:3.4mm}}
+.ic .grp{{margin-top:2.6mm}} .ic .grp li{{padding:1.2mm 0;font-size:9pt}} .en .ic .grp li{{font-size:10pt}} .en .ic .grp li small{{display:inline;margin-left:1.2mm;font-size:6.6pt}}
+.ic h4{{font:600 10.5pt/1.3 var(--hf);letter-spacing:.1em;color:var(--green);margin-top:5mm;padding-top:3.4mm;border-top:.3mm solid var(--gold)}} .en .ic h4{{font-size:13pt;letter-spacing:.02em}}
+.ic h4 small{{font:600 5.8pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);margin-left:2.4mm}}
+.leg{{display:flex;justify-content:center;gap:4mm;font-size:6.2pt;color:var(--soft);margin-top:.6mm}} .en .leg{{font-size:7.4pt}}
+.leg i{{display:inline-block;width:2.2mm;height:2.2mm;border-radius:50%;margin-right:1mm;vertical-align:-.2mm}}
 .ib .ins{{margin-top:7mm}} .ib .ins>div{{margin-top:4.4mm}}
 .oa .brew th,.oa .brew td{{padding:2.6mm .8mm}} .oa .tip{{margin-top:6mm}}
-.deco{{position:absolute;opacity:.16}}
+.ia .ins svg,.ib .ins svg{{display:none}}
+.cv{{background:var(--kinari);color:var(--ink)}}
+.cv .ph{{position:absolute;left:0;top:0;width:100%;height:{B+92}mm;object-fit:cover;object-position:50% 60%}}
+.cv .fade{{position:absolute;left:0;right:0;top:{B+70}mm;height:23mm;background:linear-gradient(180deg,rgba(255,254,252,0),#fffefc)}}
+.cv .tx{{position:absolute;left:11mm;right:{B+10}mm;top:{B+101}mm}}
+.cv .k{{font:600 6.8pt/1 var(--hf);letter-spacing:.3em;color:var(--gold)}} .en .cv .k{{font-size:8.4pt;letter-spacing:.14em}}
+.cv h1{{font:500 18pt/1.62 var(--hf);letter-spacing:.12em;color:var(--green);margin-top:5mm}} .en .cv h1{{font-size:20pt;line-height:1.16;letter-spacing:.01em}}
+.cv .sub{{font:italic 500 8.2pt/1.35 'Cormorant Garamond',serif;color:var(--gold);margin-top:4mm}} .en .cv .sub{{font:400 7.2pt/1.3 'Shippori Mincho',serif;letter-spacing:.12em}}
+.cv .place{{font:400 7pt/1 var(--hf);letter-spacing:.2em;color:var(--soft)}} .en .cv .place{{font-size:8.4pt;letter-spacing:.12em}}
+.cv .logo{{position:absolute;left:11mm;bottom:{B+13}mm;width:44mm}}
 """
     back = f"""<div style="text-align:center">
 <img src="img/logo_ink.png" style="width:46mm;display:block;margin:0 auto 5mm">
-<div style="font:500 10pt/1.9 var(--hf);letter-spacing:.14em;color:var(--green)">{d['tag'].replace('<br>', ' ' if d['lang']=='en' else '')}</div>
+<div style="font:500 9pt/1.7 var(--hf);letter-spacing:{'.1em' if d['lang']=='ja' else '.02em'};color:var(--green)">{t['tagLine']}</div>
 <div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm auto 7mm"></div>
 <div style="display:flex;justify-content:center;gap:7mm">{qr(d,'shop','27mm')}{qr(d,'yt','27mm')}</div>
-<div class="note" style="text-align:center;margin-top:7mm">{d['tour']}</div>
 </div>
+<div style="margin-top:9mm">{japan_map(d, t)}</div>
 <div class="addr" style="position:absolute;left:0;right:0;bottom:{B+13}mm"><b>{d['company']}</b>{d['addr']}<br><span class="lat" style="letter-spacing:.1em;font-size:8.6pt">yusando.com</span></div>"""
-    cover = f"""<img class="logo" src="img/logo_white.png" style="width:50mm;margin-left:-1mm">
-{sprig(style="right:%dmm;top:62mm;width:30mm" % (B+9))}
-<div style="position:absolute;left:11mm;right:{B+11}mm;top:88mm">
-<div class="k">{d['kicker']}</div><h1 style="margin-top:6mm">{d['tag']}</h1><div class="sub" style="margin-top:5mm">{d['tagSub']}</div>
-<div style="width:9mm;height:.3mm;background:var(--goldl);margin:8mm 0 4mm"></div><div class="place">{d['place']}</div></div>
-{field(h="30mm")}"""
-    out = f'<section class="sheet"><div class="pn oa"><div class="z">{brew(d)}</div>{sprig("#4f5f3a", 1.2, "deco", "left:%dmm;bottom:%dmm;width:34mm" % (B+31, B+16))}</div><div class="pn ob">{back}</div><div class="pn oc cover">{cover}</div></section>'
-    ins = f'<section class="sheet"><div class="pn ia"><div class="z">{about(d)}</div></div><div class="pn ib"><div class="z">{natural(d)}</div></div><div class="pn ic"><div class="z">{teas(d)}</div></div>{field("#e9e6d6", "#dfdcc9", "17mm")}</section>'
+    cover = f"""<img class="ph" src="img/chabatake.jpg"><div class="fade"></div>
+<div class="tx"><div class="k">{d['kicker']}</div><h1>{t['tag']}</h1><div class="sub">{t['tagSub']}</div>
+<div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div></div>
+<img class="logo" src="img/logo_ink.png">"""
+    ab = (head(d, "aboutH", "aboutE") + "".join(f"<p>{p}</p>" for p in d["aboutP"][:2]) + f"<p>{t['aboutLast']}</p>" + statsrow(d)
+          + '<div class="ins">' + "".join(f'<div>{sprig("#4f5f3a", 2.2, "")}<div><b>{h}</b><span>{p}</span></div></div>' for h, p in t["extra"]) + '</div>')
+    tea = teas(d, lead=False, foot=False) + f'<h4>{t["cycH"]}<small>{t["cycE"]}</small></h4>' + cycle(d, t)
+    out = f'<section class="sheet"><div class="pn oa"><div class="z">{brew(d)}</div></div><div class="pn ob">{back}</div><div class="pn oc cv">{cover}</div></section>'
+    ins = f'<section class="sheet"><div class="pn ia"><div class="z">{ab}</div></div><div class="pn ib"><div class="z">{natural(d)}</div></div><div class="pn ic"><div class="z">{tea}</div></div>{field("#eeece0", "#e6e3d5", "15mm")}</section>'
     return doc(d, f"Yusando trifold {d['lang']}", (297+2*B, 210+2*B), out + ins, css)
 
 # ---------- 2. A4 チラシ（片面） ----------
