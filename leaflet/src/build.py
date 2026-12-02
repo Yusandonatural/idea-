@@ -364,14 +364,14 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .oa .brew th,.oa .brew td{{padding:2.6mm .8mm}} .oa .tip{{margin-top:6mm}}
 .ia .ins svg,.ib .ins svg{{display:none}}
 .cv{{background:var(--kinari);color:var(--ink)}}
-.cv .ph{{position:absolute;left:0;top:0;width:100%;height:{B+92}mm;object-fit:cover;object-position:50% 60%}}
-.cv .fade{{position:absolute;left:0;right:0;top:{B+70}mm;height:23mm;background:linear-gradient(180deg,rgba(255,254,252,0),#fffefc)}}
-.cv .tx{{position:absolute;left:11mm;right:{B+10}mm;top:{B+101}mm}}
+.cv .ph{{position:absolute;left:0;bottom:0;width:100%;height:{B+94}mm;object-fit:cover;object-position:50% 70%}}
+.cv .fade{{position:absolute;left:0;right:0;bottom:{B+70}mm;height:25mm;background:linear-gradient(0deg,rgba(255,254,252,0),#fffefc)}}
+.cv .tx{{position:absolute;left:11mm;right:{B+10}mm;top:{B+17}mm}}
 .cv .k{{font:600 6.8pt/1 var(--hf);letter-spacing:.3em;color:var(--gold)}} .en .cv .k{{font-size:8.4pt;letter-spacing:.14em}}
 .cv h1{{font:500 18pt/1.62 var(--hf);letter-spacing:.12em;color:var(--green);margin-top:5mm}} .en .cv h1{{font-size:20pt;line-height:1.16;letter-spacing:.01em}}
 .cv .sub{{font:italic 500 8.2pt/1.35 'Cormorant Garamond',serif;color:var(--gold);margin-top:4mm}} .en .cv .sub{{font:400 7.2pt/1.3 'Shippori Mincho',serif;letter-spacing:.12em}}
 .cv .place{{font:400 7pt/1 var(--hf);letter-spacing:.2em;color:var(--soft)}} .en .cv .place{{font-size:8.4pt;letter-spacing:.12em}}
-.cv .logo{{position:absolute;left:11mm;bottom:{B+13}mm;width:44mm}}
+.cv .logo{{display:block;width:44mm;margin-top:9mm}}
 """
     back = f"""<div style="text-align:center">
 <img src="img/logo_ink.png" style="width:46mm;display:block;margin:0 auto 5mm">
@@ -383,8 +383,7 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 <div class="addr" style="position:absolute;left:0;right:0;bottom:{B+13}mm"><b>{d['company']}</b>{d['addr']}<br><span class="lat" style="letter-spacing:.1em;font-size:8.6pt">yusando.com</span></div>"""
     cover = f"""<img class="ph" src="img/chabatake.jpg"><div class="fade"></div>
 <div class="tx"><div class="k">{d['kicker']}</div><h1>{t['tag']}</h1><div class="sub">{t['tagSub']}</div>
-<div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div></div>
-<img class="logo" src="img/logo_ink.png">"""
+<div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div><img class="logo" src="img/logo_ink.png"></div>"""
     ab = (head(d, "aboutH", "aboutE") + "".join(f"<p>{p}</p>" for p in d["aboutP"][:2]) + f"<p>{t['aboutLast']}</p>" + statsrow(d)
           + '<div class="ins">' + "".join(f'<div>{sprig("#4f5f3a", 2.2, "")}<div><b>{h}</b><span>{p}</span></div></div>' for h, p in t["extra"]) + '</div>')
     grp = teas(d, lead=False, foot=False).split('<div class="rule"></div>', 1)[1]
