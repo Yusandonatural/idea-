@@ -396,7 +396,7 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .ob .binfo{{margin-top:4mm;border-top:.25mm solid var(--line)}} .ob .binfo>div{{display:flex;gap:3mm;padding:1.9mm 0;border-bottom:.25mm solid var(--line);align-items:baseline}}
 .ob .binfo b{{flex:none;width:19mm;font:600 7.6pt/1.5 var(--hf);color:var(--green);letter-spacing:.06em}} .ob .binfo span{{font:400 7.2pt/1.6 var(--hf);color:var(--ink)}}
 .en .ob .binfo b{{font-size:9pt;letter-spacing:0;width:22mm}} .en .ob .binfo span{{font-size:8.4pt;line-height:1.35}}
-.ob .bbot{{position:absolute;left:0;right:0;bottom:{B+10}mm;text-align:center}} .ob .bbot .addr{{position:static}}
+.ob .bbot{{position:absolute;left:0;right:0;bottom:38mm;text-align:center}} .ob .more2{{position:absolute;left:7mm;right:5mm;bottom:15mm;display:flex;gap:3mm}} .ob .more2 .more{{margin:0;gap:2.4mm;flex:1}} .ob .more2 .t{{font-size:6.8pt;letter-spacing:0;margin-top:0;white-space:nowrap}} .en .ob .more2 .t{{font-size:9pt}} .ob .bbot .addr{{position:static}}
 .ob .qr .box{{padding:1.2mm;box-sizing:border-box;border-radius:1.2mm}} .ib p,.ib .ins span,.ib .more .s{{color:var(--ink)}} .ib .fieldbg{{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;opacity:.3}} .ib .z,.ib>.more{{position:relative}} .ib>.more{{position:absolute}} .ib .cmp{{background:rgba(255,254,252,.72)}}
 .ic h4.first{{border-top:0;margin-top:0;padding-top:0}} .ic h4 small{{font:600 5.8pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);margin-left:2.4mm}}
 .leg{{display:flex;justify-content:center;gap:4mm;font-size:6.2pt;color:var(--soft);margin-top:.6mm}} .en .leg{{font-size:7.4pt}}
@@ -424,8 +424,8 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 {japan_map(d, t)}
 <p class="bp">{t['backP']}</p>
 {kom}<div class="binfo">{info}</div>
-<div class="bbot"><div class="addr"><b>{d['company']}</b>{d['addr']}</div>
-<div style="display:flex;justify-content:center;gap:9mm;margin-top:4mm">{qr(d,'shop','18mm')}{qr(d,'yt','18mm')}</div></div>"""
+<div class="bbot"><div class="addr"><b>{d['company']}</b>{d['addr']}</div></div>
+<div class="more2">{"".join(f'<div class="more"><img src="img/{im}.svg"><div><div class="t">{a}</div><div class="s">{b}</div></div></div>' for im, a, b in ((d["shopQR"], d["shopH"], d["shopU"]), ("qr_yt", "YouTube", "@yusando")))}</div>"""
     cover = f"""<img class="ph" src="img/chabatake.jpg"><div class="fade"></div>
 <div class="tx"><h1 style="margin-top:0">{t['tag']}</h1>
 <div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div></div><div class="lg"><span><img class="logo" src="img/logo_white.png"></span></div>"""
