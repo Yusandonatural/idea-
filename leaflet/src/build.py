@@ -283,6 +283,10 @@ TRI = {
            ("世界から集まる仲間", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。")],
     cups=[("cup_sencha","煎茶"),("cup_kamairi","釜炒り茶"),("cup_hojicha","ほうじ茶"),("cup_koucha","和紅茶")],
     packs=[("pack_shiro","しろばんちゃ"),("pack_aka","あかばんちゃ"),("pack_kuro","くろばんちゃ"),("pack_hakucha","白茶")],
+    backP="奈良市の東部、標高約500mの大和高原。悠三堂の茶畑は、この都祁の里にあります。",
+    backInfo=[("茶畑", "3.5ヘクタール。農薬も肥料も使わない自然栽培、有機JAS認証。"),
+              ("茶畑ツアー", "茶畑を歩きながら、お茶づくりの現場をご案内します。"),
+              ("古民家", "自分たちの手で改修中。カフェとして開く準備を進めています。")],
     mapNara="奈良県", mapDot="都祁", mapCap="奈良・都祁（大和高原）",
     lineH="お茶のラインナップ", lineE="OUR TEAS",
     cycH="季節に合わせたお茶作り", cycE="WITH THE SEASONS", cycC=["自然の動きに", "合わせて"],
@@ -300,6 +304,10 @@ TRI = {
            ("An international team", "People from Japan and abroad make our tea together, across countries and languages.")],
     cups=[("cup_sencha","Sencha"),("cup_kamairi","Kamairicha"),("cup_hojicha","Hojicha"),("cup_koucha","Wakocha")],
     packs=[("pack_shiro","Shiro bancha"),("pack_aka","Aka bancha"),("pack_kuro","Kuro bancha"),("pack_hakucha","White tea")],
+    backP="The Yamato Plateau, about 500 m above sea level in the east of Nara City. Our tea fields are here, in the village of Tsuge.",
+    backInfo=[("Tea fields", "3.5 hectares. Natural Agriculture: pesticide-free and fertilizer-free. Organic JAS certified."),
+              ("Tea field tours", "Walk the tea fields with us and see how the tea is made."),
+              ("Old farmhouse", "We are renovating it by hand, and preparing to open it as a café.")],
     mapNara="Nara", mapDot="Tsuge", mapCap="Tsuge, Yamato Plateau, Nara",
     lineH="Our range", lineE="ラインナップ",
     cycH="Tea making with the seasons", cycE="", cycC=["in tune", "with nature"],
@@ -383,6 +391,12 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .shots{{display:grid;gap:2mm;margin-top:4.5mm}} .shots.c4{{grid-template-columns:repeat(4,1fr)}} .shots.p3{{grid-template-columns:repeat(4,1fr);gap:2.4mm;margin-top:3.6mm}}
 .shots figure{{margin:0}} .shots img{{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:1mm}} .shots.p3 img{{aspect-ratio:1}} .en .shots.p3 img{{aspect-ratio:4/3}} .shots .q img{{aspect-ratio:1;object-fit:contain;background:#fff;border:.25mm solid var(--line);padding:1.2mm;box-sizing:border-box;margin-top:2.6mm}} .shots .q figcaption{{color:var(--green);font-weight:600}} .en .ic svg{{width:78%!important}} .ic svg{{margin-top:3mm!important;width:84%;margin-left:auto;margin-right:auto}} .ic .shots svg{{width:auto!important}}
 .shots figcaption{{font:500 6.4pt/1.2 var(--hf);letter-spacing:.06em;color:var(--soft);text-align:center;margin-top:1.2mm}} .en .shots figcaption{{font-size:7.6pt;letter-spacing:0}}
+.ob .bp{{font:400 7.6pt/1.8 var(--hf);color:var(--ink);text-align:center;margin:3mm 2mm 0}} .en .ob .bp{{font-size:9pt;line-height:1.4}}
+.ob .kom{{display:block;width:100%;height:24mm;object-fit:cover;border-radius:1mm;margin-top:4mm}}
+.ob .binfo{{margin-top:4mm;border-top:.25mm solid var(--line)}} .ob .binfo>div{{display:flex;gap:3mm;padding:1.9mm 0;border-bottom:.25mm solid var(--line);align-items:baseline}}
+.ob .binfo b{{flex:none;width:19mm;font:600 7.6pt/1.5 var(--hf);color:var(--green);letter-spacing:.06em}} .ob .binfo span{{font:400 7.2pt/1.6 var(--hf);color:var(--ink)}}
+.en .ob .binfo b{{font-size:9pt;letter-spacing:0;width:22mm}} .en .ob .binfo span{{font-size:8.4pt;line-height:1.35}}
+.ob .bbot{{position:absolute;left:0;right:0;bottom:{B+10}mm;text-align:center}} .ob .bbot .addr{{position:static}}
 .ob .qr .box{{padding:1.2mm;box-sizing:border-box;border-radius:1.2mm}} .ib p,.ib .ins span,.ib .more .s{{color:var(--ink)}} .ib .fieldbg{{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;opacity:.3}} .ib .z,.ib>.more{{position:relative}} .ib>.more{{position:absolute}} .ib .cmp{{background:rgba(255,254,252,.72)}}
 .ic h4.first{{border-top:0;margin-top:0;padding-top:0}} .ic h4 small{{font:600 5.8pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);margin-left:2.4mm}}
 .leg{{display:flex;justify-content:center;gap:4mm;font-size:6.2pt;color:var(--soft);margin-top:.6mm}} .en .leg{{font-size:7.4pt}}
@@ -400,14 +414,18 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .cv .place{{font:400 7pt/1 var(--hf);letter-spacing:.2em;color:var(--soft)}} .en .cv .place{{font-size:8.4pt;letter-spacing:.12em}}
 .cv .lg{{position:absolute;left:0;right:0;bottom:{B+11}mm;text-align:center}} .cv .lg span{{display:inline-block}} .cv .logo{{display:block;width:60mm}}
 """
+    kom = '<img class="kom" src="img/kominka.jpg">' if (HERE / "img" / "kominka.jpg").exists() else ""
+    info = "".join(f"<div><b>{h}</b><span>{p}</span></div>" for h, p in t["backInfo"])
     back = f"""<div style="text-align:center">
-<img src="img/logo_ink.png" style="width:46mm;display:block;margin:0 auto 5mm">
+<img src="img/logo_ink.png" style="width:46mm;display:block;margin:0 auto 4mm">
 <div style="font:500 9pt/1.7 var(--hf);letter-spacing:{'.1em' if d['lang']=='ja' else '.02em'};color:var(--green)">{t['tagLine']}</div>
-<div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm auto 7mm"></div>
-<div style="display:flex;justify-content:center;gap:7mm">{qr(d,'shop','18mm')}{qr(d,'yt','18mm')}</div>
+<div style="width:9mm;height:.3mm;background:var(--gold);margin:4.5mm auto 4mm"></div>
 </div>
-<div style="margin-top:9mm">{japan_map(d, t)}</div>
-<div class="addr" style="position:absolute;left:0;right:0;bottom:{B+13}mm"><b>{d['company']}</b>{d['addr']}<br><span class="lat" style="letter-spacing:.1em;font-size:8.6pt">yusando.com</span></div>"""
+{japan_map(d, t)}
+<p class="bp">{t['backP']}</p>
+{kom}<div class="binfo">{info}</div>
+<div class="bbot"><div class="addr"><b>{d['company']}</b>{d['addr']}</div>
+<div style="display:flex;justify-content:center;gap:9mm;margin-top:4mm">{qr(d,'shop','18mm')}{qr(d,'yt','18mm')}</div></div>"""
     cover = f"""<img class="ph" src="img/chabatake.jpg"><div class="fade"></div>
 <div class="tx"><h1 style="margin-top:0">{t['tag']}</h1>
 <div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div></div><div class="lg"><span><img class="logo" src="img/logo_white.png"></span></div>"""
