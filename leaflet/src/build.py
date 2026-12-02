@@ -278,12 +278,12 @@ TRI = {
     tagSub="Tea making that is kind to the earth and to people, to mind and body",
     aboutLast="地球と人間、心と体に優しいお茶つくりを心がけています。",
     tlLead="奈良・都祁（大和高原）で、農薬も肥料も使わない自然栽培のお茶を作っています。",
-    tl=[("2015", "", "ゼロから茶畑を始める", "奈良・都祁で、自然栽培のお茶づくりを始めました。"),
-        ("2015", "〜", "茶畑を引き継ぐ", "まわりで慣行農法をやめた茶畑を引き継ぎ、少しずつ自然栽培へ。"),
+    tl=[("2016", "", "株式会社悠三堂を設立", "奈良・都祁で茶畑を借り、会社を立ち上げました。"),
+        ("2016", "〜", "茶畑を引き継ぐ", "まわりで慣行農法をやめた茶畑を引き継ぎ、少しずつ自然栽培へ。"),
         ("2018", "", "有機JAS認証を取得", "そのうえで、有機肥料も使わない自然栽培で育てています。"),
         ("2020", "", "古民家を借り、拠点に", "築百年以上の古民家が、悠三堂の拠点になりました。"),
         ("2023", "", "世界から仲間が集まる", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。"),
-        ("いま", "", "茶畑3.5ha、お茶は12種類以上", "11年あまりで、3.5ヘクタールの茶畑が自然栽培に変わりました。"),
+        ("いま", "", "茶畑3.5ha、お茶は12種類以上", "3.5ヘクタールの茶畑が、自然栽培に変わりました。"),
         ("これから", "", "心と体に優しいお茶を", "地球と人間、心と体に優しいお茶つくりを続けていきます。")],
     extra=[("有機JAS", "有機JAS認証を取得。そのうえで、有機肥料も使わない自然栽培で育てています。"),
            ("世界から集まる仲間", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。")],
@@ -305,12 +305,12 @@ TRI = {
     tagSub="地球と人間、心と体に優しいお茶つくり",
     aboutLast="We make tea that is kind to the earth and to people, to mind and body.",
     tlLead="We make tea on the Yamato Plateau in Nara by Natural Agriculture: pesticide-free and fertilizer-free.",
-    tl=[("2015", "", "Starting from zero", "We began growing tea by Natural Agriculture in Tsuge, Nara."),
-        ("2015", "–", "Taking over tea fields", "As neighbours gave up conventional tea farming, we took over their fields and converted them one by one."),
+    tl=[("2016", "", "Yusando Inc. is founded", "We rented tea fields in Tsuge, Nara, and set up the company."),
+        ("2016", "–", "Taking over tea fields", "We took over fields our neighbours had stopped farming, and converted them one by one."),
         ("2018", "", "Organic JAS certified", "Beyond that, we use no fertilizer at all, not even organic."),
         ("2020", "", "A farmhouse becomes our base", "We rented a farmhouse over a hundred years old."),
         ("2023", "", "An international team", "People from Japan and abroad make our tea together, across countries and languages."),
-        ("Today", "", "3.5 hectares, 12+ kinds of tea", "In more than 11 years, 3.5 hectares have been converted to Natural Agriculture."),
+        ("Today", "", "3.5 hectares, 12+ kinds of tea", "3.5 hectares of tea fields have been converted to Natural Agriculture."),
         ("Ahead", "", "Tea kind to mind and body", "We will keep making tea that is kind to the earth and to people."),],
     extra=[("Organic JAS", "Certified under Japan’s Organic JAS standard. Beyond that, we use no fertilizer at all, not even organic."),
            ("An international team", "People from Japan and abroad make our tea together, across countries and languages.")],
@@ -397,8 +397,8 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .z{{zoom:1.16}}
 .ia .z{{zoom:1.1}} .en .ia .z{{zoom:1.04}}
 .ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.3}} .en .ib .z{{zoom:1.2}} .ic .z{{zoom:1.0}}
-.tl{{margin-top:6mm;position:relative}} .tl:before{{content:"";position:absolute;left:17mm;top:2mm;bottom:2mm;width:.3mm;background:var(--gold);opacity:.7}}
-.tl>div{{display:flex;position:relative;padding-bottom:4.2mm}} .tl>div:last-child{{padding-bottom:0}}
+.tl{{margin-top:5mm;position:relative}} .tl:before{{content:"";position:absolute;left:17mm;top:2mm;bottom:2mm;width:.3mm;background:var(--gold);opacity:.7}}
+.tl>div{{display:flex;position:relative;padding-bottom:3.6mm}} .tl>div:last-child{{padding-bottom:0}}
 .tl>div:after{{content:"";position:absolute;left:16.15mm;top:1.5mm;width:2mm;height:2mm;border-radius:50%;background:var(--paper,#fdfdfb);border:.3mm solid var(--gold);box-sizing:border-box}}
 .tl>div.yr:after{{background:var(--gold)}} .tl>div.no:after{{width:1.2mm;height:1.2mm;left:16.55mm;top:1.9mm;background:var(--gold);border:0}}
 .tl i{{flex:0 0 14mm;font-style:normal;text-align:right;font:500 9pt/1.3 var(--hf);color:var(--green);letter-spacing:.04em;white-space:nowrap}} .tl .yr i{{font:500 13pt/1 'Cormorant Garamond',serif;letter-spacing:.02em}} .tl i small{{font-size:8pt}}
