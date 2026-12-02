@@ -1,0 +1,14 @@
+指標,年,値,単位,基準年比低減率,出典,URL,確認
+化学農薬使用量（リスク換算）,2019農薬年度,23330,リスク換算値,0%,農水省 みどり戦略 本部資料,https://www.maff.go.jp/j/kanbo/kankyo/seisaku/midori/attach/pdf/liaison-50.pdf,2026-11-06抜粋確認
+化学農薬使用量（リスク換算）,2021農薬年度,,リスク換算値,約9%,農水省 白書・JAcom,https://www.jacom.or.jp/articles/230405-65857,抜粋確認（実数は未確認。低減率からの計算で約21230）
+化学農薬使用量（リスク換算）,2022農薬年度,,リスク換算値,約4.7%,農水省 本部資料 2025-12,https://www.maff.go.jp/j/kanbo/kankyo/seisaku/midori/attach/pdf/honbu-217.pdf,抜粋確認（実数は未確認。計算で約22234）
+化学農薬使用量（リスク換算）,2023農薬年度,,リスク換算値,約15.0%,農水省 白書・食料農業農村基本計画,https://www.maff.go.jp/j/kanbo/kankyo/seisaku/midori/attach/pdf/honbu-217.pdf,抜粋確認（実数は未確認。計算で約19831）
+化学農薬使用量（リスク換算）,2024農薬年度,18682,リスク換算値,約19.9%,農水省 みどり戦略 本部資料,https://www.maff.go.jp/j/kanbo/kankyo/seisaku/midori/attach/pdf/liaison-50.pdf,2026-11-06抜粋確認
+化学農薬使用量（リスク換算）目標,2030,20997,リスク換算値,10%,農水省 n_info/midori.html,https://www.maff.go.jp/j/nouyaku/n_info/midori.html,10%は抜粋確認・実数は計算値
+化学農薬使用量（リスク換算）目標,2050,11665,リスク換算値,50%,農水省 n_info/midori.html,https://www.maff.go.jp/j/nouyaku/n_info/midori.html,抜粋確認
+製剤の国内出荷量,2023農薬年度,20.8,万t,,農水省 農薬をめぐる情勢 R7.4,https://www.maff.go.jp/j/seisan/sien/sizai/noyaku/attach/pdf/index-7.pdf,抜粋確認
+製剤の国内出荷量,2024農薬年度,20.5,万t,,農水省 農薬をめぐる情勢 R8.1,https://www.maff.go.jp/j/seisan/sien/sizai/noyaku/attach/pdf/index-8.pdf,抜粋確認
+EU HRI 1,2011-2013平均,100,指数,0%,EU指令2019/782,https://www.legislation.gov.uk/eudr/2019/782,未確認（検索抜粋）
+EU HRI 1,2022,50,指数,50%,欧州委員会 2024-08-30,https://food.ec.europa.eu/plants/pesticides/sustainable-use-pesticides/harmonised-risk-indicators/trends-eu_en,未確認（検索抜粋）
+アイルランド HRI 1,2023,35,指数,65%,アイルランドCSO,https://www.cso.ie/en/releasesandpublications/ep/p-ppp/plantprotectionproducts2023/backgroundnotes/,未確認（検索抜粋）
+EU 農薬販売量,2023,292000,t,,Eurostat 2025-05-13,https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20250513-1,未確認（検索抜粋）
