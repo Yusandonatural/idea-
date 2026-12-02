@@ -49,7 +49,7 @@ T = {
     shopH="オンラインショップ", shopU="yusando.com", shopQR="qr_shop_ja",
     ytH="YouTube", ytU="YUSANDO CHANNEL　@yusando",
     tour="茶畑を訪ねるツアーも行っています。",
-    company="株式会社 悠三堂", addr="〒632-0221　奈良県奈良市都祁吐山町920",
+    company="株式会社 悠三堂", addr="〒632-0113　奈良県奈良市都祁吐山町920",
     foot="株式会社 悠三堂　｜　奈良・都祁（大和高原）", footR="yusando.com",
     thanksH="お茶をお迎えいただき、<br>ありがとうございます。",
     thanksP="奈良・都祁（大和高原）で、<br>農薬も肥料も使わずに育てたお茶です。<br>ゆっくり、お楽しみください。",
@@ -94,7 +94,7 @@ T = {
     shopH="Online store", shopU="yusando.com/en", shopQR="qr_shop_en",
     ytH="YouTube", ytU="YUSANDO CHANNEL  @yusando",
     tour="We also welcome visitors on tea field tours.",
-    company="Yusando Inc.", addr="920 Tsugehayama-cho, Nara-shi, Nara 632-0221, Japan",
+    company="Yusando Inc.", addr="920 Tsugehayama-cho, Nara-shi, Nara 632-0113, Japan",
     foot="Yusando Inc.  |  Yamato Plateau, Nara, Japan", footR="yusando.com",
     thanksH="Thank you for<br>choosing our tea.",
     thanksP="Grown on the Yamato Plateau in Nara,<br>pesticide-free and fertilizer-free.<br>Please take your time and enjoy.",
@@ -105,7 +105,7 @@ T = {
 }
 
 # 各面の「くわしくはこちら」のリンク先。ページができたら path を差し替える（"" はトップページ）。
-LINKS = {"about": "/pages/about", "natural": "", "teas": "/collections/all", "brew": ""}
+LINKS = {"about": "/pages/ayumi", "natural": "/pages/shizensaibai", "teas": "/collections/all", "brew": "/pages/nomu"}
 MORE = {"ja": dict(about="悠三堂について", natural="自然栽培について", teas="お茶の一覧・ご購入", teasS="お茶の一覧", brew="淹れ方をくわしく", lead="くわしくはこちら"),
         "en": dict(about="More about Yusando", natural="More on Natural Agriculture", teas="See and buy our teas", teasS="Our teas", brew="More on brewing", lead="Read more")}
 def link(lang, key):
@@ -281,7 +281,7 @@ TRI = {
     tl=[("2015", "", "ゼロから茶畑を始める", "奈良・都祁で、自然栽培のお茶づくりを始めました。"),
         ("2015", "〜", "茶畑を引き継ぐ", "まわりで慣行農法をやめた茶畑を引き継ぎ、少しずつ自然栽培へ。"),
         ("2018", "", "有機JAS認証を取得", "そのうえで、有機肥料も使わない自然栽培で育てています。"),
-        ("2020", "", "古民家の改修を始める", "自分たちの手で、少しずつ直しています。"),
+        ("2020", "", "古民家を借り、拠点に", "築百年以上の古民家が、悠三堂の拠点になりました。"),
         ("2023", "", "世界から仲間が集まる", "日本と海外から集まった仲間が、国や言葉をこえて一緒にお茶を作っています。"),
         ("いま", "", "茶畑3.5ha、お茶は12種類以上", "11年あまりで、3.5ヘクタールの茶畑が自然栽培に変わりました。"),
         ("これから", "", "心と体に優しいお茶を", "地球と人間、心と体に優しいお茶つくりを続けていきます。")],
@@ -291,8 +291,8 @@ TRI = {
     packs=[("pack_shiro","しろばんちゃ"),("pack_aka","あかばんちゃ"),("pack_kuro","くろばんちゃ"),("pack_hakucha","白茶")],
     backP="奈良市の東部、標高約500mの大和高原。悠三堂の茶畑は、この都祁の里にあります。",
     backInfo=[("茶畑ツアー", "茶畑を歩きながら、お茶づくりの現場をご案内します。"),
-              ("茶畑の学校", "茶畑で、お茶づくりと自然栽培を学ぶ場です。"),
-              ("古民家", "改修を進めている古民家。カフェとして開く準備をしています。")],
+              ("畑の学校", "季節の畑仕事をいっしょに行う、参加無料のボランティアプログラムです。"),
+              ("古民家", "築百年以上の古民家。カフェとして開く準備をしています。")],
     mapNara="奈良県", mapDot="都祁", mapCap="奈良・都祁（大和高原）",
     lineH="お茶のラインナップ", lineE="OUR TEAS",
     cycH="季節に合わせたお茶作り", cycE="WITH THE SEASONS", cycC=["自然の動きに", "合わせて"],
@@ -308,7 +308,7 @@ TRI = {
     tl=[("2015", "", "Starting from zero", "We began growing tea by Natural Agriculture in Tsuge, Nara."),
         ("2015", "–", "Taking over tea fields", "As neighbours gave up conventional tea farming, we took over their fields and converted them one by one."),
         ("2018", "", "Organic JAS certified", "Beyond that, we use no fertilizer at all, not even organic."),
-        ("2020", "", "Renovating an old farmhouse", "We are restoring it little by little, by hand."),
+        ("2020", "", "A farmhouse becomes our base", "We rented a farmhouse over a hundred years old."),
         ("2023", "", "An international team", "People from Japan and abroad make our tea together, across countries and languages."),
         ("Today", "", "3.5 hectares, 12+ kinds of tea", "In more than 11 years, 3.5 hectares have been converted to Natural Agriculture."),
         ("Ahead", "", "Tea kind to mind and body", "We will keep making tea that is kind to the earth and to people."),],
@@ -318,8 +318,8 @@ TRI = {
     packs=[("pack_shiro","Shiro bancha"),("pack_aka","Aka bancha"),("pack_kuro","Kuro bancha"),("pack_hakucha","White tea")],
     backP="The Yamato Plateau, about 500 m above sea level in the east of Nara City. Our tea fields are here, in the village of Tsuge.",
     backInfo=[("Tea field tours", "Walk the tea fields with us and see how the tea is made."),
-              ("Tea Field School", "A place to learn tea making and Natural Agriculture, out in the tea fields."),
-              ("Old farmhouse", "Our old farmhouse, under renovation. We are preparing to open it as a café.")],
+              ("Field School", "A free volunteer programme: join us for the season’s work in the fields."),
+              ("Old farmhouse", "Over a hundred years old. We are preparing to open it as a café.")],
     mapNara="Nara", mapDot="Tsuge", mapCap="Tsuge, Yamato Plateau, Nara",
     lineH="Our range", lineE="ラインナップ",
     cycH="Tea making with the seasons", cycE="", cycC=["in tune", "with nature"],
