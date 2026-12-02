@@ -22,7 +22,7 @@ T = {
     aboutP=["2015年、奈良・都祁（大和高原）で、ゼロから茶畑を始めました。農薬も肥料も使わない自然栽培で、お茶を育てています。",
             "まわりで慣行農法をやめた茶畑を引き継ぎ、少しずつ自然栽培へ。11年あまりで、3.5ヘクタールの茶畑が自然栽培に変わりました。",
             "自然と人間に、やさしいお茶作りを心がけています。"],
-    stats=[("2015", "年", "ゼロから茶畑を<br>始めました"), ("3.5", "ha", "自然栽培に<br>変わった茶畑"), ("12", "種類＋", "いま作っている<br>お茶")],
+    stats=[("2016", "年", "株式会社悠三堂を<br>設立"), ("3.5", "ha", "自然栽培に<br>変わった茶畑"), ("12", "種類＋", "いま作っている<br>お茶")],
     natH="自然栽培とは", natE="NATURAL AGRICULTURE",
     natP="化学肥料はもちろん、有機肥料も含めて肥料を一切与えず、農薬も使いません。土と茶の木が本来もつ力だけで、時間をかけてゆっくり育てます。",
     cols=["慣行栽培", "有機栽培", "自然栽培"],
@@ -38,13 +38,17 @@ T = {
             ("自然発酵番茶", [("しろばんちゃ", ""), ("あかばんちゃ", ""), ("くろばんちゃ", ""), ("三年番茶", "")])],
     teaNote="和紅茶・白茶・釜炒り茶は、自然栽培だからこそおいしいと言われるお茶です。",
     teaFoot="季節限定のお茶もあります。種類と価格は、オンラインショップをご覧ください。",
-    brewH="おいしい淹れ方", brewE="HOW TO BREW", brewSub="1〜2人分のめやす",
+    brewH="おいしい淹れ方", brewE="HOW TO BREW", brewSub="お湯100mlあたりのめやす（1煎目）",
     brewCols=["お茶", "茶葉", "お湯", "時間"],
-    brew=[("煎茶・釜炒り茶", "4g", "70〜80℃<small>120ml</small>", "1分"),
-          ("ほうじ茶・玄米茶・番茶", "4g", "熱湯<small>200ml</small>", "30秒"),
-          ("和紅茶・烏龍茶", "3g", "70〜80℃<small>200ml</small>", "2〜3分<small>3〜4煎楽しめます</small>"),
-          ("抹茶", "2g", "80℃<small>70ml</small>", "茶筅で点てる")],
-    brewTip=("水出しもおすすめ", "茶葉10gに水1リットル。冷蔵庫で3〜6時間おくと、まろやかな味になります。"),
+    brew=[("煎茶", "5g", "60℃", "50秒"),
+          ("釜炒り茶", "4g", "70℃", "1分15秒"),
+          ("ほうじ茶", "3g", "80℃", "2分"),
+          ("玄米茶", "4g", "70℃", "2分"),
+          ("和紅茶", "3g", "85℃", "3分"),
+          ("烏龍茶", "4g", "80℃", "45秒"),
+          ("三年番茶・はなばんちゃ", "4g", "90℃", "2分"),
+          ("抹茶", "2g", "75〜80℃<small>70ml</small>", "茶筅で点てる")],
+    brewTip=("水出しもおすすめ", "茶葉10gに水500ml。冷蔵庫で、煎茶は約3時間、ほうじ茶・番茶は約6時間。"),
     brewNote="濃さはお好みで。茶葉の量と時間で調整してください。",
     shopH="オンラインショップ", shopU="yusando.com", shopQR="qr_shop_ja",
     ytH="YouTube", ytU="YUSANDO CHANNEL　@yusando",
@@ -53,7 +57,7 @@ T = {
     foot="株式会社 悠三堂　｜　奈良・都祁（大和高原）", footR="yusando.com",
     thanksH="お茶をお迎えいただき、<br>ありがとうございます。",
     thanksP="奈良・都祁（大和高原）で、<br>農薬も肥料も使わずに育てたお茶です。<br>ゆっくり、お楽しみください。",
-    flyLead="奈良・都祁（大和高原）で、2015年にゼロから始めた茶畑。<br>農薬も肥料も使わない自然栽培で、12種類以上のお茶を作っています。",
+    flyLead="奈良・都祁（大和高原）の茶畑で、農薬も肥料も使わない自然栽培のお茶を作っています。",
     callH="悠三堂のお茶を、暮らしの中に。",
     hf="'Shippori Mincho', serif",
 ),
@@ -67,7 +71,7 @@ T = {
     aboutP=["We started our tea fields from zero in 2015, on the Yamato Plateau in Nara. Our tea is grown by Natural Agriculture: pesticide-free and fertilizer-free.",
             "As neighbouring farmers gave up conventional tea farming, we took over their fields and converted them one by one. In more than 11 years, we have converted 3.5 hectares to Natural Agriculture.",
             "We make tea that is kind to nature and to people."],
-    stats=[("2015", "", "We started our tea<br>fields from zero"), ("3.5", "ha", "converted to<br>Natural Agriculture"), ("12", "+", "kinds of tea<br>made today")],
+    stats=[("2016", "", "Yusando Inc.<br>founded"), ("3.5", "ha", "converted to<br>Natural Agriculture"), ("12", "+", "kinds of tea<br>made today")],
     natH="What is Natural Agriculture?", natE="自然栽培 SHIZEN SAIBAI",
     natP="No fertilizer at all, not even organic fertilizer, and no pesticides. Only the soil and the tea plant’s own vitality, given time to grow slowly.",
     cols=["Conventional", "Organic", "Natural"],
@@ -83,13 +87,17 @@ T = {
             ("Naturally fermented bancha", [("Shiro bancha", ""), ("Aka bancha", ""), ("Kuro bancha", ""), ("Sannen bancha", "")])],
     teaNote="Wakocha, white tea and kamairicha are said to taste even better when grown by Natural Agriculture.",
     teaFoot="Seasonal teas are also available. See the full range and prices in our online store.",
-    brewH="How to brew", brewE="おいしい淹れ方", brewSub="A guide for 1–2 cups",
+    brewH="How to brew", brewE="おいしい淹れ方", brewSub="Per 100 ml of water (first infusion)",
     brewCols=["Tea", "Leaf", "Water", "Time"],
-    brew=[("Sencha, Kamairicha", "4 g", "70–80°C<small>120 ml</small>", "1 min"),
-          ("Hojicha, Genmaicha, Bancha", "4 g", "Boiling<small>200 ml</small>", "30 sec"),
-          ("Wakocha, Oolong", "3 g", "70–80°C<small>200 ml</small>", "2–3 min<small>good for 3–4 infusions</small>"),
-          ("Matcha", "2 g", "80°C<small>70 ml</small>", "Whisk")],
-    brewTip=("Try it cold-brewed", "10 g of leaf in 1 litre of cold water. Leave in the fridge for 3–6 hours for a soft, mellow tea."),
+    brew=[("Sencha", "5 g", "60°C", "50 sec"),
+          ("Kamairicha", "4 g", "70°C", "1 min 15 sec"),
+          ("Hojicha", "3 g", "80°C", "2 min"),
+          ("Genmaicha", "4 g", "70°C", "2 min"),
+          ("Wakocha", "3 g", "85°C", "3 min"),
+          ("Oolong", "4 g", "80°C", "45 sec"),
+          ("Sannen &amp; Hana bancha", "4 g", "90°C", "2 min"),
+          ("Matcha", "2 g", "75–80°C<small>70 ml</small>", "Whisk")],
+    brewTip=("Try it cold-brewed", "10 g of leaf in 500 ml of cold water. In the fridge: about 3 hours for sencha, 6 hours for hojicha and bancha."),
     brewNote="Adjust the amount of leaf and the time to your taste.",
     shopH="Online store", shopU="yusando.com/en", shopQR="qr_shop_en",
     ytH="YouTube", ytU="YUSANDO CHANNEL  @yusando",
@@ -98,14 +106,14 @@ T = {
     foot="Yusando Inc.  |  Yamato Plateau, Nara, Japan", footR="yusando.com",
     thanksH="Thank you for<br>choosing our tea.",
     thanksP="Grown on the Yamato Plateau in Nara,<br>pesticide-free and fertilizer-free.<br>Please take your time and enjoy.",
-    flyLead="Tea fields started from zero in 2015 on the Yamato Plateau, Nara.<br>Pesticide-free and fertilizer-free, with more than twelve kinds of tea.",
+    flyLead="On the Yamato Plateau in Nara, we make tea by Natural Agriculture: pesticide-free and fertilizer-free.",
     callH="Bring Yusando tea into your day.",
     hf="'Cormorant Garamond', 'Shippori Mincho', serif",
 ),
 }
 
 # 各面の「くわしくはこちら」のリンク先。ページができたら path を差し替える（"" はトップページ）。
-LINKS = {"about": "/pages/ayumi", "natural": "/pages/shizensaibai", "teas": "/collections/all", "brew": "/pages/nomu"}
+LINKS = {"about": "/pages/ayumi", "natural": "/pages/shizensaibai", "teas": "/collections/all", "brew": "/pages/brewing-guide"}
 MORE = {"ja": dict(about="悠三堂について", natural="自然栽培について", teas="お茶の一覧・ご購入", teasS="お茶の一覧", brew="淹れ方をくわしく", lead="くわしくはこちら"),
         "en": dict(about="More about Yusando", natural="More on Natural Agriculture", teas="See and buy our teas", teasS="Our teas", brew="More on brewing", lead="Read more")}
 def link(lang, key):
@@ -294,7 +302,7 @@ TRI = {
               ("畑の学校", "季節の畑仕事をいっしょに行う、参加無料のボランティアプログラムです。"),
               ("古民家", "築百年以上の古民家。カフェとして開く準備をしています。")],
     mapNara="奈良県", mapDot="都祁", mapCap="奈良・都祁（大和高原）",
-    lineH="お茶のラインナップ", lineE="OUR TEAS",
+    lineH="お茶のラインナップ", lineE="LINEUP",
     cycH="季節に合わせたお茶作り", cycE="WITH THE SEASONS", cycC=["自然の動きに", "合わせて"],
     months=["はるばんちゃ", "白茶", "森のお茶", "碾茶", "ほうじ茶", "お休み", "発酵番茶", "花茶・はなばんちゃ", "三年番茶", "三年番茶", "お休み", "寒茶"],
     monSub={2: "紅茶・烏龍茶・釜炒り茶"}, mu="月",
@@ -396,8 +404,8 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .ic{{left:{B+200}mm;width:{97+B}mm;padding-left:9mm;padding-right:{B+10}mm}}
 .z{{zoom:1.16}}
 .ia .z{{zoom:1.1}} .en .ia .z{{zoom:1.04}}
-.ia .z>.eyebrow,.ia .z>h2,.ia .z>.rule{{zoom:1.0455}} .ib .z>.eyebrow,.ib .z>h2,.ib .z>.rule{{zoom:0.8846}} .ic .z>.eyebrow,.ic .z>h2,.ic .z>.rule{{zoom:1.1500}} .en .ia .z>.eyebrow,.en .ia .z>h2,.en .ia .z>.rule{{zoom:1.0577}} .en .ib .z>.eyebrow,.en .ib .z>h2,.en .ib .z>.rule{{zoom:0.9167}} .en .ic .z>.eyebrow,.en .ic .z>h2,.en .ic .z>.rule{{zoom:1.1000}} 
-.ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.3}} .en .ib .z{{zoom:1.2}} .ic .z{{zoom:1.0}}
+.ia .z>.eyebrow,.ia .z>h2,.ia .z>.rule{{zoom:1.0455}} .ib .z>.eyebrow,.ib .z>h2,.ib .z>.rule{{zoom:0.9583}} .ic .z>.eyebrow,.ic .z>h2,.ic .z>.rule{{zoom:1.1500}} .en .ia .z>.eyebrow,.en .ia .z>h2,.en .ia .z>.rule{{zoom:1.0577}} .en .ib .z>.eyebrow,.en .ib .z>h2,.en .ib .z>.rule{{zoom:0.9649}} .en .ic .z>.eyebrow,.en .ic .z>h2,.en .ic .z>.rule{{zoom:1.1000}} 
+.ia .ins{{display:grid;grid-template-columns:1fr 1fr;gap:0 5mm}} .ia .ins span{{display:block}} .ib .z{{zoom:1.2}} .en .ib .z{{zoom:1.14}} .ic .z{{zoom:1.0}}
 .tl{{margin-top:5mm;position:relative}} .tl:before{{content:"";position:absolute;left:17mm;top:2mm;bottom:2mm;width:.3mm;background:var(--gold);opacity:.7}}
 .tl>div{{display:flex;position:relative;padding-bottom:3.6mm}} .tl>div:last-child{{padding-bottom:0}}
 .tl>div:after{{content:"";position:absolute;left:16.15mm;top:1.5mm;width:2mm;height:2mm;border-radius:50%;background:var(--paper,#fdfdfb);border:.3mm solid var(--gold);box-sizing:border-box}}
@@ -421,8 +429,8 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .ic h4.first{{border-top:0;margin-top:0;padding-top:0}} .ic h4 small{{font:600 5.8pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);margin-left:2.4mm}}
 .leg{{display:flex;justify-content:center;gap:4mm;font-size:6.2pt;color:var(--soft);margin-top:.6mm}} .en .leg{{font-size:7.4pt}}
 .leg i{{display:inline-block;width:2.2mm;height:2.2mm;border-radius:50%;margin-right:1mm;vertical-align:-.2mm}}
-.ib .ins{{margin-top:7mm}} .ib .ins>div{{margin-top:4.4mm}}
-.oa .brew th,.oa .brew td{{padding:2.6mm .8mm}} .oa .tip{{margin-top:6mm}}
+.ib .ins{{margin-top:9mm}} .ib .ins>div{{margin-top:6mm}} .ib .cmp{{margin-top:6mm}}
+.oa .brew th,.oa .brew td{{padding:1.75mm .8mm}} .oa .tip{{margin-top:4.5mm}} .oa .shots{{margin-top:4mm}} .oa .shots img{{aspect-ratio:4/3}} .oa .brew tbody th,.oa .brew td{{white-space:nowrap}} .en .oa .z{{zoom:1.04}} .en .oa .brew th,.en .oa .brew td{{padding:1.5mm .6mm}}
 .ia .ins svg,.ib .ins svg{{display:none}}
 .cv{{background:var(--kinari);color:var(--ink)}}
 .cv .ph{{position:absolute;left:0;bottom:0;width:100%;height:{B+94}mm;object-fit:cover;object-position:50% 70%}}
@@ -464,22 +472,29 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 def flyer(d):
     M = B + 15
     css = f"""
-.hero{{height:{B+84}mm;padding:{B+13}mm {M}mm 0;position:relative}}
-.cover h1{{font-size:27pt;line-height:1.5}} .en .cover h1{{font-size:33pt;line-height:1.1}}
-.cover .sub{{font-size:12pt}} .en .cover .sub{{font-size:9.6pt}}
+body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
+.hero{{height:{B+90}mm;position:relative;overflow:hidden}}
+.hero .ph{{position:absolute;left:0;bottom:0;width:100%;height:60mm;object-fit:cover;object-position:50% 68%}}
+.hero .fade{{position:absolute;left:0;right:0;bottom:38mm;height:22mm;background:linear-gradient(0deg,rgba(255,254,252,0),#fffefc)}}
+.hero h1{{position:absolute;left:{M}mm;right:{M}mm;top:{B+15}mm;font:500 22pt/1.5 var(--hf);letter-spacing:.12em;color:var(--green)}} .en .hero h1{{font-size:24pt;line-height:1.16;letter-spacing:.01em}}
+.hero .hr{{position:absolute;left:{M}mm;top:{B+33}mm;width:9mm;height:.3mm;background:var(--gold)}} .en .hero .hr{{top:{B+39}mm}}
+.hero .place{{position:absolute;left:{M}mm;top:{B+37.5}mm;font:400 7.6pt/1 var(--hf);letter-spacing:.2em;color:var(--soft)}} .en .hero .place{{top:{B+43.5}mm;font-size:9pt;letter-spacing:.12em}}
+.hero .logo{{position:absolute;right:{M}mm;bottom:9mm;width:62mm}}
+.g2 .ins svg{{display:none}} .en .g2 p{{font-size:9.2pt}} .en .g2 .ins span{{font-size:8.4pt}}
 .lead{{padding:6.5mm {M}mm 0;font-size:9.6pt;line-height:1.9;text-align:left}} .en .lead{{font-size:12pt;line-height:1.35}}
 .g2{{display:grid;grid-template-columns:1fr 1fr;gap:10mm;padding:6mm {M}mm 0}} .en .g2 .grp li small{{display:inline;margin-left:1.6mm}} .g2 .ins{{margin-top:3mm}} .g2 .ins>div{{margin-top:2mm}}
 .strip{{margin:6mm {M}mm 0}} .strip .stats{{margin-top:0;gap:6mm}}
 .call{{position:absolute;left:{M}mm;right:{M}mm;bottom:{B+19}mm;background:var(--kinari2);border-radius:2mm;padding:5mm 8mm;display:flex;align-items:center;gap:8mm}}
 .call h3{{font:600 13pt/1.5 var(--hf);color:var(--green);letter-spacing:.1em}} .en .call h3{{font-size:17pt;letter-spacing:.01em;line-height:1.15}}
-.foot{{position:absolute;left:0;right:0;bottom:0;height:{B+12}mm;padding:0 {M}mm {B}mm;background:var(--green);color:#e9eadb;display:flex;align-items:center;justify-content:space-between;font-size:7.4pt;letter-spacing:.08em}}
+.foot{{position:absolute;left:0;right:0;bottom:0;height:{B+12}mm;padding:0 {M}mm {B}mm;background:var(--kinari2);color:var(--soft);display:flex;align-items:center;justify-content:space-between;font-size:7.4pt;letter-spacing:.08em}}
 .en .foot{{font-size:9pt}} .foot .lat{{font-size:9.6pt;letter-spacing:.12em}}
 """
+    t = TRI[d["lang"]]
+    h1 = t["tagLine"] if d["lang"] == "ja" else "Tea making that is kind to the earth<br>and to people, to mind and body."
     body = f"""<section class="sheet">
-<div class="hero cover"><img class="logo" src="img/logo_white.png" style="width:58mm;margin-left:-1mm">
-{sprig(style="right:%dmm;top:%dmm;width:36mm" % (M+2, B+20))}
-<div class="k" style="margin-top:11mm">{d['kicker']}</div><h1 style="margin-top:4.5mm">{d['tag'].replace('<br>', '', 1) if d['lang']=='ja' else 'Tea that is kind<br>to nature and to people.'}</h1>
-<div class="sub" style="margin-top:3.5mm">{d['tagSub']}</div>{field(h="24mm")}</div>
+<div class="hero"><img class="ph" src="img/chabatake.jpg"><div class="fade"></div>
+<h1>{h1}</h1><div class="hr"></div><div class="place">{d['place']}</div>
+<img class="logo" src="img/logo_white.png"></div>
 <p class="lead">{d['flyLead']}</p>
 <div class="strip">{statsrow(d)}</div>
 <div class="g2"><div>{natural(d)}</div><div>{teas(d, lead=False, foot=False)}</div></div>
@@ -493,21 +508,21 @@ def card(d):
     M = B + 8
     css = f"""
 .front{{padding:{B+12}mm {M+2}mm 0;text-align:center}}
-.front h1{{font-size:14pt;line-height:1.7;letter-spacing:.14em}} .en .front h1{{font-size:21pt;line-height:1.12;letter-spacing:.01em}}
-.front p{{color:#e9eadb;text-align:center;font-size:7.6pt;line-height:1.9}} .en .front p{{font-size:9.6pt;line-height:1.3;text-align:center}}
-.backp{{padding:{B+9}mm {M}mm 0}}
+body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
+.front h1{{font:500 14pt/1.7 var(--hf);letter-spacing:.14em;color:var(--green)}} .en .front h1{{font-size:20pt;line-height:1.14;letter-spacing:.01em}}
+.cph{{position:absolute;left:0;bottom:0;width:100%;height:{B+60}mm;object-fit:cover;object-position:50% 70%}} .cfade{{position:absolute;left:0;right:0;bottom:{B+38}mm;height:22mm;background:linear-gradient(0deg,rgba(255,254,252,0),#fffefc)}} .front{{position:relative;z-index:1}}
+.front p{{color:var(--soft);text-align:center;font-size:7.6pt;line-height:1.9}} .en .front p{{font-size:9.6pt;line-height:1.3;text-align:center}}
+.backp{{padding:{B+9}mm {M}mm 0}} .backp .brew th,.backp .brew td{{white-space:nowrap}}
 .bot{{position:absolute;left:{M}mm;right:{M}mm;bottom:{B+8}mm;display:flex;align-items:flex-end;gap:5mm;border-top:.3mm solid var(--gold);padding-top:4mm}}
 .bot .addr{{text-align:left;flex:1}}
 """
-    front = f"""<section class="sheet cover"><div class="front">
-<img class="logo" src="img/logo_white.png" style="width:44mm;margin:0 auto">
-<div style="margin:11mm auto 0;width:16mm;height:22mm;position:relative">{sprig(style="left:0;top:0;width:16mm;opacity:.75")}</div>
-<h1 style="margin-top:8mm">{d['thanksH']}</h1>
-<div style="width:9mm;height:.3mm;background:var(--goldl);margin:6mm auto"></div>
-<p>{d['thanksP']}</p>
-<div class="k" style="margin-top:8mm">{d['kicker']}</div></div>{field(h="20mm")}</section>"""
-    back = f"""<section class="sheet"><div class="backp">{brew(d, note=False)}</div>
-<div class="bot"><div class="addr"><div style="font:500 8pt/1.7 var(--hf);color:var(--green);letter-spacing:.1em;margin-bottom:1.4mm">{d['tag'].replace('<br>', ' ' if d['lang']=='en' else '')}</div><b>{d['company']}</b>{d['addr']}</div>{qr(d,'shop','20mm')}</div></section>"""
+    front = f"""<section class="sheet"><img class="cph" src="img/chabatake.jpg"><div class="cfade"></div><div class="front">
+<img class="logo" src="img/logo_ink.png" style="width:44mm;margin:0 auto;display:block">
+<h1 style="margin-top:11mm">{d['thanksH']}</h1>
+<div style="width:9mm;height:.3mm;background:var(--gold);margin:5.5mm auto"></div>
+<p>{d['thanksP']}</p></div></section>"""
+    back = f"""<section class="sheet"><div class="backp">{brew(d, tip=False, note=False)}</div>
+<div class="bot"><div class="addr"><div style="font:500 {"6.6pt" if d["lang"]=="ja" else "7.4pt"}/1.5 var(--hf);color:var(--green);letter-spacing:{".06em" if d["lang"]=="ja" else "0"};margin-bottom:1.6mm">{TRI[d['lang']]['tagLine']}</div><b>{d['company']}</b>{d['addr']}</div>{qr(d,'shop','20mm')}</div></section>"""
     return doc(d, f"Yusando card {d['lang']}", (100+2*B, 148+2*B), front + back, css)
 
 if __name__ == "__main__":
