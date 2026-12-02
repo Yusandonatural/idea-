@@ -104,6 +104,13 @@ T = {
 ),
 }
 
+# 各面の「くわしくはこちら」のリンク先。ページができたら path を差し替える（"" はトップページ）。
+LINKS = {"about": "/pages/about", "natural": "", "teas": "/collections/all", "brew": ""}
+MORE = {"ja": dict(about="悠三堂について", natural="自然栽培について", teas="お茶の一覧・ご購入", brew="淹れ方をくわしく", lead="くわしくはこちら"),
+        "en": dict(about="More about Yusando", natural="More on Natural Agriculture", teas="See and buy our teas", brew="More on brewing", lead="Read more")}
+def link(lang, key):
+    return "yusando.com" + ("/en" if lang == "en" else "") + LINKS[key]
+
 QRS = {"qr_shop_ja": "https://yusando.com", "qr_shop_en": "https://yusando.com/en", "qr_yt": "https://www.youtube.com/@yusando"}
 
 CSS = """
@@ -162,6 +169,12 @@ td small{display:block;font-size:5.6pt;color:#85826f;margin-top:.3mm}
 .en .tip b{font-size:10.4pt;letter-spacing:0}
 .tip span{font-size:7.2pt;line-height:1.6;color:var(--soft);display:block}
 .en .tip span{font-size:8.6pt;line-height:1.25}
+.more{display:flex;align-items:center;gap:3mm;margin-top:5mm}
+.more img{width:14mm;height:14mm;padding:1.2mm;background:#fff;border:.25mm solid var(--line);border-radius:1.2mm;box-sizing:border-box;flex:none}
+.more .l{font:600 5.6pt/1 'Cormorant Garamond','Shippori Mincho',serif;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
+.more .t{font:600 8pt/1.3 var(--hf);color:var(--green);letter-spacing:.06em;margin-top:1.2mm}
+.en .more .t{font-size:9.6pt;letter-spacing:0}
+.more .s{font:500 7pt/1.2 'Cormorant Garamond',serif;letter-spacing:.04em;color:var(--soft);margin-top:.6mm}
 .qr{text-align:center}
 .qr .box{background:#fff;border:.25mm solid var(--line);border-radius:1.4mm;padding:2mm;margin:0 auto}
 .qr img{width:100%;display:block}
@@ -234,6 +247,11 @@ def brew(d, tip=True, note=True):
     if tip:
         s += f'<div class="tip"><b>{d["brewTip"][0]}</b><span>{d["brewTip"][1]}</span></div>'
     return s + (f'<div class="note">{d["brewNote"]}</div>' if note else "")
+
+def more(d, key):
+    lang = d["lang"]; m = MORE[lang]
+    return (f'<div class="more"><img src="img/qr_{key}_{lang}.svg"><div><div class="l">{m["lead"]}</div>'
+            f'<div class="t">{m[key]}</div><div class="s">{link(lang, key)}</div></div></div>')
 
 def qr(d, kind, size="24mm"):
     if kind == "shop":
@@ -371,7 +389,7 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 .cv h1{{font:500 18pt/1.62 var(--hf);letter-spacing:.12em;color:var(--green);margin-top:5mm}} .en .cv h1{{font-size:20pt;line-height:1.16;letter-spacing:.01em}}
 .cv .sub{{font:italic 500 8.2pt/1.35 'Cormorant Garamond',serif;color:var(--gold);margin-top:4mm}} .en .cv .sub{{font:400 7.2pt/1.3 'Shippori Mincho',serif;letter-spacing:.12em}}
 .cv .place{{font:400 7pt/1 var(--hf);letter-spacing:.2em;color:var(--soft)}} .en .cv .place{{font-size:8.4pt;letter-spacing:.12em}}
-.cv .logo{{display:block;width:44mm;margin-top:9mm}}
+.cv .lg{{position:absolute;left:0;right:0;bottom:{B+11}mm;text-align:center}} .cv .lg span{{display:inline-block;background:rgba(255,254,252,.94);padding:4.2mm 7mm 3.6mm;border-radius:1mm}} .cv .logo{{display:block;width:40mm}}
 """
     back = f"""<div style="text-align:center">
 <img src="img/logo_ink.png" style="width:46mm;display:block;margin:0 auto 5mm">
@@ -383,14 +401,14 @@ body{{--kinari:#fffefc;--kinari2:#f7f5ee;--line:#e6e1d3}}
 <div class="addr" style="position:absolute;left:0;right:0;bottom:{B+13}mm"><b>{d['company']}</b>{d['addr']}<br><span class="lat" style="letter-spacing:.1em;font-size:8.6pt">yusando.com</span></div>"""
     cover = f"""<img class="ph" src="img/chabatake.jpg"><div class="fade"></div>
 <div class="tx"><div class="k">{d['kicker']}</div><h1>{t['tag']}</h1><div class="sub">{t['tagSub']}</div>
-<div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div><img class="logo" src="img/logo_ink.png"></div>"""
+<div style="width:9mm;height:.3mm;background:var(--gold);margin:6mm 0 4mm"></div><div class="place">{d['place']}</div></div><div class="lg"><span><img class="logo" src="img/logo_ink.png"></span></div>"""
     ab = (head(d, "aboutH", "aboutE") + "".join(f"<p>{p}</p>" for p in d["aboutP"][:2]) + f"<p>{t['aboutLast']}</p>" + statsrow(d)
           + '<div class="ins">' + "".join(f'<div>{sprig("#4f5f3a", 2.2, "")}<div><b>{h}</b><span>{p}</span></div></div>' for h, p in t["extra"]) + '</div>')
     grp = teas(d, lead=False, foot=False).split('<div class="rule"></div>', 1)[1]
     tea = (head(d, "teaH", "teaE") + f'<h4 class="first">{t["cycH"]}<small>{t["cycE"]}</small></h4>' + cycle(d, t)
            + f'<h4>{t["lineH"]}<small>{t["lineE"]}</small></h4>' + grp)
-    out = f'<section class="sheet"><div class="pn oa"><div class="z">{brew(d)}</div></div><div class="pn ob">{back}</div><div class="pn oc cv">{cover}</div></section>'
-    ins = f'<section class="sheet"><div class="pn ia"><div class="z">{ab}</div></div><div class="pn ib"><div class="z">{natural(d)}</div></div><div class="pn ic"><div class="z">{tea}</div></div>{field("#eeece0", "#e6e3d5", "15mm")}</section>'
+    out = f'<section class="sheet"><div class="pn oa"><div class="z">{brew(d)}{more(d, "brew")}</div></div><div class="pn ob">{back}</div><div class="pn oc cv">{cover}</div></section>'
+    ins = f'<section class="sheet"><div class="pn ia"><div class="z">{ab}{more(d, "about")}</div></div><div class="pn ib"><div class="z">{natural(d)}{more(d, "natural")}</div></div><div class="pn ic"><div class="z">{tea}{more(d, "teas")}</div></div>{field("#eeece0", "#e6e3d5", "15mm")}</section>'
     return doc(d, f"Yusando trifold {d['lang']}", (297+2*B, 210+2*B), out + ins, css)
 
 # ---------- 2. A4 チラシ（片面） ----------
@@ -444,6 +462,9 @@ def card(d):
     return doc(d, f"Yusando card {d['lang']}", (100+2*B, 148+2*B), front + back, css)
 
 if __name__ == "__main__":
+    for lang in ("ja", "en"):
+        for key in LINKS:
+            QRS[f"qr_{key}_{lang}"] = "https://" + link(lang, key)
     for name, url in QRS.items():
         segno.make(url, error="m").save(str(HERE / "img" / f"{name}.svg"), scale=10, border=0, dark="#2b2a26")
     for k, d in T.items():
