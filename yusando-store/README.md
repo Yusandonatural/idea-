@@ -91,3 +91,9 @@
 - 農水省 大和茶 https://traditional-foods.maff.go.jp/en/menu/yamatocha
 - 奈良市 大和茶 https://www.city.nara.lg.jp/narajikan/en/introduction/yamatocha/index.html
 - Ichimonji EU配送の変更 https://global.ichimonji.co.jp/blogs/news/eu-shipping-reform-changes-2026
+
+## 淹れ方ガイドページ（`pages/brewing-guide/`）
+- Shopifyの固定ページ（handle: `brewing-guide`）の本文です。日本語の本文で作り、en / fr / de / zh-TW は翻訳として登録します。
+- 数字や文言を直すときは `build.py` の `TEAS`・`TEXT` を直して `python3 build.py` を実行します（°F・fl oz は自動計算）。
+- 確認用：`preview.html`（言語をタブで切り替え）
+- 数字は一般的な目安です。悠三堂のお茶に合わせて、代表の確認後に直してください（とくに、はなばんちゃ・白茶・和紅茶）。
