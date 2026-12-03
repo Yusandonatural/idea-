@@ -1,0 +1,28 @@
+{%- comment -%}
+  カートボタンのすぐ下に出す「要点の4行」
+  呼び出し：{% render 'tea-summary', product: product %}
+  産地・栽培（認証）・摘採・カフェイン。空の項目は出さない。
+{%- endcomment -%}
+{%- assign t = product.metafields.tea -%}
+{%- if t.origin != blank or t.caffeine_level != blank -%}
+<ul class="ysd-sum">
+  {%- if t.origin != blank -%}
+    <li><span class="ysd-sum__k">{{ 'tea_spec.summary_origin' | t }}</span>{{ t.origin.value }}{% if t.elevation_m != blank %} · {{ t.elevation_m.value }} m{% endif %}</li>
+  {%- endif -%}
+  {%- if t.certification != blank or t.cultivation != blank -%}
+    <li><span class="ysd-sum__k">{{ 'tea_spec.cultivation' | t }}</span>{% if t.certification != blank %}<b>{{ t.certification.value }}</b>{% if t.cultivation != blank %} · {% endif %}{% endif %}{{ t.cultivation.value }}</li>
+  {%- endif -%}
+  {%- if t.harvest != blank -%}
+    <li><span class="ysd-sum__k">{{ 'tea_spec.summary_harvest' | t }}</span>{{ t.harvest.value }}</li>
+  {%- endif -%}
+  {%- if t.caffeine_level != blank -%}
+    <li><span class="ysd-sum__k">{{ 'tea_spec.caffeine' | t }}</span>{% render 'tea-caffeine', level: t.caffeine_level.value, mg: t.caffeine_mg.value %}</li>
+  {%- endif -%}
+</ul>
+<style>
+  .ysd-sum{list-style:none;margin:14px 0;padding:12px 14px;border:1px solid #e3dccb;border-radius:6px;background:#faf7f0;
+    font-size:14px;line-height:1.5;display:grid;gap:6px;color:#2b2a26}
+  .ysd-sum li{display:grid;grid-template-columns:88px 1fr;gap:10px;align-items:center}
+  .ysd-sum__k{font-size:12px;letter-spacing:.04em;opacity:.7;text-transform:uppercase}
+</style>
+{%- endif -%}

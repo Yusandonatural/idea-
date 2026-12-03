@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tea Spec Preview</title>
+<style>
+body{margin:0;background:#f2ede1;font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;padding:16px}
+.wrap{max-width:640px;margin:0 auto}
+.note{font-size:13px;color:#555;margin-bottom:8px}
+.ysd-spec{--ysd-ink:#2b2a26;--ysd-green:#4f5f3a;--ysd-line:#e3dccb;--ysd-bg:#faf7f0;background:var(--ysd-bg);color:var(--ysd-ink);border:1px solid var(--ysd-line);border-radius:6px;padding:20px 18px;margin:12px 0;font-size:15px;line-height:1.6}
+.ysd-spec__title{font-size:18px;margin:0 0 12px;color:var(--ysd-green);letter-spacing:.04em}
+.ysd-spec__sub{font-size:15px;margin:18px 0 8px;color:var(--ysd-green)}
+.ysd-spec__grid{display:grid;grid-template-columns:minmax(110px,34%) 1fr;gap:6px 14px;margin:0}
+.ysd-spec__grid dt{font-weight:600;opacity:.8}.ysd-spec__grid dd{margin:0}
+.ysd-spec__grid--small{margin-top:18px;padding-top:14px;border-top:1px solid var(--ysd-line);font-size:14px}
+.ysd-spec__taste{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.ysd-spec__taste li{display:flex;justify-content:space-between;align-items:center;max-width:320px}
+.ysd-spec__dots i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-left:4px;border:1px solid var(--ysd-green)}
+.ysd-spec__dots i.on{background:var(--ysd-green)}
+.ysd-spec__brew{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px}
+.ysd-spec__brew li{background:#fff;border:1px solid var(--ysd-line);border-radius:6px;padding:10px 8px;text-align:center}
+.ysd-spec__brew b{display:block;font-size:17px}.ysd-spec__brew small{display:block;font-size:12px;opacity:.75}
+.ysd-spec__note{font-size:13px;opacity:.85;margin:8px 0 0}.ysd-spec__note a{color:var(--ysd-green)}
+.ysd-caf{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ysd-caf__bars{display:inline-flex;align-items:flex-end;gap:3px;height:16px}
+.ysd-caf__bars i{display:block;width:6px;border-radius:2px;background:#e3dccb}
+.ysd-caf__bars i:nth-child(1){height:6px}.ysd-caf__bars i:nth-child(2){height:9px}.ysd-caf__bars i:nth-child(3){height:12px}.ysd-caf__bars i:nth-child(4){height:16px}
+.ysd-caf__bars i.on{background:#8a6d3b}.ysd-caf__label{font-weight:600}.ysd-caf__mg{font-size:13px;opacity:.75}
+.ysd-sum{list-style:none;margin:14px 0;padding:12px 14px;border:1px solid #e3dccb;border-radius:6px;background:#faf7f0;font-size:14px;line-height:1.5;display:grid;gap:6px;color:#2b2a26}
+.ysd-sum li{display:grid;grid-template-columns:88px 1fr;gap:10px;align-items:center}
+.ysd-sum__k{font-size:12px;letter-spacing:.04em;opacity:.7;text-transform:uppercase}
+.fake{background:#fff;border:1px solid #e3dccb;border-radius:6px;padding:14px}.fake h1{font-size:20px;margin:0 0 4px}.fake .btn{display:block;text-align:center;background:#2b2a26;color:#fff;padding:10px;border-radius:4px;margin-top:10px}
+.cafdemo{display:grid;gap:8px;font-size:14px}
+</style></head><body><div class="wrap">
+<p class="note">見本：英語版の商品ページ（値は仮。実際の値は代表の確認後に入れます）</p>
+<p class="note">① カートボタンのすぐ下（要点の4行）</p>
+<div class="fake"><h1>Tsuge Sencha — First Flush</h1><div>¥1,620 · 80 g</div><span class="btn">Add to cart</span>
+<ul class="ysd-sum">
+<li><span class="ysd-sum__k">Origin</span>Tsuge, Nara — Yamato highlands · 470 m</li>
+<li><span class="ysd-sum__k">Cultivation</span><span><b>JAS Organic certified</b> · No pesticides, no fertilizers since 2015</span></li>
+<li><span class="ysd-sum__k">Harvest</span>First flush (Ichibancha), May 2026</li>
+<li><span class="ysd-sum__k">Caffeine</span><span class="ysd-caf"><span class="ysd-caf__bars"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="ysd-caf__label">Medium</span></span></li>
+</ul></div>
+<p class="note" style="margin-top:20px">カフェイン表示の段階（商品ごとに1つ選ぶ）</p>
+<div class="fake cafdemo">
+<div><span class="ysd-caf"><span class="ysd-caf__bars"><i></i><i></i><i></i><i></i></span><span class="ysd-caf__label">Caffeine-free</span></span> <small>— 茶の木を使っていないものだけ</small></div>
+<div><span class="ysd-caf"><span class="ysd-caf__bars"><i class="on"></i><i></i><i></i><i></i></span><span class="ysd-caf__label">Very low</span></span></div>
+<div><span class="ysd-caf"><span class="ysd-caf__bars"><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="ysd-caf__label">Low</span></span> <small>— 番茶・玄米茶</small></div>
+<div><span class="ysd-caf"><span class="ysd-caf__bars"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="ysd-caf__label">Medium</span></span> <small>— 煎茶・ほうじ茶・紅茶</small></div>
+<div><span class="ysd-caf"><span class="ysd-caf__bars"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span class="ysd-caf__label">High</span><span class="ysd-caf__mg">· approx. 64 mg per cup</span></span> <small>— 玉露・抹茶（検査値ありの例）</small></div>
+</div>
+<p class="note" style="margin-top:20px">② 説明文の下：Tea Details の表</p>
+<section class="ysd-spec">
+<h2 class="ysd-spec__title">Tea Details</h2>
+<dl class="ysd-spec__grid">
+<dt>Origin</dt><dd>Tsuge, Nara — Yamato highlands · 470 m</dd>
+<dt>Producer</dt><dd>Yusando (Ryotaro Isozaki)</dd>
+<dt>Cultivar</dt><dd>Yabukita</dd>
+<dt>Harvest</dt><dd>First flush (Ichibancha), May 2026</dd>
+<dt>Cultivation</dt><dd>Natural farming: no pesticides and no fertilizers (not even organic ones) since 2015</dd>
+<dt>Certification</dt><dd>JAS Organic certified (Certifier: ○○)</dd>
+<dt>Shading</dt><dd>Unshaded (full sun)</dd>
+<dt>Processing</dt><dd>Steamed (Sencha)</dd>
+<dt>Caffeine</dt><dd><span class="ysd-caf"><span class="ysd-caf__bars"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><span class="ysd-caf__label">Medium</span></span></dd>
+</dl>
+<h3 class="ysd-spec__sub">Taste Profile</h3>
+<ul class="ysd-spec__taste">
+<li><span>Umami</span><span class="ysd-spec__dots"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+<li><span>Astringency</span><span class="ysd-spec__dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></li>
+</ul>
+<h3 class="ysd-spec__sub">How to Brew</h3>
+<ul class="ysd-spec__brew">
+<li><b>4 g</b><small>Leaf (≈ 1.6 tsp)</small></li>
+<li><b>200 ml</b><small>Water (6.8 fl oz)</small></li>
+<li><b>80 °C</b><small>176 °F</small></li>
+<li><b>60 s</b><small>Steep</small></li>
+<li><b>× 3</b><small>Infusions</small></li>
+</ul>
+<p class="ysd-spec__note">Second infusion: hotter water, 15–20 s. Cold brew: 10 g in 500 ml, 3 h in the fridge.</p>
+<p class="ysd-spec__note"><a href="#">Read the full brewing guide</a></p>
+<dl class="ysd-spec__grid ysd-spec__grid--small">
+<dt>Net weight</dt><dd>80 g (2.82 oz)</dd>
+<dt>Ingredients</dt><dd>Green tea (Camellia sinensis), Japan</dd>
+<dt>Best before</dt><dd>12 months from packing (unopened)</dd>
+<dt>Storage</dt><dd>Keep sealed, cool and away from light. Use within 1 month after opening.</dd>
+</dl>
+</section></div></body></html>

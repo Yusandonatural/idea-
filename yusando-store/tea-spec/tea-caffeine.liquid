@@ -1,0 +1,26 @@
+{%- comment -%}
+  カフェインのメーター（4本の棒＋言葉）
+  使い方：{% render 'tea-caffeine', level: 2, mg: 20 %}
+  level 0 = なし（茶の木を使っていないお茶だけ）、1〜4 = とても少ない〜多め
+  mg は検査値がある場合だけ渡す
+{%- endcomment -%}
+{%- assign lv = level | default: 0 -%}
+{%- assign key = 'tea_spec.caffeine_' | append: lv -%}
+<span class="ysd-caf ysd-caf--{{ lv }}">
+  <span class="ysd-caf__bars" aria-hidden="true">
+    {%- for i in (1..4) -%}<i{% if i <= lv %} class="on"{% endif %}></i>{%- endfor -%}
+  </span>
+  <span class="ysd-caf__label">{{ key | t }}</span>
+  {%- if mg != blank -%}<span class="ysd-caf__mg">· {{ 'tea_spec.caffeine_mg' | t: mg: mg }}</span>{%- endif -%}
+</span>
+<style>
+  .ysd-caf{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .ysd-caf__bars{display:inline-flex;align-items:flex-end;gap:3px;height:16px}
+  .ysd-caf__bars i{display:block;width:6px;border-radius:2px;background:#e3dccb}
+  .ysd-caf__bars i:nth-child(1){height:6px}.ysd-caf__bars i:nth-child(2){height:9px}
+  .ysd-caf__bars i:nth-child(3){height:12px}.ysd-caf__bars i:nth-child(4){height:16px}
+  .ysd-caf__bars i.on{background:#8a6d3b}
+  .ysd-caf--0 .ysd-caf__label{font-weight:600;color:#4f5f3a}
+  .ysd-caf__label{font-weight:600}
+  .ysd-caf__mg{font-size:13px;opacity:.75}
+</style>
