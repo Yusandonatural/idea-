@@ -1,0 +1,27 @@
+項目,数値,単位,データの年,地域,区分,出典,URL,確認
+水域の生活環境動植物 登録基準 評価済み農薬,618,剤,2026-06-17時点,日本,基準（生態）,環境省 基準値ページ,https://www.env.go.jp/water/sui-kaitei/kijun.html,未確認（検索抜粋のみ）
+同 基準値を設定した農薬,466,剤（152剤は設定不要）,2026-06-17時点,日本,基準（生態）,環境省 基準値ページ,https://www.env.go.jp/water/sui-kaitei/kijun.html,未確認（検索抜粋のみ）
+イミダクロプリド 水域基準値,1.9,μg/L（甲殻類等が根拠）,2017設定（2025年に改定案の意見募集。新しい値は未確認）,日本,基準（生態）,環境省 中環審農薬小委 資料,https://www.env.go.jp/content/000373104.pdf,未確認（検索抜粋のみ）
+イミダクロプリド 長期の水質基準案（オランダ）,0.0083,μg/L（=8.3 ng/L。短期0.2 μg/Lは維持）,2014,オランダ,基準案（生態）,RIVM 報告 270006001,https://rivm.nl/bibliotheek/rapporten/270006001.pdf,未確認（検索抜粋のみ）
+埼玉県 河川のネオニコ 最高濃度（ジノテフラン）,250,ng/L,2013年度,日本・埼玉県（35河川38地点）,実測（川）,埼玉県環境科学国際センター,https://www.pref.saitama.lg.jp/cess/cess-kokosiri/cess-koko23.html,未確認（検索抜粋のみ）
+岐阜県 7水系のネオニコ 濃度範囲,不検出〜530,ng/L,年未確認（2022年レビューの引用）,日本・岐阜県,実測（川）,日本の水系のネオニコ レビュー,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9570366/,未確認（検索抜粋のみ）
+環境省 河川中農薬モニタリング 対象地域数,6,道府県（北海道・埼玉・大阪・兵庫・奈良・香川）,2025年度,日本,監視体制,環境省 農薬残留対策総合調査,https://www.env.go.jp/water/dojo/noyaku/zanryutaisaku.html,未確認（検索抜粋のみ）
+環境省 河川中農薬モニタリング 対象農薬数,14,成分（ネオニコ5成分を含む。茶の用途の明記なし）,2025年度,日本,監視体制,環境省 農薬残留対策総合調査,https://www.env.go.jp/water/dojo/noyaku/zanryutaisaku.html,未確認（検索抜粋のみ）
+水道 対象農薬リスト掲載農薬類,114,物質（資料により115）,2022-04適用,日本,基準（水道）,環境省資料,https://www.env.go.jp/content/000422282.pdf,未確認（検索抜粋のみ）
+水道 総農薬方式の上限,1,Σ（検出値÷目標値）,2003年通知以来,日本,基準（水道）,環境省資料（厚労省 健発第1010004号）,https://www.env.go.jp/content/000422282.pdf,未確認（検索抜粋のみ）
+水道 グリホサート目標値,2,mg/L（ADI 1 mg/kg体重/日）,2017年の検討資料（変更なし）,日本,基準（水道）,厚生労働省 審議会資料（資料番号は2候補のうちどちらか未確認）,https://www.mhlw.go.jp/file/05-Shingikai-10601000-Daijinkanboukouseikagakuka-Kouseikagakuka/0000195378.pdf,未確認（検索抜粋のみ）
+霞ヶ浦を水源とする水道水のネオニコ,不検出,—（川5種・湖4種は検出）,2020-09〜2021-08,日本・茨城県,実測（水道）,杉野・佐藤・山室 陸水学雑誌79(3),https://www.jstage.jst.go.jp/article/rikusui/79/3/79_179/_article/-char/en,未確認（要旨のみ）
+相模川流域の水道水のネオニコ,検出（河川水に近い濃度）,—（数値未確認）,2014年度,日本・神奈川県,実測（水道）,佐藤ほか 水環境学会誌39(5),https://www.jstage.jst.go.jp/article/jswe/39/5/39_153/_article/-char/ja,未確認（要旨のみ）
+秋田市 水道水のネオニコ合計 最大,572,ng/L（8月。原水は943）,2022〜2025,日本・秋田県,実測（水道）,Thinn Thiri Aung（査読論文は未特定）,https://forestdepartment.gov.mm/node/30246,未確認（検索抜粋のみ）
+EU 飲料水 農薬1成分,0.10,μg/L,指令2020/2184,EU,基準（水道）,Directive (EU) 2020/2184 Annex I Part B,https://www.legislation.gov.uk/eudr/2020/2184/annex/I/part/B/data.pdf,未確認（検索抜粋のみ）
+EU 飲料水 農薬合計,0.50,μg/L,指令2020/2184,EU,基準（水道）,Directive (EU) 2020/2184 Annex I Part B,https://www.legislation.gov.uk/eudr/2020/2184/annex/I/part/B/data.pdf,未確認（検索抜粋のみ）
+EU 地表水 優先物質の農薬の合計（新設）,0.2,μg/L（淡水。グリホサートは別扱い）,指令2026/805,EU,基準（生態）,EU理事会文書・EUR-Lex,https://eur-lex.europa.eu/eli/dir/2026/805/oj,未確認（日付に食い違いあり）
+EU 地表水 影響閾値超過の地点割合,9〜25,%,2013〜2022,EU,実測（川・湖）,EEA 指標,https://www.eea.europa.eu/en/analysis/indicators/pesticides-in-rivers-lakes-and,未確認（ページは開けず）
+EU 地下水 品質基準超過の地点割合,4〜13,%（水体ベースの新方式では11〜18%）,2013〜2022,EU,実測（地下水）,EEA 指標,https://www.eea.europa.eu/en/analysis/indicators/pesticides-in-rivers-lakes-and,未確認（ページは開けず）
+スイス 耕作地域でクロロタロニル分解物が0.1 μg/L超の測定点,80,%,2024〜2026更新,スイス,実測（地下水）,スイス連邦環境局 BAFU,https://www.bafu.admin.ch/en/chlorothalonil-in-groundwater,未確認（検索抜粋のみ）
+米国 河川で水生生物の基準超過があった地点,62,%（81地点・19成分）,2013〜2022,米国,実測（川）,USGS ES&T Water,https://www.usgs.gov/publications/riverine-pesticide-trends-united-states-assessing-a-decade-national-scale-monitoring,未確認（検索抜粋のみ）
+米国 農業流域の川で慢性基準超過,61,%（都市流域は90%）,2002〜2011,米国,実測（川）,USGS 1992–2011,https://pubs.usgs.gov/publication/70124919,未確認（検索抜粋のみ）
+米国 飲料水 アトラジン MCL,0.003,mg/L,現行,米国,基準（水道）,40 CFR 141.61 / EPA,https://www.law.cornell.edu/cfr/text/40/141.61,未確認（検索抜粋のみ）
+【肥料由来】牧之原 表流水の硝酸態窒素 平均,23.8,mg/L（環境基準10）,2002-06〜2003-09,日本・静岡県,実測（川）,山本ほか 水環境学会誌28(6),https://www.jstage.jst.go.jp/article/jswe/28/6/28_6_399/_article/-char/ja,未確認（抄録のみ）
+【肥料由来】牧之原 地下水の硝酸態窒素 平均,12.6,mg/L（環境基準10）,2002-06〜2003-09,日本・静岡県,実測（地下水）,山本ほか 水環境学会誌28(6),https://www.jstage.jst.go.jp/article/jswe/28/6/28_6_399/_article/-char/ja,未確認（抄録のみ）
+【肥料由来】牧之原 硝酸性窒素が有意に低下した小河川,17/22,河川（湧水は7/9）,1999〜（2009報告）,日本・静岡県,実測（川・湧水）,静岡県農林技術研究所 研究報告第2号,https://www.pref.shizuoka.jp/sangyoshigoto/norinjimusho/1058658/1058702/1060463.html,未確認（検索抜粋のみ）
