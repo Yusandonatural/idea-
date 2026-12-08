@@ -1,0 +1,33 @@
+year,item,value,unit,source
+2023,世界 有機「茶とマテ」面積（主に中国）,242815,ha,FiBL/IFOAM World of Organic Agriculture 2025 https://www.fibl.org/fileadmin/documents/shop/1797-organic-world-2025.pdf（検索抜粋、未確認。2024年値と分類が違う）
+2024,世界 有機茶 面積（主に中国）,276337,ha,FiBL/IFOAM World of Organic Agriculture 2026 https://www.fibl.org/fileadmin/documents/shop/1861-organic-world-2026.pdf（検索抜粋、未確認）
+2024,世界 有機農地（全作物）,98900000,ha,FiBL 2026-02-10 https://www.fibl.org/en/info-centre/news/global-organic-market-hits-all-time-high-in-2024（未確認）
+2022,中国 有機茶 面積,199000,ha,Agence BIO Organic Worldwide 2024 https://www.agencebio.org/wp-content/uploads/2024/07/Organic-Worldwide-2024.pdf（FiBL引用、未確認）
+2022,中国 茶園にしめる有機の割合,5.9,%,Agence BIO Organic Worldwide 2024（未確認）
+2023,中国 有機茶 認証面積（中国緑色食品発展中心の分）,12100,ha,智研咨询 https://www.chyxx.com/industry/1210777.html（18.15万ムーを当方で換算、未確認）
+2023,中国 有機茶 生産量（同上）,24600,t,智研咨询（-12.14%、未確認）
+2021,雲南省 有機茶園 認証面積,70467,ha,雲南省資料 https://nync.yn.gov.cn/uploadfile/s38/2022/0811/20220811110043249.pdf（105.7万ムーを当方で換算、未確認）
+2024,浙江省 有機茶 認証面積,4347,ha,浙江省有機茶認証の論文 https://search.napstic.cn/literature/periodical/010zgcyjg202404002（未確認）
+2025,中国 抹茶 生産量,12000,t,China Daily 2026-06-01（既出・中国側の主張、未確認）
+2002,インド 有機茶園 面積,6000,ha,インド政府 PIB 2002（検索抜粋、未確認）
+2019,インド 有機茶園 面積,17750.62,ha,インド下院答弁 https://cms.neva.gov.in/NeVA/LS/FileStructure/AssemblyFiles/16/17/20190211/Unstarred/1241.pdf（未確認）
+2019,ダージリン 有機茶 生産量,7690,t,Al Jazeera 2023-09-11（Tea Board引用、769万kg、未確認）
+2022,ダージリン 有機茶 生産量,6640,t,Al Jazeera 2023-09-11（Tea Board引用、未確認）
+2022,スリランカ 茶の生産量（全体）,251.5,百万kg,Sri Lanka Tea Board（報道経由、-16%、未確認）
+2025,ベトナム 有機茶 面積,8000,ha,Vietnam Agriculture https://vietnamagriculture.nongnghiep.vn/organic-and-vietgap-tea-acreage-is-expanding-rapidly-d301360.html（茶園の約6%、記事2025-01、未確認）
+2016,韓国 オソルロク 有機緑茶 生産量,1000,t,Korea Times 2016-04-25（韓国の約25%、未確認）
+2024,EU 有機輸入 コーヒー・茶・ココア・香辛料,229000,t,欧州委員会 分析概要 No.7（-7.3%、未確認）
+2025,EU 有機輸入 コーヒー・茶・ココア・香辛料,287000,t,欧州委員会 EU organic imports 2025（+25.5%、未確認）
+2025,米国 有機緑茶 輸入,3336,t,Tea Association of the USA 年次報告 https://www.teausa.org/_files/ugd/eea7f7_3c7baa2c726644788bc7879944067b99.pdf（-19.2%、未確認）
+2025,米国 緑茶 輸入（全体）,18750,t,同上（+4.9%、未確認）
+2025,米国 緑茶 輸入（日本から）,4633,t,同上（+41%、未確認）
+2024,日本 有機JAS茶畑（2024-03-31）,1805,ha,農水省（既存ファイル 2026-11-11、未確認）
+2025,日本 有機JAS茶畑（2025-03-31）,1955,ha,農水省（既存ファイル 2026-11-11、未確認）
+2025,日本 米国向け 同等性を使った有機茶,2784,t,農水省（既存ファイル 2026-11-21、未確認）
+2024,日本の有機茶面積 ÷ 世界の有機茶面積（概算）,0.65,%,当方の計算 1805÷276337（年・定義をそろえていない参考値）
+2024,世界 茶の生産量,7050000,t,International Tea Committee（報道経由、未確認）
+2024,中国 茶の生産量,3740000,t,インド Tea Board 世界表 https://teaboard.gov.in/pdf/Global_Tea_Website_pdf2451.pdf（未確認）
+2024,ケニア 茶の生産量,598480,t,インド Tea Board 世界表（未確認）
+2014,ケニア 有機茶のプレミアム（下限の例）,10,%,CBI 調査 2014（未確認）
+2026,抹茶 平均輸出単価 日本,40.5,USD/kg,Tridge 2026-04（品目混在の平均、未確認）
+2026,抹茶 平均輸出単価 中国,12.9,USD/kg,Tridge 2026-04（品目混在の平均、未確認）
