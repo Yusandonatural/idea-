@@ -1,0 +1,24 @@
+害虫・対象,手段,種類,数値,年,出典,URL,確認
+カンザワハダニ,乗用型送風式捕虫機,物理的,時速1.7km片道で成虫約80%除去・2〜3日で元の密度,年不明,農研機構 九州沖縄 成果情報,https://www.naro.go.jp/laboratory/karc/prefectural_results/tyagyo/042875.html,未確認（検索抜粋）
+チャノミドリヒメヨコバイ,乗用型送風式捕虫機,物理的,5日おきの往復処理で被害低減・アザミウマには効果なし,年不明,農研機構 九州沖縄 成果情報,https://www.naro.go.jp/laboratory/karc/prefectural_results/tyagyo/042875.html,未確認（検索抜粋）
+チャノミドリヒメヨコバイ,送風式捕虫機の使用目安,物理的,たたき落とし15頭程度まで除去率60%以上,2009ごろ,農研機構 関東 成果情報,https://www.naro.affrc.go.jp/org/narc/seika/kanto21/07/21_07_04.html,未確認（資料内で基準値が食い違う）
+カンザワハダニ,サイクロン式装置,物理的,防除率 平均66%（ヨコバイはほぼ効果なし）,年不明,宮崎県 茶業支場,https://www.pref.miyazaki.lg.jp/documents/69144/69144_20220510111308-1.pdf,未確認（検索抜粋）
+カンザワハダニ,ケナガカブリダニ（土着天敵）,天敵,殺ダニ剤散布数50%減でも低密度・寄生葉率40%で放飼は効果劣る,年不明,AgriKnowledge,https://agriknowledge.affrc.go.jp/RN/3010000645,未確認（検索抜粋）
+クワシロカイガラムシ,寄生蜂（チビトビコバチ等）,天敵,寄生率 高い場合70%超,2008,長崎県 成果情報 S-20-17,https://www.pref.nagasaki.jp/e-nourin/nougi/theme/result/H20seika-jouhou/shidou/S-20-17.pdf,未確認（検索抜粋）
+クワシロカイガラムシ,寄生蜂,天敵,秋に雌成虫の約半数が寄生,年不明,高知県農業技術センターニュース37号,https://nogyo.tosa.pref.kochi.lg.jp/download/?fid=58771&id=7908&t=LD,未確認（検索抜粋）
+クワシロカイガラムシ,天敵に影響の大きい剤の制限,天敵保護,9剤が48時間後補正死亡率50%超・スピノエースは次世代に影響なし,2005ごろ,福岡県 成果,https://www.farc.pref.fukuoka.jp/farc/seika/h17a/05-01.pdf,未確認（検索抜粋）
+チャトゲコナジラミ,シルベストリコバチ,天敵,寄生率0〜92.3%・平均29.1%（121か所）,2015,茶業研究報告119号,https://www.jstage.jst.go.jp/article/cha/2015/119/2015_119_1/_article/-char/ja/,未確認（検索抜粋）
+チャトゲコナジラミ,シルベストリコバチ,天敵,侵入から2〜3年で寄生率25%,2017,熊本県 成果No.777,https://www.pref.kumamoto.jp/uploaded/attachment/5114.pdf,未確認（検索抜粋）
+チャトゲコナジラミ,新IPM体系 vs 慣行IPM体系,天敵保護,寄生率66.4% vs 35.8%（2016年8月）,2016,高知県,https://nogyo.tosa.pref.kochi.lg.jp/download/?fid=58841&id=7909&t=LD,未確認（検索抜粋）
+ハマキガ類,顆粒病ウイルス（ハマキ天敵）,生物農薬,第1・3世代に各1回で低密度／毎年2回必要とする報告も・約7日で失活,2003〜2004,アリスタ 農薬ガイド,https://arystalifescience.jp/guide/t_105b.php,未確認（メーカー資料・検索抜粋）
+ハマキガ類,ハマキ天敵の散布時期,生物農薬,第1世代は発蛾最盛期の16〜22日後・1000〜2000倍,2024,鹿児島県経済連 防除情報,https://www.karen-ja.or.jp/karen/wp-content/uploads/2026/05/20240328cha.pdf,未確認（検索抜粋）
+ハマキガ類,交信かく乱,フェロモン,50a以上の集団設置が必要,2025,佐賀県 茶の病害虫防除,https://www.pref.saga.lg.jp/kiji003101845/3_101845_up_bh2mjgz3.pdf,未確認（検索抜粋）
+ハマキガ類,交信かく乱,フェロモン,化学合成農薬 年3回以上→年1回の処理,年不明,農水省 日本茶の病害虫防除マニュアル,https://www.maff.go.jp/j/syouan/syokubo/boujyo/attach/pdf/export_manual-6.pdf,未確認（既出）
+チャノミドリヒメヨコバイ,蒸気処理,物理的,50℃6秒で幼虫約80%殺虫（室内）,2022〜2024年度,農研機構 SA1-203E2,https://www.naro.go.jp/brain/smart-nogyo/results/files/SA1-203E2.pdf,未確認（予備的結果）
+チャノミドリヒメヨコバイ,散水＋送風,物理的,3〜4日間隔4回で無処理より密度・被害芽率が低い,年不明,愛知県,https://www.pref.aichi.jp/uploaded/attachment/416342.pdf,未確認（検索抜粋）
+有機茶全体,スマート有機体系（5県6地点）,体系,やぶきたは収益増なし・抵抗性品種で収益増,2022〜2024年度,農研機構 SA1-112E2,https://www.naro.go.jp/laboratory/brain/smart-nogyo/results/files/SA1-112E2.pdf,未確認（既出）
+有機茶全体,有機転換,体系,収量2〜4割減,2012ごろ,日本土壌協会,https://www.japan-soil.net/report/h24tebiki_04.pdf,未確認（検索抜粋）
+有機茶全体,有機JAS茶畑面積,統計,926ha,2023年度,農水省 有機農業をめぐる事情,https://www.maff.go.jp/j/seisan/kankyo/yuuki/attach/pdf/index-162.pdf,未確認（検索抜粋）
+有機茶全体,鹿児島の有機茶園,統計,約800ha（栽培面積の約1割）,令和5年度,鹿児島県経済連,https://www.karen-ja.or.jp/farmer/pdf/20230124-1cha.pdf,未確認（検索抜粋）
+政策,みどり戦略KPI,制度,化学農薬リスク換算2030年10%・2050年50%減・有機2050年25%,2022,首相官邸 KPI資料,https://www.kantei.go.jp/jp/singi/nousui/dai33/siryou6.pdf,未確認（検索抜粋）
+政策,改正植物防疫法（総合防除）,制度,2023-04-01施行,2023,農水省,https://www.maff.go.jp/j/syouan/shokukaisei.html,未確認（検索抜粋）
