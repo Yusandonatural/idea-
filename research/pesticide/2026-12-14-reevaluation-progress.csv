@@ -1,0 +1,35 @@
+項目,数値,単位,データの年,地域,区分,出典,URL,確認
+再評価の周期,15,年ごと（概ね）,2018-12-01施行の改正法,日本,制度,農林水産省 再評価ページ,https://www.maff.go.jp/j/nouyaku/saihyoka/,未確認（検索抜粋のみ）
+既登録農薬の再評価 開始年度,2021,年度（国内使用量が多いもの等から優先）,2021〜,日本,制度,農林水産省 再評価ページ,https://www.maff.go.jp/j/nouyaku/saihyoka/,未確認（検索抜粋のみ）
+2021年度の再評価対象,11,成分（グリホサート4塩を1と数える）,2021年度,日本,進捗,農水省 再評価対象農薬と提出期限,https://www.maff.go.jp/j/nouyaku/saihyoka/taisyounouyaku.html,未確認（検索抜粋・当方の数え）
+2022年度の再評価対象,13,成分,2022年度,日本,進捗,農水省 再評価対象農薬と提出期限,https://www.maff.go.jp/j/nouyaku/saihyoka/taisyounouyaku.html,未確認（検索抜粋・当方の数え）
+2023年度の再評価対象,14,成分（表が切れており以上の可能性）,2023年度,日本,進捗,農水省 再評価対象農薬と提出期限,https://www.maff.go.jp/j/nouyaku/saihyoka/taisyounouyaku.html,未確認（検索抜粋・当方の数え）
+資料受付済み,35,成分,2023年11月時点,日本,進捗,環境省資料,https://www.env.go.jp/content/900511060.pdf,未確認（検索抜粋のみ）
+諮問済み,20,成分,2023年11月時点,日本,進捗,環境省資料,https://www.env.go.jp/content/900511060.pdf,未確認（検索抜粋のみ）
+再評価終了,0,成分,2023年11月時点,日本,進捗,環境省資料,https://www.env.go.jp/content/900511060.pdf,未確認（検索抜粋のみ）
+諮問済み,42,成分（うち3成分が残留基準の手続きへ）,第46回農薬分科会（2025年とみられる・日付未確認）,日本,進捗,農水省 46-17.pdf,https://www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/46-17.pdf,未確認（検索抜粋のみ）
+食品安全委員会 再評価の食品健康影響評価 終了,7,件,2024年9月末,日本,進捗,食品安全委員会の資料,https://www.fsc.go.jp/visual/kikanshi/2025_No62/page02.data/vol62_p02.pdf,未確認（検索抜粋のみ・出典PDFの特定に不確かさ）
+食品安全委員会 再評価中,15,成分,2025年8月末,日本,進捗,食品安全委員会 季刊誌 vol.62,https://www.fsc.go.jp/visual/kikanshi/2025_No62/page02.data/vol62_p02.pdf,未確認（検索抜粋のみ）
+再評価終了（登録票交付）チフルザミド,2025-08-28,日付,2025,日本,進捗,農水省 再評価が終了した農薬について,https://www.maff.go.jp/j/nouyaku/saihyoka/hyoukakekka.html,未確認（検索抜粋のみ）
+再評価終了（登録票交付）エスプロカルブ,2025-12-24,日付,2025,日本,進捗,農水省 再評価が終了した農薬について,https://www.maff.go.jp/j/nouyaku/saihyoka/hyoukakekka.html,未確認（検索抜粋のみ）
+再評価終了（登録票交付）イソチアニル,2026-04-08,日付,2026,日本,進捗,農水省 再評価が終了した農薬について,https://www.maff.go.jp/j/nouyaku/saihyoka/hyoukakekka.html,未確認（検索抜粋のみ）
+再評価終了 成分数（植物防疫誌）,2,成分,2025年12月初旬時点,日本,進捗,植物防疫 2026年1月号,https://jppa.or.jp/onlinestore/shuppan/images-txt/2026/2026_0102.pdf,未確認（検索抜粋のみ）
+クロチアニジン ADI（再評価・再審議後）,0.097,mg/kg体重/日（据え置き）,2026,日本,毒性評価,食品安全委員会 意見募集結果,https://www.fsc.go.jp/iken-bosyu/iken-kekka/kekka_26.data/kekka_no_clothianidin_260702.pdf,未確認（検索抜粋のみ）
+ジノテフラン ADI（再評価案）,0.22,mg/kg体重/日（従来と同じ）,意見募集 2026-04-08〜05-07,日本,毒性評価,食品安全委員会 意見募集結果,https://www.fsc.go.jp/iken-bosyu/iken-kekka/kekka.data/kekka_no_dinotefuran_260408.pdf,未確認（検索抜粋のみ）
+ジノテフラン 水域の生活環境動植物 基準値案,12,μg/L,2026-12-11（第103回）,日本,基準（生態）,環境省 中環審 農薬小委 資料,https://www.env.go.jp/council/content/49wat-doj05/261211mat04.pdf,未確認（検索抜粋・表の読み取りに注意）
+ジノテフラン 水質汚濁 基準値案,0.58,mg/L,2026-12-11（第103回）,日本,基準（水質）,環境省 中環審 農薬小委 資料,https://www.env.go.jp/council/content/49wat-doj05/261211mat05.pdf,未確認（検索抜粋のみ）
+S-メトラクロール 水域の生活環境動植物 基準値案,15,μg/L,2026-12-11（第103回）,日本,基準（生態）,環境省 中環審 農薬小委 資料,https://www.env.go.jp/council/49wat-doj/page_000012_00007.html,未確認（検索抜粋のみ）
+ブロマシル 水域の生活環境動植物 基準値案,6.7,μg/L（野生ハナバチ類は1巡目で設定せず）,2026-12-11（第103回）,日本,基準（生態）,環境省 中環審 農薬小委 資料,https://www.env.go.jp/council/49wat-doj/page_000012_00007.html,未確認（検索抜粋のみ）
+エチプロール 水質汚濁 基準値案,0.01,mg/L,2026-12-11（第103回）,日本,基準（水質）,環境省 中環審 農薬小委 資料,https://www.env.go.jp/council/content/49wat-doj05/261211mat05.pdf,未確認（検索抜粋のみ）
+シアナジン 水質汚濁 基準値案,0.0014,mg/L,2026-12-11（第103回）,日本,基準（水質）,環境省 中環審 農薬小委 資料,https://www.env.go.jp/council/content/49wat-doj05/261211mat05.pdf,未確認（検索抜粋のみ）
+長期ばく露評価の平均期間（魚類）,40,日,2026-12-11（算定方法案）,日本,制度,環境省 中環審 農薬小委 資料09,https://www.env.go.jp/council/content/49wat-doj05/261211mat09.pdf,未確認（検索抜粋のみ）
+長期ばく露評価の平均期間（ミジンコ類）,21,日,2026-12-11（算定方法案）,日本,制度,環境省 中環審 農薬小委 資料09,https://www.env.go.jp/council/content/49wat-doj05/261211mat09.pdf,未確認（検索抜粋のみ）
+フルベンジアミド 再評価資料の提出期限,2025-06-30,日付（2025年度対象）,2025,日本,進捗,農水省 一覧・第52回分科会資料,https://www.maff.go.jp/j/council/sizai/nouyaku/attach/pdf/52-12.pdf,未確認（検索抜粋のみ）
+ビフェナゼート 再評価資料の提出期限,2025-12-26,日付（2025年度対象）,2025,日本,進捗,農水省 再評価計画,https://www.maff.go.jp/j/nouyaku/saihyoka/attach/pdf/plan-36.pdf,未確認（検索抜粋・表が崩れている）
+テブフェノジド 再評価資料の提出期限,2026-06-30,日付（2026年度対象）,2026,日本,進捗,農水省 再評価計画,https://www.maff.go.jp/j/nouyaku/saihyoka/attach/pdf/plan-37.pdf,未確認（検索抜粋・表が崩れている）
+キレダーACN水和剤 再評価に伴う作物名削除,2026-10-07,日付（予定）,2026,日本,登録変更,栃木県 通知,https://www.pref.tochigi.lg.jp/g59/400_nouyaku/documents/20261009145214.pdf,未確認（検索抜粋のみ）
+米EPA 再評価の期限（2007年10月以前登録分）,2026-10-01,日付,現行法,米国,制度,EPA 告知,https://www.epa.gov/node/281886,未確認（検索抜粋のみ）
+米EPA 期限対象の件数,726,件（Bergeson & Campbellは734件＋65成分）,2025〜2026,米国,進捗,EPA／法律事務所の記事,https://www.lawbc.com/bcs-2026-forecast-for-u-s-federal-and-international-chemical-regulatory-policy-shares-predictions-for-fifra-in-the-new-year/,未確認（資料で数が違う）
+米 下院 農業法案 採決,376対43,票,2026-12-11,米国,ニュース,Roll Call／Farm Progress,https://www.farmprogress.com/farm-policy/u-s-house-passes-farm-bill-by-376-43-margin,未確認（検索抜粋のみ）
+米 農業法案の再評価期限 延長案,2031-10-01,日付（第10204条）,2026-12,米国,制度,Yahoo News ほか,https://www.yahoo.com/news/politics/articles/farm-bill-gives-epa-5-171125500.html,未確認（最終文に残ったかは未確認）
+EU 承認期間の延長（1回の規則）,26,成分（3〜42か月）,2026-10-23,EU,進捗,規則(EU)2026/2348,https://eur-lex.europa.eu/eli/reg_impl/2026/2348/oj/eng,未確認（検索抜粋のみ）
