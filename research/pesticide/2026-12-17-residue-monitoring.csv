@@ -1,0 +1,40 @@
+項目,数値,単位,年,出典URL,確認
+一日摂取量調査 対象農薬等数,47,農薬等,令和6年度(2024),https://www.caa.go.jp/policies/council/fssc/pesticide/meeting_materials/review_meeting_010/assets/fssc_cms207_251127_19.pdf,未確認
+一日摂取量調査 定量値が得られた農薬等,19,農薬等,令和6年度(2024),https://www.caa.go.jp/policies/council/fssc/pesticide/meeting_materials/review_meeting_010/assets/fssc_cms207_251127_19.pdf,未確認
+一日摂取量調査 対ADI比 範囲,0.003-0.477,%,令和6年度(2024),https://www.caa.go.jp/policies/council/fssc/pesticide/meeting_materials/review_meeting_010/assets/fssc_cms207_251127_19.pdf,未確認
+一日摂取量調査 対ADI比 範囲(最大イミシアホス),0.000-2.954,%,令和4年度(2022),https://www.caa.go.jp/policies/policy/standards_evaluation/pesticide_residues/assets/001166921.pdf,未確認
+一日摂取量調査 対ADI比 範囲,0.001-0.356,%,令和3年度(2021),https://www.mhlw.go.jp/content/11120000/001006479.pdf,未確認
+一日摂取量調査 対象農薬等数,63,農薬等,令和7年度(2025),https://www.caa.go.jp/policies/council/fssc/pesticide/meeting_materials/review_meeting_016/assets/fssc_cms207_261029_16.pdf,未確認
+農水省 国産農産物調査 検体数,475,検体,令和5年度(2023),https://www.maff.go.jp/j/press/syouan/nouyaku/250228_1.html,未確認
+農水省 国産農産物調査 農薬と作物の組合せ,2594,のべ組合せ,令和5年度(2023),https://www.maff.go.jp/j/press/syouan/nouyaku/250228_1.html,未確認
+農水省 国産農産物調査 総使用回数,5442,回,令和5年度(2023),https://www.maff.go.jp/j/press/syouan/nouyaku/250228_1.html,未確認
+農水省 国産農産物調査 残留基準超過検体,0,検体,令和5年度(2023),https://www.maff.go.jp/j/press/syouan/nouyaku/250228_1.html,未確認
+農水省 国産農産物調査 検体数,237,検体,令和6年度(2024),https://www.maff.go.jp/j/press/syouan/nouyaku/260212.html,未確認
+農水省 国産農産物調査 農薬と作物の組合せ,1331,のべ組合せ,令和6年度(2024),https://www.maff.go.jp/j/press/syouan/nouyaku/260212.html,未確認
+農水省 国産農産物調査 総使用回数,2872,回,令和6年度(2024),https://www.maff.go.jp/j/press/syouan/nouyaku/260212.html,未確認
+農水省 国産農産物調査 残留基準超過検体,0,検体,令和6年度(2024),https://www.maff.go.jp/j/press/syouan/nouyaku/260212.html,未確認
+農水省 国産農産物調査 検体数,469,検体,令和4年度(2022),https://www.maff.go.jp/j/press/syouan/nouyaku/240126.html,未確認
+農水省 国産農産物調査 農薬と作物の組合せ,2395,のべ組合せ,令和4年度(2022),https://www.maff.go.jp/j/press/syouan/nouyaku/240126.html,未確認
+全国集計 国産品 検査数,約180000,件,平成28年度(2016),https://www.mhlw.go.jp/content/11120000/000580444.pdf,未確認
+全国集計 国産品 基準値超過割合,0.016,%,平成28年度(2016),https://www.mhlw.go.jp/content/11120000/000580444.pdf,未確認
+全国集計 最新年度の検出率・超過率,未確認,%,令和6年度(2024),https://www.mhlw.go.jp/stf/newpage_72061.html,未確認
+東京都 国内産等 検出検体,120,検体(28品目・27種),令和6年度(2024),https://www.hokeniryo1.metro.tokyo.lg.jp/shokuhin/z_nouyaku/kekka/files/kokusan06.pdf,未確認
+東京都 国内産等 違反検体,0,検体,令和6年度(2024),https://www.hokeniryo1.metro.tokyo.lg.jp/shokuhin/z_nouyaku/kekka/files/kokusan06.pdf,未確認
+東京都 輸入農産物 検査検体,484,検体,令和6年度(2024),https://www.hokeniryo1.metro.tokyo.lg.jp/shokuhin/z_nouyaku/kekka/files/yunyu_nousan06.pdf,未確認
+東京都 輸入農産物 検出検体,310,検体(41種),令和6年度(2024),https://www.hokeniryo1.metro.tokyo.lg.jp/shokuhin/z_nouyaku/kekka/files/yunyu_nousan06.pdf,未確認
+東京都 輸入農産物 基準超過検体,8,検体,令和6年度(2024),https://www.hokeniryo1.metro.tokyo.lg.jp/shokuhin/z_nouyaku/kekka/files/yunyu_nousan06.pdf,未確認
+鹿児島県産茶 ジノテフラン検出値(基準25),0.05,ppm,2026掲載,https://www.pref.kagoshima.jp/ad08/kurashi-kankyo/kankyo/kankyohoken/chousakenkyu/documents/1914_20260513093334-1.pdf,未確認
+鹿児島県産茶 チアクロプリド検出値(基準25),0.01,ppm,2026掲載,https://www.pref.kagoshima.jp/ad08/kurashi-kankyo/kankyo/kankyohoken/chousakenkyu/documents/1914_20260513093334-1.pdf,未確認
+鹿児島県産茶 チアメトキサム検出値(基準20),0.06,ppm,2026掲載,https://www.pref.kagoshima.jp/ad08/kurashi-kankyo/kankyo/kankyohoken/chousakenkyu/documents/1914_20260513093334-1.pdf,未確認
+京都府産茶 検体数/検出検体数,6/2,検体,2025-07実施,https://www.pref.kyoto.jp/shoku-anshin/seikatsu/zannou/r0707zannou.html,未確認
+輸出用茶検査 クロルフェナピル検出件数(100点中),38,件,令和元年度(2019),https://www.nihon-cha.or.jp/export/archive/pdf/r01nouyaku-report.pdf,未確認
+市販茶葉研究 検体数(有機/慣行),103(42/61),検体,2021,https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/83757,未確認
+市販茶葉研究 2成分以上ネオニコ同時検出割合,94.2,%,2021,https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/83757,未確認
+市販茶葉研究 ジノテフラン検出率,74.76,%,2021,https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/83757,未確認
+ペットボトル緑茶 ネオニコ推定摂取量の対ADI比,<2.1,%,2019,https://www.jstage.jst.go.jp/article/jjfcs/26/1/26_17/_article,未確認
+台湾 日本産抹茶粉 不合格 検出値(特安勃=tetraniliprole推定),0.11,ppm(定量限界0.05),2026-03-17公表,https://www.taiwannews.com.tw/zh/news/6307488,未確認
+台湾 消基会 抹茶粉・緑茶粉 検出/検体,12/19,件(全件基準内),2026公表,https://money.udn.com/money/story/7307/9342156,未確認
+RASFF 日本産粉末緑茶 チアメトキサム,0.17,mg/kg,2026-07-03,https://rasff.fruit-risk.com/week/2026-W27.html,未確認
+RASFF 日本産茶 ジノテフラン(基準0.01),0.19,mg/kg,2026-09-30,https://rasff.fruit-risk.com/week/2026-W40.html,未確認
+RASFF 日本茶関連通報(検索で見えた範囲),5,件以上,2026,https://rasff.fruit-risk.com/week/2026-W09.html,未確認
+RASFF 茶全体 農薬残留通報,267,通報(518検出),2016-2025,https://sciforum.net/paper/35728,未確認
