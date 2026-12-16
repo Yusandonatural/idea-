@@ -1,0 +1,34 @@
+name = "shukka"
+main = "src/index.js"
+compatibility_date = "2026-09-01"
+# Cloudflare の管理画面で足した変数を、デプロイで消さない
+keep_vars = true
+
+# 画面（public/）は build で Worker に埋め込んで配る（src/static.gen.js）
+[build]
+command = "node scripts/build-static.mjs"
+
+[vars]
+# Shopify のストア（xxxx.myshopify.com）。Cloudflare の管理画面か、ここに書く
+SHOPIFY_SHOP = ""
+SHOPIFY_API_VERSION = "2026-10"
+
+# 送り状のご依頼主（出荷元）
+SENDER_NAME = "株式会社　悠三堂"
+SENDER_ZIP = "576-0034"
+SENDER_ADDRESS1 = "大阪府交野市天野が原町"
+SENDER_ADDRESS2 = "２丁目４７番１５号"
+SENDER_PHONE = "080-1409-4139"
+# 佐川 e飛伝に登録してあるご依頼主の電話
+SAGAWA_SENDER_PHONE = "000-0000-0000"
+SAGAWA_SEAL1 = "010"
+# ヤマト B2クラウドの請求先（お客様コード）。空ならB2クラウド側の初期設定が使われる
+B2_BILLING_CODE = ""
+B2_BILLING_BRANCH = ""
+B2_FARE_NO = "01"
+
+# 秘密情報は `wrangler secret put` で入れる：
+#   ADMIN_PASSWORD        画面に入る合言葉
+#   APP_SECRET            ログインの署名に使う（長いランダム文字列）
+#   SHOPIFY_ACCESS_TOKEN  Admin API のトークン（shpat_…）
+#   または SHOPIFY_CLIENT_ID と SHOPIFY_CLIENT_SECRET（Dev Dashboard で作ったアプリ）
