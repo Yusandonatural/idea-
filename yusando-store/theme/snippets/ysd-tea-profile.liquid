@@ -76,11 +76,47 @@
       {%- if t.cultivation != blank -%}<div><dt>{% if ja %}栽培{% else %}Farming{% endif %}</dt><dd>{{ t.cultivation }}</dd></div>{%- endif -%}
       {%- if t.cultivar != blank -%}<div><dt>{% if ja %}品種{% else %}Cultivar{% endif %}</dt><dd>{{ t.cultivar }}</dd></div>{%- endif -%}
       {%- if t.harvest != blank -%}<div><dt>{% if ja %}摘採{% else %}Harvest{% endif %}</dt><dd>{{ t.harvest }}</dd></div>{%- endif -%}
-      {%- if t.process != blank -%}<div><dt>{% if ja %}製法{% else %}Process{% endif %}</dt><dd>{{ t.process }}</dd></div>{%- endif -%}
+      {%- if t.process != blank -%}{%- unless t.process.value contains '→' -%}<div><dt>{% if ja %}製法{% else %}Process{% endif %}</dt><dd>{{ t.process }}</dd></div>{%- endunless -%}{%- endif -%}
       {%- if t.scene != blank -%}<div><dt>{% if ja %}おすすめ{% else %}When{% endif %}</dt><dd>{{ t.scene }}</dd></div>{%- endif -%}
       {%- if t.pairing != blank -%}<div><dt>{% if ja %}合う食べもの{% else %}Pairs with{% endif %}</dt><dd>{{ t.pairing }}</dd></div>{%- endif -%}
     </dl>
   </div>
+  {%- if t.process != blank and t.process.value contains '→' -%}
+  {%- assign psteps = t.process.value | split: '→' -%}
+  <div class="ysd-tp__proc">
+    <p class="ysd-tp__bh">{% if ja %}できるまで{% else %}From leaf to cup{% endif %}</p>
+    <ol class="ysd-tp__flow">
+      {%- for s in psteps -%}
+        {%- liquid
+          assign st = s | strip
+          assign k = st | downcase
+          assign ic = 'dot'
+          if k contains '収穫' or k contains '摘' or k contains 'harvest' or k contains 'récolte' or k contains 'ernte' or k contains '採收'
+            assign ic = 'leaf'
+          elsif k contains '蒸' or k contains 'steam' or k contains 'étuv' or k contains 'dämpf'
+            assign ic = 'steam'
+          elsif k contains '揉' or k contains 'roll' or k contains 'roul'
+            assign ic = 'roll'
+          elsif k contains '乾燥' or k contains 'dry' or k contains 'séch' or k contains 'trock'
+            assign ic = 'dry'
+          elsif k contains 'ほうじ' or k contains '焙' or k contains 'roast' or k contains 'torréf' or k contains 'röst' or k contains '釜' or k contains '炒' or k contains 'pan'
+            assign ic = 'fire'
+          endif
+        -%}
+        <li><span class="ysd-tp__ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          {%- case ic -%}
+            {%- when 'leaf' -%}<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/>
+            {%- when 'steam' -%}<path d="M8 3c-1.5 1.5 1.5 3 0 5M12 3c-1.5 1.5 1.5 3 0 5M16 3c-1.5 1.5 1.5 3 0 5"/><path d="M4 12h16l-2 8H6z"/>
+            {%- when 'roll' -%}<path d="M12 4a8 8 0 1 1-8 8"/><path d="M12 8a4 4 0 1 1-4 4"/><path d="M4 7v5h5"/>
+            {%- when 'dry' -%}<path d="M3 8c3-2 6 2 9 0s6 2 9 0M3 13c3-2 6 2 9 0s6 2 9 0M3 18c3-2 6 2 9 0s6 2 9 0"/>
+            {%- when 'fire' -%}<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4.5 2.5-7 1.5 1 2.5 3 2.5 5"/>
+            {%- else -%}<circle cx="12" cy="12" r="5"/>
+          {%- endcase -%}
+        </svg></span><span class="ysd-tp__st"><small>{{ forloop.index }}</small>{{ st }}</span></li>
+      {%- endfor -%}
+    </ol>
+  </div>
+  {%- endif -%}
   {%- if t.brew != blank -%}
   {%- assign steps = t.brew.value | split: '｜' -%}
   <div class="ysd-tp__brew">
@@ -115,6 +151,13 @@
 .ysd-tp__more{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;font-size:13px}
 .ysd-tp__more a{color:#4f5f3a;text-underline-offset:3px}
 .ysd-tp__chip{display:inline-block;padding:2px 12px;border-radius:999px;background:#f2ede1;border:1px solid #e3dccb;color:#2b2a26}
+.ysd-tp__proc{margin-top:22px}
+.ysd-tp__flow{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:14px 0}
+.ysd-tp__flow li{flex:1 1 0;min-width:56px;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;padding:0 4px}
+.ysd-tp__flow li+li::before{content:"";position:absolute;top:24px;left:-50%;width:100%;border-top:1px dashed #cfc6b0;z-index:0}
+.ysd-tp__ic{position:relative;z-index:1;width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid #e3dccb;color:#4f5f3a;display:flex;align-items:center;justify-content:center}
+.ysd-tp__st{margin-top:8px;font-size:13px;line-height:1.4}
+.ysd-tp__st small{display:block;font-size:10px;letter-spacing:.15em;color:#b89a5a}
 @media (min-width:750px){.ysd-tp{padding:34px 32px 28px}}
 </style>
 {%- endif -%}
