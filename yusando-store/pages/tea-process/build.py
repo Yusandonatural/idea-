@@ -39,10 +39,11 @@ GROUPS = [
    ("白茶", "White tea", "4〜5月", "Apr–May", "harvest wither dry"),
  ]),
  ("悠三堂の番茶", "Yusando's bancha", [
+   ("はるばんちゃ（大五郎番茶）", "Haru bancha (Daigoro bancha)", "3月", "Mar", "harvest dry roast"),
    ("三年番茶", "Sannen bancha", "1〜2月", "Jan–Feb", "harvest crush dry roast"),
    ("はなばんちゃ", "Hana bancha", "10〜11月", "Oct–Nov", "flower dry"),
-   ("くろばんちゃ", "Kuro bancha", "7月", "Jul", "harvest boil roll barrel ferment dry"),
-   ("あかばんちゃ", "Aka bancha", "7月", "Jul", "harvest roll oxid barrel ferment dry"),
+   ("くろばんちゃ", "Kuro bancha", "9月", "Sep", "harvest boil roll barrel ferment dry"),
+   ("あかばんちゃ", "Aka bancha", "9月", "Sep", "harvest roll oxid barrel ferment dry"),
    ("しろばんちゃ", "Shiro bancha", "6〜7月", "Jun–Jul", "harvest wither dry"),
  ]),
 ]
