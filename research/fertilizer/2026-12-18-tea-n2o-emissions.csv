@@ -1,0 +1,35 @@
+date,item,value,unit,source,check
+2006,日本の茶園 施肥由来N2O排出係数（平均）,2.82,% of applied N,https://www.mdpi.com/2077-0472/7/3/29/xml,未確認
+2006,日本の普通畑 施肥由来N2O排出係数（平均）,0.62,% of applied N,https://www.mdpi.com/2077-0472/7/3/29/xml,未確認
+2006,日本の茶園 年間N2O排出量（平均）,24.3,kg N/ha/yr,https://www.mdpi.com/2077-0472/7/3/29/xml,未確認
+2020,世界の茶園 年間N2O排出量（平均）,17.1,kg N/ha/yr,https://libmast.utm.my/Record/doaj.art-f155bd0206cb4e7f84aa7d26c4327c2f,未確認
+2020,世界の茶園N2O総量（下限）,57,Gg N/yr,https://libmast.utm.my/Record/doaj.art-f155bd0206cb4e7f84aa7d26c4327c2f,未確認
+2020,世界の茶園N2O総量（上限）,84,Gg N/yr,https://libmast.utm.my/Record/doaj.art-f155bd0206cb4e7f84aa7d26c4327c2f,未確認
+2020,茶園が農地直接N2Oに占める割合（下限）,1.5,%,https://libmast.utm.my/Record/doaj.art-f155bd0206cb4e7f84aa7d26c4327c2f,未確認
+2020,茶園が農地直接N2Oに占める割合（上限）,12.7,%,https://libmast.utm.my/Record/doaj.art-f155bd0206cb4e7f84aa7d26c4327c2f,未確認
+2020,茶園が農地面積に占める割合,0.3,%,https://libmast.utm.my/Record/doaj.art-f155bd0206cb4e7f84aa7d26c4327c2f,未確認
+2023,茶園 施肥由来排出係数（総説）,2.2,%,https://www.pubmed.gov/37087665/,未確認
+2020,中国の茶園 直接排出係数（メタ解析）,1.92,%,https://doi.org/10.11654/jaes.2020-0137,未確認
+2019,IPCC2019 EF1 湿潤気候・化学肥料,1.6,%,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9293294/,未確認
+2006,IPCC2006 既定EF1,1.0,%,https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9293294/,未確認
+2014,静岡茶園 石灰窒素区のN2O削減率,51,%,https://informahealthcare.com/doi/abs/10.1080/00380768.2014.890015,未確認
+2014,静岡茶園 石灰窒素区の積算N2O,3.5,kg N/ha,https://informahealthcare.com/doi/abs/10.1080/00380768.2014.890015,未確認
+2014,静岡の煎茶 旧推奨窒素施用量,540,kg N/ha/yr,https://informahealthcare.com/doi/abs/10.1080/00380768.2014.890015,未確認
+2016,点滴かん水同時施肥（液肥）のN2O削減傾向（2年平均）,25,%,https://www.jataff.or.jp/project/inasaku/pdf/28_4_03-2.pdf,未確認
+2010,硝化抑制剤のN2O削減率（メタ解析平均）,38,%,https://core.ac.uk/download/186465773.pdf,未確認
+2010,被覆肥料のN2O削減率（メタ解析平均）,35,%,https://core.ac.uk/download/186465773.pdf,未確認
+不明,うね間残さ堆積時のN2Oフラックス倍率（下限）,4,倍,https://www.pref.shiga.lg.jp/file/attachment/2019017.pdf,未確認
+不明,うね間残さ堆積時のN2Oフラックス倍率（上限）,19,倍,https://www.pref.shiga.lg.jp/file/attachment/2019017.pdf,未確認
+2025,J-クレジットAG-003 石灰窒素代替割合（埼玉試験）,25,% of applied N,https://www.pref.saitama.lg.jp/documents/229480/03r7youshi-oki.pdf,未確認
+2024,日本のN2O総排出量（年度）,1480,万t-CO2eq,https://www.env.go.jp/content/000394132.pdf,未確認
+2024,日本のN2O 前年度比,-2.7,%,https://www.env.go.jp/content/000394132.pdf,未確認
+2024,日本のN2O 2013年度比,-24.6,%,https://www.env.go.jp/content/000394132.pdf,未確認
+2024,日本の温室効果ガス総排出量（年度）,104600,万t-CO2eq,https://www.env.go.jp/content/000394132.pdf,未確認
+2024,N2Oのうち農用地の土壌の割合,26.6,%,https://www.env.go.jp/content/000393251.pdf,未確認
+2024,農林水産分野の排出量,4638,万t-CO2eq,https://www.maff.go.jp/j/kanbo/kankyo/seisaku/midori/attach/pdf/index-384.pdf,未確認
+2024,農林水産分野のうちN2O,719,万t-CO2eq,https://www.maff.go.jp/j/kanbo/kankyo/seisaku/midori/attach/pdf/index-384.pdf,未確認
+2026,NBPT+DMPP+バイオ炭 茶園収量増（中国湖南）,6.7,%,https://english.isa.cas.cn/rh/rp/202606/t20260629_1175004.html,未確認
+2026,NBPT+DMPP+バイオ炭 窒素吸収増（中国湖南）,14.4,%,https://english.isa.cas.cn/rh/rp/202606/t20260629_1175004.html,未確認
+2025,中国茶園の過剰施肥の目安,450,kg N/ha/yr,https://www.eurekalert.org/news-releases/1106644,未確認
+不明,愛知てん茶 推奨窒素施用量,60,kg N/10a/yr,https://www.pref.aichi.jp/uploaded/attachment/50294.pdf,未確認
+不明,京都 点滴施肥での年間窒素削減（品質維持）,40,%,https://www.pref.kyoto.jp/chaken/documents/1325640649363.pdf,未確認
