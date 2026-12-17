@@ -129,14 +129,39 @@ body{margin:0}
 .cover .row span{width:84px;height:84px;border-radius:50%;border:1.5px solid rgba(184,154,90,.6);display:flex;align-items:center;justify-content:center;color:#b89a5a}
 .cover .row svg{width:42px;height:42px}
 .cover .sg{position:absolute;bottom:56px;left:0;right:0;color:#b89a5a;letter-spacing:.3em;font-size:18px}
+.cover .logo{width:120px;height:auto;margin:0 0 36px}
+.ig .foot .brand{display:flex;align-items:center;gap:14px}
+.ig .foot img{width:56px;height:auto}
+/* per-slide backgrounds */
+.t-green{background:#4f5f3a;color:#faf7f0}
+.t-green .k,.t-green h2 small{color:#e0c98f}
+.t-green h2{border-color:rgba(250,247,240,.28)}
+.t-green .nm i{color:#d4dcbf}
+.t-green .se{background:rgba(250,247,240,.12);border-color:rgba(250,247,240,.35)}
+.t-green li+li::before{border-top-color:rgba(250,247,240,.45)}
+.t-green .ic{border-color:transparent}
+.t-green .le{color:#cdd3bd}
+.t-green .foot{color:#e0c98f}.t-green .foot .pg{color:#cdd3bd}
+.t-gold{background:#dccaa2}
+.t-gold .k,.t-gold h2 small{color:#7a5f2a}
+.t-gold h2{border-color:#b9a175}
+.t-gold .se{background:#efe5cf;border-color:#c4ad80}
+.t-gold li+li::before{border-top-color:#a48b5c}
+.t-gold .ic{border-color:#c4ad80}
+.t-gold .le{color:#6b5e45}
+.t-gold .foot{color:#7a5f2a}.t-gold .foot .pg{color:#6b5e45}
 """
+import base64
+def logo(c): return "data:image/png;base64," + base64.b64encode((here / "assets" / f"logo-{c}.png").read_bytes()).decode()
+THEMES = [("t-green", "white"), ("t-gold", "green"), ("", "green")]
 slides = []
-slides.append(f"""<div class="ig cover"><p class="k">FROM LEAF TO CUP</p><h1>悠三堂の<br>お茶ができるまで</h1><p class="en">How each Yusando tea is made</p><div class="bar"></div>
+slides.append(f"""<div class="ig cover"><img class="logo" src="{logo('gold')}" alt="悠三堂"><p class="k">FROM LEAF TO CUP</p><h1>悠三堂の<br>お茶ができるまで</h1><p class="en">How each Yusando tea is made</p><div class="bar"></div>
 <p class="lead">同じ茶の木の葉が、<br>季節と作り方で、13のお茶に。<small>One tea plant. Thirteen teas,<br>shaped by the season and the craft.</small></p>
 <div class="row">{''.join(f'<span>{svg(k)}</span>' for k in ['harvest','steam','roll','ferment','roast'])}</div><p class="sg">奈良・都祁 ｜ 悠三堂</p></div>""")
 n = len(GROUPS) + 1
 for i, (gja, gen, teas) in enumerate(GROUPS, 2):
-    slides.append(f'<div class="ig"><div class="top"><p class="k">FROM LEAF TO CUP</p><h2>{gja}<small>{gen}</small></h2></div><div class="body">{rows_html(teas)}</div><div class="foot"><span>悠三堂 YUSANDO</span><span class="pg">{i} / {n}</span></div></div>')
+    th, lc = THEMES[i - 2]
+    slides.append(f'<div class="ig {th}"><div class="top"><p class="k">FROM LEAF TO CUP</p><h2>{gja}<small>{gen}</small></h2></div><div class="body">{rows_html(teas)}</div><div class="foot"><span class="brand"><img src="{logo(lc)}" alt="">悠三堂 YUSANDO</span><span class="pg">{i} / {n}</span></div></div>')
 igdir = here / "insta"; igdir.mkdir(exist_ok=True)
 for i, s in enumerate(slides, 1):
     (igdir / f"slide{i}.html").write_text(f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&display=swap" rel="stylesheet"><style>{IGCSS}</style></head><body>{s}</body></html>', encoding="utf-8")

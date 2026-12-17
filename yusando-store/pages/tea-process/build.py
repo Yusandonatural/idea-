@@ -31,10 +31,10 @@ GROUPS = [
    ("煎茶", "Sencha", "5月", "May", "harvest steam roll dry"),
    ("ほうじ茶", "Hojicha", "6〜7月", "Jun–Jul", "harvest steam roll dry roast"),
    ("釜炒り茶", "Kamairicha", "5月", "May", "harvest pan roll dry"),
-   ("碾茶・抹茶", "Tencha & Matcha", "5月", "May", "harvest steam dry_nr mill"),
+   ("碾茶・抹茶", "Tencha & Matcha", "6月", "Jun", "harvest steam dry_nr mill"),
  ]),
  ("紅茶・烏龍茶・白茶", "Black, oolong & white tea", [
-   ("和紅茶", "Wakocha (black tea)", "6〜7月", "Jun–Jul", "harvest wither roll ferment dry"),
+   ("和紅茶", "Wakocha (black tea)", "5月", "May", "harvest wither roll ferment dry"),
    ("烏龍茶", "Oolong", "6月", "Jun", "harvest wither stir pan roll dry"),
    ("白茶", "White tea", "4〜5月", "Apr–May", "harvest wither dry"),
  ]),
