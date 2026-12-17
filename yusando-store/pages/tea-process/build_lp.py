@@ -129,9 +129,9 @@ body{margin:0}
 .cover .row span{width:84px;height:84px;border-radius:50%;border:1.5px solid rgba(184,154,90,.6);display:flex;align-items:center;justify-content:center;color:#b89a5a}
 .cover .row svg{width:42px;height:42px}
 .cover .sg{position:absolute;bottom:56px;left:0;right:0;color:#b89a5a;letter-spacing:.3em;font-size:18px}
-.cover .logo{width:320px;height:auto;margin:0 0 56px}
+.cover .logo{width:360px;height:auto;margin:0 0 48px}
 .ig .foot .brand{display:flex;align-items:center;gap:14px}
-.ig .foot img{height:28px;width:auto;display:block}
+.ig .foot img{height:58px;width:auto;display:block}
 /* per-slide backgrounds */
 .t-green{background:#4f5f3a;color:#faf7f0}
 .t-green .k,.t-green h2 small{color:#e0c98f}
