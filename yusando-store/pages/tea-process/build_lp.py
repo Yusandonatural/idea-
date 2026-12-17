@@ -129,9 +129,9 @@ body{margin:0}
 .cover .row span{width:84px;height:84px;border-radius:50%;border:1.5px solid rgba(184,154,90,.6);display:flex;align-items:center;justify-content:center;color:#b89a5a}
 .cover .row svg{width:42px;height:42px}
 .cover .sg{position:absolute;bottom:56px;left:0;right:0;color:#b89a5a;letter-spacing:.3em;font-size:18px}
-.cover .logo{width:120px;height:auto;margin:0 0 36px}
+.cover .logo{width:320px;height:auto;margin:0 0 56px}
 .ig .foot .brand{display:flex;align-items:center;gap:14px}
-.ig .foot img{width:56px;height:auto}
+.ig .foot img{height:28px;width:auto;display:block}
 /* per-slide backgrounds */
 .t-green{background:#4f5f3a;color:#faf7f0}
 .t-green .k,.t-green h2 small{color:#e0c98f}
@@ -152,7 +152,7 @@ body{margin:0}
 .t-gold .foot{color:#7a5f2a}.t-gold .foot .pg{color:#6b5e45}
 """
 import base64
-def logo(c): return "data:image/png;base64," + base64.b64encode((here / "assets" / f"logo-{c}.png").read_bytes()).decode()
+def logo(c): return "data:image/png;base64," + base64.b64encode((here / "assets" / f"wordmark-{c}.png").read_bytes()).decode()
 THEMES = [("t-green", "white"), ("t-gold", "green"), ("", "green")]
 slides = []
 slides.append(f"""<div class="ig cover"><img class="logo" src="{logo('gold')}" alt="悠三堂"><p class="k">FROM LEAF TO CUP</p><h1>悠三堂の<br>お茶ができるまで</h1><p class="en">How each Yusando tea is made</p><div class="bar"></div>
@@ -161,7 +161,7 @@ slides.append(f"""<div class="ig cover"><img class="logo" src="{logo('gold')}" a
 n = len(GROUPS) + 1
 for i, (gja, gen, teas) in enumerate(GROUPS, 2):
     th, lc = THEMES[i - 2]
-    slides.append(f'<div class="ig {th}"><div class="top"><p class="k">FROM LEAF TO CUP</p><h2>{gja}<small>{gen}</small></h2></div><div class="body">{rows_html(teas)}</div><div class="foot"><span class="brand"><img src="{logo(lc)}" alt="">悠三堂 YUSANDO</span><span class="pg">{i} / {n}</span></div></div>')
+    slides.append(f'<div class="ig {th}"><div class="top"><p class="k">FROM LEAF TO CUP</p><h2>{gja}<small>{gen}</small></h2></div><div class="body">{rows_html(teas)}</div><div class="foot"><span class="brand"><img src="{logo(lc)}" alt="YUSANDO"></span><span class="pg">{i} / {n}</span></div></div>')
 igdir = here / "insta"; igdir.mkdir(exist_ok=True)
 for i, s in enumerate(slides, 1):
     (igdir / f"slide{i}.html").write_text(f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&display=swap" rel="stylesheet"><style>{IGCSS}</style></head><body>{s}</body></html>', encoding="utf-8")
