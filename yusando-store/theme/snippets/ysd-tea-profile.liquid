@@ -75,7 +75,35 @@
       {%- if t.origin != blank -%}<div><dt>{% if ja %}産地{% else %}Origin{% endif %}</dt><dd>{{ t.origin }}</dd></div>{%- endif -%}
       {%- if t.cultivation != blank -%}<div><dt>{% if ja %}栽培{% else %}Farming{% endif %}</dt><dd>{{ t.cultivation }}</dd></div>{%- endif -%}
       {%- if t.cultivar != blank -%}<div><dt>{% if ja %}品種{% else %}Cultivar{% endif %}</dt><dd>{{ t.cultivar }}</dd></div>{%- endif -%}
-      {%- if t.harvest != blank -%}<div><dt>{% if ja %}摘採{% else %}Harvest{% endif %}</dt><dd>{{ t.harvest }}</dd></div>{%- endif -%}
+      {%- if t.harvest != blank -%}
+        {%- liquid
+          assign hv = t.harvest.value
+          if ja == false and hv contains '月'
+            assign lcx = request.locale.iso_code
+            if lcx == 'zh-TW'
+              assign hv = hv | replace: '〜', '–'
+            else
+              if lcx == 'fr'
+                assign mn = 'janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc.' | split: ','
+              elsif lcx == 'de'
+                assign mn = 'Jan.,Feb.,März,Apr.,Mai,Juni,Juli,Aug.,Sept.,Okt.,Nov.,Dez.' | split: ','
+              else
+                assign mn = 'Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec' | split: ','
+              endif
+              assign hp = hv | remove: '月' | split: '〜'
+              assign out = ''
+              for x in hp
+                assign i = x | strip | plus: 0 | minus: 1
+                if forloop.first == false
+                  assign out = out | append: '–'
+                endif
+                assign out = out | append: mn[i]
+              endfor
+              assign hv = out
+            endif
+          endif
+        -%}
+        <div><dt>{% if ja %}摘採{% else %}Harvest{% endif %}</dt><dd>{{ hv }}</dd></div>{%- endif -%}
       {%- if t.process != blank -%}{%- unless t.process.value contains '→' -%}<div><dt>{% if ja %}製法{% else %}Process{% endif %}</dt><dd>{{ t.process }}</dd></div>{%- endunless -%}{%- endif -%}
       {%- if t.scene != blank -%}<div><dt>{% if ja %}おすすめ{% else %}When{% endif %}</dt><dd>{{ t.scene }}</dd></div>{%- endif -%}
       {%- if t.pairing != blank -%}<div><dt>{% if ja %}合う食べもの{% else %}Pairs with{% endif %}</dt><dd>{{ t.pairing }}</dd></div>{%- endif -%}
@@ -83,38 +111,106 @@
   </div>
   {%- if t.process != blank and t.process.value contains '→' -%}
   {%- assign psteps = t.process.value | split: '→' -%}
+  {%- liquid
+    assign lc = request.locale.iso_code
+    assign pnames = 'harvest,flower,steam,roll,dry,dry_nr,roast,pan,wither,stir,ferment,oxid,barrel,boil,crush,mill' | split: ','
+    if lc == 'fr'
+      assign plabels = "Récolte|Feuilles et fleurs|Étuvage|Roulage|Séchage|Séchage sans roulage|Torréfaction|Torréfaction à la poêle|Flétrissage|Brassage|Fermentation|Oxydation|Mise en fût|Cuisson à l'eau|Concassage|Broyage à la meule" | split: '|'
+    elsif lc == 'de'
+      assign plabels = 'Ernte|Blätter + Blüten|Dämpfen|Rollen|Trocknen|Trocknen (ungerollt)|Rösten|Pfannenrösten|Welken|Schwenken|Fermentation|Oxidation|In Fässer füllen|Kochen|Zerkleinern|Steinmahlen' | split: '|'
+    elsif lc == 'zh-TW'
+      assign plabels = '採收|採收花與葉|蒸青|揉捻|乾燥|乾燥（不揉捻）|焙火|炒青|萎凋|搖青|發酵|氧化|裝桶|煮|切碎|石磨研磨' | split: '|'
+    else
+      assign plabels = 'Harvest|Leaves + flowers|Steam|Roll|Dry|Dry (unrolled)|Roast|Pan-fire|Wither|Toss|Ferment|Oxidize|Pack in barrels|Boil|Cut|Stone-grind' | split: '|'
+    endif
+  -%}
   <div class="ysd-tp__proc">
-    <p class="ysd-tp__bh">{% if ja %}できるまで{% else %}From leaf to cup{% endif %}</p>
+    <p class="ysd-tp__bh">{% if ja %}できるまで{% elsif lc == 'fr' %}De la feuille à la tasse{% elsif lc == 'de' %}Vom Blatt zur Tasse{% elsif lc == 'zh-TW' %}製茶過程{% else %}From leaf to cup{% endif %}</p>
     <ol class="ysd-tp__flow">
       {%- for s in psteps -%}
         {%- liquid
           assign st = s | strip
           assign k = st | downcase
-          assign ic = 'dot'
-          if k contains '収穫' or k contains '摘' or k contains 'harvest' or k contains 'récolte' or k contains 'ernte' or k contains '採收'
-            assign ic = 'leaf'
-          elsif k contains '蒸' or k contains 'steam' or k contains 'étuv' or k contains 'dämpf'
-            assign ic = 'steam'
-          elsif k contains '揉' or k contains 'roll' or k contains 'roul'
+          assign ic = ''
+          if k contains '花'
+            assign ic = 'flower'
+          elsif k contains '酸化'
+            assign ic = 'oxid'
+          elsif k contains '発酵'
+            assign ic = 'ferment'
+          elsif k contains '萎凋'
+            assign ic = 'wither'
+          elsif k contains '攪拌'
+            assign ic = 'stir'
+          elsif k contains '樽'
+            assign ic = 'barrel'
+          elsif k contains '煮'
+            assign ic = 'boil'
+          elsif k contains '粉砕'
+            assign ic = 'crush'
+          elsif k contains '挽' or k contains '石臼'
+            assign ic = 'mill'
+          elsif k contains '釜' or k contains '炒'
+            assign ic = 'pan'
+          elsif k contains 'ほうじ' or k contains '焙'
+            assign ic = 'roast'
+          elsif k contains '揉まない'
+            assign ic = 'dry_nr'
+          elsif k contains '揉'
             assign ic = 'roll'
-          elsif k contains '乾燥' or k contains 'dry' or k contains 'séch' or k contains 'trock'
+          elsif k contains '蒸'
+            assign ic = 'steam'
+          elsif k contains '乾燥'
             assign ic = 'dry'
-          elsif k contains 'ほうじ' or k contains '焙' or k contains 'roast' or k contains 'torréf' or k contains 'röst' or k contains '釜' or k contains '炒' or k contains 'pan'
-            assign ic = 'fire'
+          elsif k contains '収穫' or k contains '摘'
+            assign ic = 'harvest'
+          endif
+          if ic != '' and ja == false
+            for nm in pnames
+              if nm == ic
+                assign st = plabels[forloop.index0]
+                break
+              endif
+            endfor
+          endif
+          if ic == ''
+            if k contains 'harvest' or k contains 'récolte' or k contains 'ernte' or k contains '採收'
+              assign ic = 'harvest'
+            elsif k contains 'steam' or k contains 'étuv' or k contains 'dämpf'
+              assign ic = 'steam'
+            elsif k contains 'roll' or k contains 'roul'
+              assign ic = 'roll'
+            elsif k contains 'dry' or k contains 'séch' or k contains 'trock'
+              assign ic = 'dry'
+            elsif k contains 'roast' or k contains 'torréf' or k contains 'röst'
+              assign ic = 'roast'
+            endif
           endif
         -%}
         <li><span class="ysd-tp__ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
           {%- case ic -%}
-            {%- when 'leaf' -%}<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/>
+            {%- when 'harvest' -%}<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19l8-8"/>
+            {%- when 'flower' -%}<circle cx="12" cy="10" r="2"/><path d="M12 8c-1-3 1-5 0-5M12 8c1-3 3-3 3-1M10 10c-3-1-5 1-5 0M14 10c3-1 5 1 5 0M11 12c-2 2-2 4-3 4M13 12c2 2 2 4 3 4"/><path d="M12 12v9"/>
             {%- when 'steam' -%}<path d="M8 3c-1.5 1.5 1.5 3 0 5M12 3c-1.5 1.5 1.5 3 0 5M16 3c-1.5 1.5 1.5 3 0 5"/><path d="M4 12h16l-2 8H6z"/>
             {%- when 'roll' -%}<path d="M12 4a8 8 0 1 1-8 8"/><path d="M12 8a4 4 0 1 1-4 4"/><path d="M4 7v5h5"/>
             {%- when 'dry' -%}<path d="M3 8c3-2 6 2 9 0s6 2 9 0M3 13c3-2 6 2 9 0s6 2 9 0M3 18c3-2 6 2 9 0s6 2 9 0"/>
-            {%- when 'fire' -%}<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4.5 2.5-7 1.5 1 2.5 3 2.5 5"/>
+            {%- when 'roast' -%}<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4.5 2.5-7 1.5 1 2.5 3 2.5 5"/>
+            {%- when 'pan' -%}<path d="M3 12h13a0 0 0 0 1 0 0 6 6 0 0 1-6 6H9a6 6 0 0 1-6-6z"/><path d="M16 13l5-2"/><path d="M7 9c0-1 1-1 1-2M11 9c0-1 1-1 1-2"/>
+            {%- when 'wither' -%}<path d="M4 6c6 0 12 3 14 10-6 1-12-3-14-10z"/><path d="M4 6c4 4 8 7 14 10"/><path d="M18 16c1 2 1 3 0 5"/>
+            {%- when 'stir' -%}<path d="M20 12a8 8 0 0 1-14 5"/><path d="M4 12a8 8 0 0 1 14-5"/><path d="M18 3v4h-4M6 21v-4h4"/>
+            {%- when 'ferment' -%}<path d="M7 4h10M8 4v3c-2 1-3 3-3 6v5a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-5c0-3-1-5-3-6V4"/><circle cx="10" cy="15" r="1.2"/><circle cx="14" cy="12" r="1"/><circle cx="14" cy="17" r="1.5"/>
+            {%- when 'oxid' -%}<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><circle cx="11" cy="12" r="1"/><circle cx="14" cy="9" r="1"/><circle cx="9" cy="16" r="1"/>
+            {%- when 'barrel' -%}<path d="M7 3h10c2 5 2 13 0 18H7C5 16 5 8 7 3z"/><path d="M5.6 8h12.8M5.6 16h12.8"/>
+            {%- when 'boil' -%}<path d="M4 10h16v6a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z"/><path d="M2 10h20"/><path d="M9 6c0-1 1-1 1-2M14 6c0-1 1-1 1-2"/>
+            {%- when 'crush' -%}<path d="M4 20L20 4"/><path d="M14 4h6v6"/><path d="M5 9l2 1M9 5l1 2M15 17l2 1M17 13l1 2M8 15l1 1"/>
+            {%- when 'mill' -%}<ellipse cx="12" cy="7" rx="8" ry="3"/><path d="M4 7v4c0 1.7 3.6 3 8 3s8-1.3 8-3V7"/><path d="M4 14v3c0 1.7 3.6 3 8 3s8-1.3 8-3v-3"/><path d="M12 4V1"/>
+            {%- when 'dry_nr' -%}<path d="M3 8c3-2 6 2 9 0s6 2 9 0M3 13c3-2 6 2 9 0s6 2 9 0M3 18c3-2 6 2 9 0s6 2 9 0"/>
             {%- else -%}<circle cx="12" cy="12" r="5"/>
           {%- endcase -%}
         </svg></span><span class="ysd-tp__st"><small>{{ forloop.index }}</small>{{ st }}</span></li>
       {%- endfor -%}
     </ol>
+    <p class="ysd-tp__more"><a href="{{ routes.root_url | append: '/pages/tea-process' | replace: '//', '/' }}">{% if ja %}悠三堂のお茶ができるまで（13種類）を見る{% elsif lc == 'fr' %}Comment nos 13 thés sont faits{% elsif lc == 'de' %}So entstehen unsere 13 Tees{% elsif lc == 'zh-TW' %}看悠三堂13種茶的製作方式{% else %}See how all 13 Yusando teas are made{% endif %} →</a></p>
   </div>
   {%- endif -%}
   {%- if t.brew != blank -%}
@@ -158,6 +254,7 @@
 .ysd-tp__ic{position:relative;z-index:1;width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid #e3dccb;color:#4f5f3a;display:flex;align-items:center;justify-content:center}
 .ysd-tp__st{margin-top:8px;font-size:13px;line-height:1.4}
 .ysd-tp__st small{display:block;font-size:10px;letter-spacing:.15em;color:#b89a5a}
+@media (max-width:480px){.ysd-tp__flow{flex-wrap:nowrap}.ysd-tp__flow li{min-width:0;padding:0 2px}.ysd-tp__ic{width:40px;height:40px}.ysd-tp__ic svg{width:22px;height:22px}.ysd-tp__flow li+li::before{top:20px}.ysd-tp__st{font-size:11px;word-break:keep-all;overflow-wrap:normal}}
 @media (min-width:750px){.ysd-tp{padding:34px 32px 28px}}
 </style>
 {%- endif -%}
