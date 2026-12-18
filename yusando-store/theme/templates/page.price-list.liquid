@@ -1,0 +1,201 @@
+{%- comment -%}
+  小売価格一覧（購入可）。価格・在庫は商品データから自動で反映されます。
+  出さないもの：ギフトカード、商品タイプ Sample / 体験プログラム / Experience、
+  タグ「wholesale」「hide-pricelist」、タイトルに「卸」を含む商品。
+  並び順：下の order にある商品タイプの順。ない種類は最後に並びます（空欄＝ギフト・セット）。
+{%- endcomment -%}
+{%- liquid
+  assign ja = false
+  if request.locale.iso_code == 'ja'
+    assign ja = true
+  endif
+  assign hidden_types = 'Sample,体験プログラム,Experience' | split: ','
+  assign order = '煎茶,緑茶,碾茶,抹茶,釜炒り茶,ほうじ茶,玄米茶,大五郎番茶,発酵番茶,発酵晩茶,白茶,烏龍茶,紅茶,,コーヒー,米粉,お米' | split: ','
+-%}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+.ysd-pl{--ink:#2b2a26;--green:#4f5f3a;--gold:#b89a5a;--line:#e3dccb;--paper:#faf7f0;--paper2:#f2ede1;margin:0 calc(50% - 50vw);width:100vw;background:var(--paper);color:var(--ink);font-family:'Shippori Mincho',serif;line-height:1.8;overflow-x:clip}
+.ysd-pl *{box-sizing:border-box}
+.ysd-pl .in{max-width:880px;margin:0 auto;padding:0 20px}
+.ysd-pl .hero{background:var(--ink);padding:76px 0 60px;text-align:center}
+.ysd-pl .hero .in,.ysd-pl .hero h1,.ysd-pl .hero p{color:#fff !important}
+.ysd-pl .hero .k{font-size:12px;letter-spacing:.3em;color:var(--gold) !important;margin:0 0 12px}
+.ysd-pl .hero h1{font-family:inherit;font-weight:500;font-size:clamp(28px,6vw,44px);letter-spacing:.08em;line-height:1.4;margin:0 0 18px}
+.ysd-pl .hero .lead{max-width:520px;margin:0 auto;opacity:.9}
+.ysd-pl .hero .tax{margin:20px 0 0;font-size:13px;opacity:.7}
+.ysd-pl .nav{position:sticky;top:0;z-index:4;background:rgba(250,247,240,.96);border-bottom:1px solid var(--line)}
+.ysd-pl .nav ul{list-style:none;margin:0 auto;padding:10px 20px;max-width:880px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.ysd-pl .nav ul::-webkit-scrollbar{display:none}
+.ysd-pl .nav a{display:block;white-space:nowrap;padding:5px 14px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--ink);text-decoration:none;background:#fff}
+.ysd-pl .nav a:hover{border-color:var(--green);color:var(--green)}
+.ysd-pl section.cat,.ysd-pl .note,.ysd-pl .nav{text-align:left}
+.ysd-pl .row,.ysd-pl .nm,.ysd-pl h2{text-align:left}
+.ysd-pl section.cat{padding:52px 0 44px;scroll-margin-top:60px}
+.ysd-pl section.cat:nth-of-type(even){background:var(--paper2)}
+.ysd-pl h2{font-family:inherit;font-weight:500;font-size:clamp(21px,4.4vw,26px);letter-spacing:.06em;line-height:1.4;margin:0 0 22px;color:var(--ink)}
+.ysd-pl h2::after{content:"";display:block;width:36px;height:2px;background:var(--gold);margin-top:12px}
+.ysd-pl ul.rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ysd-pl .row{display:grid;grid-template-columns:56px 1fr auto auto;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.ysd-pl .ph{width:56px;height:56px;border-radius:4px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.ysd-pl .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ysd-pl .nm{min-width:0}
+.ysd-pl .nm a{color:var(--ink);text-decoration:none;font-weight:500;line-height:1.5;display:block}
+.ysd-pl .nm a:hover{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.ysd-pl .vr{display:block;font-size:13px;opacity:.7;line-height:1.5;margin-top:2px}
+.ysd-pl .so{display:inline-block;margin-top:4px;font-size:12px;color:#8a6d3b;border:1px solid #d9c7a0;border-radius:3px;padding:0 6px}
+.ysd-pl .pr{font-size:17px;font-weight:500;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;min-width:5.5em}
+.ysd-pl .qt{display:inline-flex;align-items:center;border:1px solid #cfc6b0;border-radius:4px;background:#fff;overflow:hidden}
+.ysd-pl .qt button{width:34px;height:36px;border:0;background:none;color:var(--green);font-size:18px;line-height:1;cursor:pointer;font-family:inherit;padding:0}
+.ysd-pl .qt button:hover{background:var(--paper2)}
+.ysd-pl .qt input{width:36px;height:36px;border:0;border-left:1px solid var(--line);border-right:1px solid var(--line);text-align:center;font-size:16px;font-family:inherit;color:var(--ink);background:#fff;-moz-appearance:textfield;padding:0;margin:0}
+.ysd-pl .qt input::-webkit-outer-spin-button,.ysd-pl .qt input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.ysd-pl .qt.on{border-color:var(--green)}
+.ysd-pl .qt-off{display:inline-block;width:106px}
+.ysd-pl a:focus-visible,.ysd-pl button:focus-visible,.ysd-pl input:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.ysd-pl .note{font-size:13px;opacity:.75;margin:0;padding:28px 0 40px}
+.ysd-pl .close{background:var(--ink);text-align:center;padding:60px 0 110px}
+.ysd-pl .close p{color:#fff !important;margin:0}
+.ysd-pl .close .c1{font-size:clamp(18px,4vw,22px);margin-bottom:8px}
+.ysd-pl .close .c2{opacity:.8;font-size:14px}
+.ysd-pl .close .sg{color:var(--gold) !important;margin-top:18px;font-size:13px;letter-spacing:.2em}
+.ysd-plbar{font-family:"Shippori Mincho",serif;line-height:1.6;--ink:#2b2a26;--gold:#b89a5a;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ink);color:#fff;transform:translateY(110%);visibility:hidden;opacity:0;transition:transform .25s ease,opacity .25s ease,visibility 0s linear .25s;box-shadow:0 -4px 16px rgba(43,42,38,.18)}
+.ysd-plbar.show{transform:none;visibility:visible;opacity:1;transition:transform .25s ease,opacity .25s ease}
+.ysd-plbar .in{max-width:880px;margin:0 auto;padding-left:20px;padding-right:20px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.ysd-plbar .sum{font-size:14px}
+.ysd-plbar .sum b{font-size:19px;font-weight:500;margin-left:8px;font-variant-numeric:tabular-nums}
+.ysd-plbar button{background:var(--gold);color:#fff;border:0;border-radius:4px;padding:12px 26px;font-size:15px;letter-spacing:.06em;cursor:pointer;font-family:inherit}
+.ysd-plbar button[disabled]{opacity:.5;cursor:default}
+.ysd-plbar .msg{flex-basis:100%;font-size:13px;color:#f2d9a6;margin:0}
+@media (max-width:600px){
+  .ysd-pl .row{grid-template-columns:48px 1fr auto;grid-template-areas:"ph nm nm" "ph pr qt";gap:6px 12px;align-items:start}
+  .ysd-pl .ph{grid-area:ph;width:48px;height:48px}
+  .ysd-pl .nm{grid-area:nm}
+  .ysd-pl .pr{grid-area:pr;text-align:left;align-self:center;font-size:16px;min-width:0}
+  .ysd-pl .qtw{grid-area:qt}
+  .ysd-pl .qt-off{width:auto}
+  .ysd-plbar button{flex:1}
+}
+@media (prefers-reduced-motion:reduce){.ysd-plbar{transition:none}}
+@media (max-width:600px){.ysd-plbar button{flex:1}}
+</style>
+<div class="ysd-pl">
+  <header class="hero"><div class="in">
+    <p class="k">PRICE LIST</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lead">{% if ja %}都祁の畑から届くお茶を、ひとつの表に。数量を入れて、まとめてカートに入れられます。{% else %}All our teas from the fields of Tsuge in one list. Enter quantities and add everything to your cart at once.{% endif %}</p>
+    <p class="tax">{% if ja %}価格はすべて税込です{% else %}Prices include Japanese consumption tax, shown in {{ cart.currency.iso_code }}{% endif %}</p>
+  </div></header>
+  {%- paginate collections.all.products by 250 -%}
+    {%- assign present = collections.all.products | map: 'type' | uniq -%}
+    {%- assign seq = order | concat: present -%}
+    {%- assign seen = '' -%}
+    {%- capture all_sections -%}
+    {%- for t in seq -%}
+      {%- assign key = '[' | append: t | append: ']' -%}
+      {%- if seen contains key -%}{%- continue -%}{%- endif -%}
+      {%- assign seen = seen | append: key -%}
+      {%- if t != blank and hidden_types contains t -%}{%- continue -%}{%- endif -%}
+      {%- capture rows -%}
+        {%- for p in collections.all.products -%}
+          {%- liquid
+            if p.type != t
+              continue
+            endif
+            if p.gift_card?
+              continue
+            endif
+            if p.tags contains 'wholesale' or p.tags contains 'hide-pricelist'
+              continue
+            endif
+            if p.title contains '卸'
+              continue
+            endif
+          -%}
+          {%- for v in p.variants -%}
+            {%- assign img = v.featured_image | default: p.featured_image -%}
+            <li class="row">
+              <span class="ph">{% if img %}<img src="{{ img | image_url: width: 120 }}" alt="" width="56" height="56" loading="lazy">{% endif %}</span>
+              <span class="nm"><a href="{{ v.url }}">{{ p.title }}</a>{% unless p.has_only_default_variant %}<span class="vr">{{ v.title }}</span>{% endunless %}{% unless v.available %}<span class="so">{% if ja %}売り切れ{% else %}Sold out{% endif %}</span>{% endunless %}</span>
+              <span class="pr">{{ v.price | money }}</span>
+              <span class="qtw">{% if v.available %}<span class="qt" data-pl-qt><button type="button" data-pl-step="-1" aria-label="{% if ja %}1つ減らす{% else %}Decrease{% endif %}">−</button><input type="number" inputmode="numeric" min="0" max="99" value="0" aria-label="{% if ja %}数量{% else %}Quantity{% endif %}: {{ p.title | escape }}{% unless p.has_only_default_variant %} {{ v.title | escape }}{% endunless %}" data-pl-id="{{ v.id }}" data-pl-price="{{ v.price }}"><button type="button" data-pl-step="1" aria-label="{% if ja %}1つ増やす{% else %}Increase{% endif %}">+</button></span>{% else %}<span class="qt-off"></span>{% endif %}</span>
+            </li>
+          {%- endfor -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+      {%- if rows != blank -%}
+        {%- liquid
+          assign label = t
+          if t == blank
+            if ja
+              assign label = 'ギフト・セット'
+            else
+              assign label = 'Gift sets'
+            endif
+          endif
+          assign sid = 'pl-' | append: forloop.index
+        -%}
+        <!--NAV:{{ sid }}:{{ label }}--><section class="cat" id="{{ sid }}"><div class="in"><h2>{{ label }}</h2><ul class="rows">{{ rows }}</ul></div></section>
+      {%- endif -%}
+    {%- endfor -%}
+    {%- endcapture -%}
+  {%- endpaginate -%}
+  {%- assign parts = all_sections | split: '<!--NAV:' -%}
+  <nav class="nav" aria-label="{% if ja %}お茶の種類{% else %}Tea types{% endif %}"><ul>
+    {%- for part in parts -%}
+      {%- if part contains '-->' -%}
+        {%- assign meta = part | split: '-->' | first | split: ':' -%}
+        <li><a href="#{{ meta[0] }}">{{ meta[1] }}</a></li>
+      {%- endif -%}
+    {%- endfor -%}
+  </ul></nav>
+  {%- for part in parts -%}
+    {%- if part contains '-->' -%}{{ part | split: '-->' | last }}{%- endif -%}
+  {%- endfor -%}
+  <div class="in"><p class="note">{% if ja %}価格と在庫は商品ページと自動で連動しています。送料は別途かかります（5,000円以上で送料無料）。{% else %}Prices and stock update automatically. Shipping is calculated at checkout.{% endif %}</p></div>
+  <footer class="close"><div class="in">
+    <p class="c1">自然と人間に、やさしいお茶を。</p>
+    <p class="c2">{% if ja %}2015年から、農薬も肥料も使わずに育てています。{% else %}Grown without pesticides or fertilizers since 2015.{% endif %}</p>
+    <p class="sg">奈良・都祁 ｜ 悠三堂</p>
+  </div></footer>
+  <div class="ysd-plbar" data-pl-bar><div class="in">
+    <span class="sum">{% if ja %}合計{% else %}Total{% endif %} <span data-pl-count>0</span>{% if ja %}点{% else %} item(s){% endif %}<b data-pl-total>{{ 0 | money }}</b></span>
+    <button type="button" data-pl-add disabled>{% if ja %}まとめてカートに入れる{% else %}Add all to cart{% endif %}</button>
+    <p class="msg" data-pl-msg role="alert" hidden></p>
+  </div></div>
+</div>
+<script>
+(function(){
+  var root = (window.Shopify && Shopify.routes && Shopify.routes.root) || '/';
+  var cur = {{ cart.currency.iso_code | json }}, loc = {{ request.locale.iso_code | json }};
+  var fmt; try { fmt = new Intl.NumberFormat(loc, {style:'currency', currency:cur}); } catch(e) { fmt = null; }
+  var inputs = Array.prototype.slice.call(document.querySelectorAll('[data-pl-id]'));
+  var bar = document.querySelector('[data-pl-bar]'), btn = document.querySelector('[data-pl-add]'),
+      cnt = document.querySelector('[data-pl-count]'), tot = document.querySelector('[data-pl-total]'), msg = document.querySelector('[data-pl-msg]');
+  if (bar && bar.parentNode !== document.body) document.body.appendChild(bar);
+  function q(el){ var n = parseInt(el.value, 10); return isNaN(n) || n < 0 ? 0 : Math.min(n, 99); }
+  function update(){
+    var c = 0, s = 0;
+    inputs.forEach(function(el){ var n = q(el); c += n; s += n * parseInt(el.dataset.plPrice, 10); el.closest('[data-pl-qt]').classList.toggle('on', n > 0); });
+    cnt.textContent = c; tot.textContent = fmt ? fmt.format(s / 100) : (s / 100);
+    btn.disabled = c === 0; bar.classList.toggle('show', c > 0);
+  }
+  document.querySelectorAll('[data-pl-step]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var el = b.parentNode.querySelector('input');
+      el.value = Math.max(0, Math.min(99, q(el) + parseInt(b.dataset.plStep, 10))); update();
+    });
+  });
+  inputs.forEach(function(el){ el.addEventListener('input', update); el.addEventListener('focus', function(){ el.select(); }); });
+  btn.addEventListener('click', function(){
+    var items = inputs.filter(function(el){ return q(el) > 0; }).map(function(el){ return { id: parseInt(el.dataset.plId, 10), quantity: q(el) }; });
+    if (!items.length) return;
+    btn.disabled = true; msg.hidden = true;
+    fetch(root + 'cart/add.js', { method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body: JSON.stringify({ items: items }) })
+      .then(function(r){ return r.json().then(function(d){ if (!r.ok) throw d; return d; }); })
+      .then(function(){ window.location.href = root + 'cart'; })
+      .catch(function(e){ msg.textContent = (e && (e.description || e.message)) || {% if ja %}'カートに入れられませんでした。在庫を確認して、もう一度お試しください。'{% else %}'Could not add to cart. Check stock and try again.'{% endif %}; msg.hidden = false; btn.disabled = false; });
+  });
+  update();
+})();
+</script>
