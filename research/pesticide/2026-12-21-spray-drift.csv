@@ -1,0 +1,40 @@
+項目,数値,単位,年,出典URL,確認
+一律基準（残留基準のない農薬×食品）,0.01,ppm,2006-05-29施行,https://www.mhlw.go.jp/topics/bukyoku/iyaku/syoku-anzen/zanryu2/dl/060329-1f.pdf,未確認（検索抜粋）
+住宅地等における農薬使用について 通知日,2013-04-26,日付,2013,https://www.maff.go.jp/j/nouyaku/n_tekisei/jutakuti/20130426tuchi.html,未確認（検索抜粋）
+周辺作物への影響防止対策 通知日（17消安第8282号）,2005-12-20,日付,2005,https://www.maff.go.jp/j/kokuji_tuti/tuti/t0000819.html,未確認（検索抜粋）
+ドリフトが大きな問題になる風速,3以上,m/秒,年未確認,https://www.pref.gunma.jp/uploaded/attachment/658138.pdf,未確認（検索抜粋）
+ドリフトしやすい噴霧粒径,0.1以下,mm,年未確認,https://www.pref.gunma.jp/uploaded/attachment/658138.pdf,未確認（検索抜粋）
+空気非混入型低減ノズルの平均粒径（慣行比）,約2,倍,2006年度ごろ,https://www.naro.go.jp/org/iam/kinpuro/pamph/img/houkoku01.pdf,未確認（検索抜粋）
+空気非混入型低減ノズルの微細粒子（慣行比）,約1/2,比,2006年度ごろ,https://www.naro.go.jp/org/iam/kinpuro/pamph/img/houkoku01.pdf,未確認（検索抜粋）
+空気混入型低減ノズルの平均粒径（慣行比）,3〜4,倍,2006年度ごろ,https://www.naro.go.jp/org/iam/kinpuro/pamph/img/houkoku01.pdf,未確認（検索抜粋）
+空気混入型低減ノズルの微細粒子（慣行比）,約1/4,比,2006年度ごろ,https://www.naro.go.jp/org/iam/kinpuro/pamph/img/houkoku01.pdf,未確認（検索抜粋）
+低減ノズルによるドリフト量の差（5m地点・近似式から当方計算）,約69,%少ない,年未確認,https://www.pref.chiba.lg.jp/ninaite/shikenkenkyuu/documents/38_2.pdf,未確認（当方計算・yの単位未確認）
+低減ノズルによるドリフト量の差（10m地点・近似式から当方計算）,約64,%少ない,年未確認,https://www.pref.chiba.lg.jp/ninaite/shikenkenkyuu/documents/38_2.pdf,未確認（当方計算・yの単位未確認）
+空気混入型ノズルでドリフトの影響がほとんどなくなる距離,5以上,m,年未確認,https://www.pref.kumamoto.jp/uploaded/attachment/101381.pdf,未確認（検索抜粋）
+有機ほ場の緩衝帯（石川県運用基準）粒剤,1,m,年未確認,https://www.pref.ishikawa.lg.jp/nousei/brand/eco/eco_butunintei/documents/unnyoukijunn.pdf,未確認（検索抜粋・県制度）
+有機ほ場の緩衝帯（石川県運用基準）粉剤・液剤,2,m,年未確認,https://www.pref.ishikawa.lg.jp/nousei/brand/eco/eco_butunintei/documents/unnyoukijunn.pdf,未確認（検索抜粋・県制度）
+有機ほ場の緩衝帯（石川県運用基準）無人ヘリ,5,m,年未確認,https://www.pref.ishikawa.lg.jp/nousei/brand/eco/eco_butunintei/documents/unnyoukijunn.pdf,未確認（検索抜粋・県制度）
+有機ほ場の緩衝帯（石川県運用基準）有人ヘリ,100,m,年未確認,https://www.pref.ishikawa.lg.jp/nousei/brand/eco/eco_butunintei/documents/unnyoukijunn.pdf,未確認（検索抜粋・県制度）
+緩衝水田の目安（鶴岡市手引き）,おおむね1割,面積比,2007ごろ,https://www.city.tsuruoka.lg.jp/shisei/shiyakusyo/infomation/fujishima/ecotown/yuukitokusai.files/0707hojou.pdf,未確認（検索抜粋）
+茶 乗用型防除機の慣行散布量,200,L/10a,2021〜2022ごろ,https://www.pref.kagoshima.jp/ag11/kenpou/documents/85624_20210323084046-1.pdf,未確認（検索抜粋）
+茶 少量スポット散布の散布量（慣行比）,約1/2以下,比,2021,https://www.pref.kagoshima.jp/ag11/kenpou/documents/85624_20210323084046-1.pdf,未確認（検索抜粋）
+茶 乗用型送風式散布機の減量（付着は慣行並み）,5/8,比,年未確認,https://www.pref.shiga.lg.jp/file/attachment/2011725.pdf,未確認（検索抜粋）
+茶 乗用型防除機の作業時間（熊本の比較基準）,8.7,分,2022ごろ,https://www.pref.kumamoto.jp/uploaded/attachment/190208.pdf,未確認（検索抜粋）
+茶 ドローン散水50〜100L/10aの作業時間（乗用型比）,4〜6,倍,2022ごろ,https://www.pref.kumamoto.jp/uploaded/attachment/190208.pdf,未確認（検索抜粋）
+散布農薬のうち有効に働く割合,1以下,%,年未確認,https://www.pref.kagoshima.jp/ag11/kenpou/documents/85624_20210323084046-1.pdf,未確認（検索抜粋）
+SSで飛散を確認した最大距離（調査範囲の上限）,20,m,2003年度,https://www.env.go.jp/water/report/h19-01/full.pdf,未確認（検索抜粋・報告書年度に注意）
+無人航空機（100g以上）の機体登録義務化,2022-06-20,日付,2022,https://www.pref.ibaraki.jp/nourinsuisan/nougi/nouyaku/mujin_koukuu.html,未確認（検索抜粋）
+無人航空機空中散布安全ガイドライン 制定,2019-07-30,日付,2019（2023改正）,https://www.pref.aichi.jp/uploaded/attachment/629790.pdf,未確認（検索抜粋）
+仏 住宅からの散布禁止帯（50cm超の作物）,10,m,2020-01-01施行,https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE24851.pdf,未確認（検索抜粋）
+仏 住宅からの散布禁止帯（その他の作物）,5,m,2020-01-01施行,https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE24851.pdf,未確認（検索抜粋）
+仏 特定の危険表示がある製品の散布禁止帯,20,m,2020-01-01施行,https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE24851.pdf,未確認（検索抜粋）
+仏 低減機材＋憲章による短縮後の距離,3／5,m,2020〜,https://questions.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE24851.pdf,未確認（検索抜粋）
+米 有機として売れない残留の目安,5,%（EPA残留基準比）,現行,https://www.law.cornell.edu/cfr/text/7/205.671,未確認（検索抜粋）
+米 ジカンバ被害を受けた大豆面積（推計）,約360万,エーカー,2017,https://extension.missouri.edu/news/a-final-report-on-dicamba-injured-soybean-acres,未確認（検索抜粋）
+米 ジカンバ苦情件数（全米）,約2700,件,2017,https://extension.missouri.edu/news/a-final-report-on-dicamba-injured-soybean-acres,未確認（検索抜粋・二次引用）
+米 ジカンバ被害報告（EPA）,約3500,件,2021,https://www.epa.gov/node/273214,未確認（検索抜粋）
+米 ジカンバ被害面積（EPA）,100万超,エーカー,2021,https://www.epa.gov/node/273214,未確認（検索抜粋）
+米 ジカンバ事故のうちEPAへ報告される割合（EPA推計）,1/25,比,2020,https://www.epa.gov/node/273214,未確認（検索抜粋）
+米 ジカンバ茎葉散布の再登録,2026-02-06,日付,2026,https://www.epa.gov/newsreleases/epa-implements-strongest-protections-agency-history-over-top-dicamba-use-cotton-and,未確認（検索抜粋）
+米 Bader Farms 補償的損害賠償,1500万,ドル,2020評決（2022控訴審で維持）,https://law.justia.com/cases/federal/appellate-courts/ca8/20-3665/20-3665-2022-07-07.html,未確認（検索抜粋）
+米 Bader Farms 懲罰的損害賠償（評決→減額）,2億5000万→6000万,ドル,2020,https://law.justia.com/cases/federal/appellate-courts/ca8/20-3665/20-3665-2022-07-07.html,未確認（検索抜粋）
