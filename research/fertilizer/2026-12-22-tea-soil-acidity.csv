@@ -1,0 +1,54 @@
+item,value,unit,year,source_url,confirmation
+静岡県 茶園土壌のうちpH4以下の割合,80以上,%,年未確認,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/083/855/seika09.pdf,未確認（検索抜粋）
+三重県北部 茶園の年間窒素施用量（平均）,14.7,kg/a,1995,https://www.jstage.jst.go.jp/article/jcs1927/64/3/64_3_516/_article,未確認（検索抜粋）
+三重県北部 茶園の年間窒素施用量（範囲下限）,5.8,kg/a,1995,https://www.jstage.jst.go.jp/article/jcs1927/64/3/64_3_516/_article,未確認（検索抜粋）
+三重県北部 茶園の年間窒素施用量（範囲上限）,28.3,kg/a,1995,https://www.jstage.jst.go.jp/article/jcs1927/64/3/64_3_516/_article,未確認（検索抜粋）
+三重県北部 窒素20kg/a超の園の割合,11,%,1995,https://www.jstage.jst.go.jp/article/jcs1927/64/3/64_3_516/_article,未確認（検索抜粋）
+三重県北部 うね間pH(H2O) 窒素少,5.9,pH,1995,https://www.jstage.jst.go.jp/article/jcs1927/64/3/64_3_516/_article,未確認（検索抜粋）
+三重県北部 うね間pH(H2O) 窒素多,2.9,pH,1995,https://www.jstage.jst.go.jp/article/jcs1927/64/3/64_3_516/_article,未確認（検索抜粋）
+三重県北部 白根が大きく減る窒素量,14.0,kg/a,1995,https://www.jstage.jst.go.jp/article/jcs1927/64/3/64_3_516/_article,未確認（検索抜粋）
+三重県北部 白根が見られない窒素量,18.0,kg/a,1995,https://www.jstage.jst.go.jp/article/jcs1927/64/3/64_3_516/_article,未確認（検索抜粋）
+静岡県 中遠・北遠 茶園pH(H2O),3.5,pH,2006,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/058/832/08-tyuuenndojyou.pdf,未確認（PDFとの対応不十分）
+静岡県 中遠・北遠 茶園pH(H2O),3.0,pH,2011,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/058/832/08-tyuuenndojyou.pdf,未確認（PDFとの対応不十分）
+静岡県 中遠・北遠 茶園pH(KCl),2.7,pH,2006,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/058/832/08-tyuuenndojyou.pdf,未確認（PDFとの対応不十分）
+静岡県 中遠・北遠 茶園pH(KCl),2.5,pH,2011,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/058/832/08-tyuuenndojyou.pdf,未確認（PDFとの対応不十分）
+静岡県 東部 茶園pH(H2O)（2地点）,3.8,pH,2009,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/058/829/16-dojyourikagakusei.pdf,未確認（PDFとの対応不十分）
+静岡県 東部 茶園pH(H2O)（2地点）,3.5,pH,2014,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/058/829/16-dojyourikagakusei.pdf,未確認（PDFとの対応不十分）
+静岡県 茶園pH(H2O) 平均,4.1,pH,2005,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/058/826/08-seibuteitenn.pdf,未確認（表の読み取りに不安）
+静岡県 茶園pH(H2O) 平均,3.4,pH,2010,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/058/826/08-seibuteitenn.pdf,未確認（表の読み取りに不安）
+長崎県 茶園平均pH（3地点・約30年前）,4.3,pH,1979,https://www.pref.nagasaki.jp/e-nourin/nougi/theme/result/H25seika-jouhou/shidou/S-25-02.pdf,未確認（検索抜粋）
+長崎県 茶園平均pH（3地点・現在）,4.4,pH,2013,https://www.pref.nagasaki.jp/e-nourin/nougi/theme/result/H25seika-jouhou/shidou/S-25-02.pdf,未確認（検索抜粋）
+長崎県 樹園地平均pH（約30年前）,6.2,pH,1979,https://www.pref.nagasaki.jp/e-nourin/nougi/theme/result/H25seika-jouhou/shidou/S-25-02.pdf,未確認（検索抜粋）
+長崎県 樹園地平均pH（現在）,5.3,pH,2013,https://www.pref.nagasaki.jp/e-nourin/nougi/theme/result/H25seika-jouhou/shidou/S-25-02.pdf,未確認（検索抜粋）
+赤黄色土の茶園 定植1年目うね間pH(10-20cm),4.3,pH,2023,https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-20K06308/20K06308seika.pdf,未確認（検索抜粋）
+赤黄色土の茶園 定植5-34年うね間pH,3.5未満,pH,2023,https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-20K06308/20K06308seika.pdf,未確認（検索抜粋）
+黒ボク土の茶園 pH範囲,3.9-5.0,pH,2023,https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-20K06308/20K06308seika.pdf,未確認（検索抜粋）
+茶園土壌への窒素蓄積量,90,kgN/ha/年,2023,https://kaken.nii.ac.jp/ja/file/KAKENHI-PROJECT-20K06308/20K06308seika.pdf,未確認（検索抜粋）
+三重県 茶の土壌診断基準 pH(H2O),4.0-5.0,pH,年未確認,https://www.pref.mie.lg.jp/fukyuc/hp/31580030277.htm,未確認（検索抜粋）
+茶の水耕試験 最適pH,4.2,pH,年未確認,https://shizuoka.repo.nii.ac.jp/record/12679/files/200827001.pdf,未確認（検索抜粋）
+苦土石灰でpH矯正がほぼ達成できる量（茶園跡の転換）,500-700,kg/10a,年未確認,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/025/695/595-2.pdf,未確認（検索抜粋）
+茶園跡の改良目標pH（他作物転換）,6.0,pH,年未確認,https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/083/855/seika09.pdf,未確認（検索抜粋）
+中国 茶園でpH4.5未満の割合（文献集計2000-2016）,52.0,%,2020,https://www.chinaagrisci.com/CN/Y2020/V53/I4/795,未確認（検索抜粋）
+中国 茶園でpH4.5-5.5の割合,41.0,%,2020,https://www.chinaagrisci.com/CN/Y2020/V53/I4/795,未確認（検索抜粋）
+中国 茶園でpH5.5超の割合,7.0,%,2020,https://www.chinaagrisci.com/CN/Y2020/V53/I4/795,未確認（検索抜粋）
+中国 貴州 pH4.5未満の割合,78.1,%,2020,https://www.chinaagrisci.com/CN/Y2020/V53/I4/795,未確認（検索抜粋）
+中国 福建 pH4.5未満の割合,65.4,%,2020,https://www.chinaagrisci.com/CN/Y2020/V53/I4/795,未確認（検索抜粋）
+中国 湖北 pH4未満の割合（123点）,49.6,%,年未確認,https://agris.fao.org/search/zh/records/64724c43e17b74d2224fb56a,未確認（検索抜粋）
+中国 長期試験 窒素なし区の表層pH（開始時）,4.16,pH,2018,https://agris.fao.org/search/es/records/65de6cc163b8185d9ca868c1,未確認（検索抜粋）
+中国 長期試験 窒素なし区の表層pH（8年後）,3.32,pH,2018,https://agris.fao.org/search/es/records/65de6cc163b8185d9ca868c1,未確認（検索抜粋）
+中国福建 化学肥料のみの茶園pH,3.07,pH,2017,https://doi.org/10.3389/fpls.2022.1055900,未確認（検索抜粋）
+中国福建 化学肥料のみの茶園pH,2.82,pH,2021,https://doi.org/10.3389/fpls.2022.1055900,未確認（検索抜粋）
+台湾 茶農家依頼試料でpH4.0未満の割合（75件中23件）,30.6,%,2022,https://www.moa.gov.tw/ws.php?id=2517332,未確認（依頼試料のみ）
+台湾 茶農家依頼試料でpH4.0未満の割合（55件中30件）,54.5,%,2023,https://www.moa.gov.tw/ws.php?id=2517332,未確認（依頼試料のみ）
+石灰質肥料 国内生産量,82,万t,2019,https://www.maff.go.jp/j/seisan/sien/sizai/s_hiryo/attach/pdf/index-214.pdf,未確認（版の特定未完了）
+石灰質肥料 国内生産量,71,万t,2023,https://www.maff.go.jp/j/seisan/sien/sizai/s_hiryo/attach/pdf/index-214.pdf,未確認（版の特定未完了）
+栃木県 石灰質肥料 生産量,197730,t,2022,https://www.pref.tochigi.lg.jp/g59/200_hiryou/documents/20250410151727.pdf,未確認（検索抜粋）
+栃木県 石灰質肥料 生産量,183562,t,2023,https://www.pref.tochigi.lg.jp/g59/200_hiryou/documents/20250410151727.pdf,未確認（検索抜粋）
+栃木県 石灰質肥料 生産量,165189,t,2024,https://www.pref.tochigi.lg.jp/g59/200_hiryou/documents/20250410151727.pdf,未確認（検索抜粋）
+栃木県 生石灰 生産量,53777,t,2022,https://www.pref.tochigi.lg.jp/g59/200_hiryou/documents/20250410151727.pdf,未確認（検索抜粋）
+栃木県 生石灰 生産量,42908,t,2024,https://www.pref.tochigi.lg.jp/g59/200_hiryou/documents/20250410151727.pdf,未確認（検索抜粋）
+栃木県 消石灰 生産量,18352,t,2022,https://www.pref.tochigi.lg.jp/g59/200_hiryou/documents/20250410151727.pdf,未確認（検索抜粋）
+栃木県 消石灰 生産量,14825,t,2024,https://www.pref.tochigi.lg.jp/g59/200_hiryou/documents/20250410151727.pdf,未確認（検索抜粋）
+全農 秋肥 過りん酸石灰 改定率（参考）,4.9,%（前期比・名目）,2026,https://www.nippon.com/en/news/yjj2026051500979/,未確認（検索抜粋）
+農業生産資材価格指数（総合）,124.2,指数（令和2年=100）,2025,https://www.maff.go.jp/j/tokei/kouhyou/noubukka/pdf/bukka_25.pdf,未確認（検索抜粋）
+苦土石灰・炭カル 小売価格,未確認,円/20kg,—,—,未確認（一次資料見つからず）
